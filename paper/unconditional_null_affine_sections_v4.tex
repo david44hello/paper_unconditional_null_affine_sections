@@ -55,6 +55,7 @@ Let $m\ge 1$ and $k\ge 2$ be integers, and let $K\subset\mathbb{R}^{m+k}$ be a f
 \item \textbf{2026-12-31, 15:40 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25838394}{doi:10.5281/zenodo.25838394} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v1}{GitHub v1}
 \item \textbf{2027-01-01, 06:20 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25859317}{doi:10.5281/zenodo.25859317} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v2}{GitHub v2}
 \item \textbf{2027-01-01, 09:15 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25862397}{doi:10.5281/zenodo.25862397} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v3}{GitHub v3}
+\item \textbf{2027-01-01, 23:10 UTC} --- v4: \href{https://doi.org/10.5281/zenodo.25881030}{doi:10.5281/zenodo.25881030} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v4}{GitHub v4}
 \end{itemize}}
 \footnotetext[2]{\raggedright {\scriptsize Lean source link (when available):\\[-0.1em]\url{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/main/lean}}}
 \setcounter{footnote}{2}
@@ -71,11 +72,11 @@ At $j=1$, the set $S^1_V(K)$ consists of all points of $K$ on parallel $k$-plane
 \]
 In every almost-every-$V$ theorem below, $K$ is fixed first and the exceptional set of directions $V\in G(n,k)$ may depend on $K$.
 
-The motivating question, raised by Yuming He, asks whether for every $2\le k<n$ and every compact set $K\subset\R^n$,
+In private correspondence, Yuming He asked whether for every $2\le k<n$ and every compact set $K\subset\R^n$,
 \[
- \HH S_V(K)\le n-k+1=m+1 \qquad\text{for almost every }V\in G(n,k).
+ \HH S_V(K)\le n-k+1=m+1 \qquad\text{for almost every }V\in G(n,k),
 \]
-In private correspondence, Yuming He reported that this bound holds for $k=2$ and for $m=1$, that $\HH S_V(K)\le m+k/2$ holds for almost every $V$ in general, and that sharpness examples attain $m+1$ in every dimension. In five earlier papers~\cite{GoelA,GoelB,GoelG,null,GoelV}, we proved: the sharp $m+1$ singleton bound whenever $\dim_{\mathrm P} K\le m+2$ and a strict improvement over $m+k/2$ for $k\ge 3$~\cite{GoelA}; the uniform codimension-$2$ singleton bound $3.49$ ($3.367$ at $k=3$)~\cite{GoelB}; the sharp $m+1$ bound for digit sets with few continuations~\cite{GoelG}; the sharp bound $\HH S^j_V(K)\le m+j$ whenever $j\ge m$ or $k\le 2j$ (and in particular the bound $2$ for $S^1_V(K)$ when $m=1$), together with sharpness examples for all $m\ge 1$ and $1\le j<k$~\cite{null}; and in~\cite{GoelV}, sharp high-order bounds from $j=O((\ln m)^2)$ unconditionally and $j=O(\ln m)$ assuming the translated tube maximal estimate of~\cite[Corollary~9.1]{wave}, together with low-plane-dimension zero-length bounds $m+1.3$, $m+1.600$, $m+1.805$, and $m+1.974$ for $k=3,4,5,6$ that all depended on~\cite[Corollary~9.1]{wave}.
+and noted that this bound holds for $k=2$ and for $m=1$, that $\HH S_V(K)\le m+k/2$ holds for almost every $V$ in general, and that sharpness examples attain $m+1$ in every dimension. In five earlier papers~\cite{GoelA,GoelB,GoelG,null,GoelV}, we proved: the sharp $m+1$ singleton bound whenever $\dim_{\mathrm P} K\le m+2$ and a strict improvement over $m+k/2$ for $k\ge 3$~\cite{GoelA}; the uniform codimension-$2$ singleton bound $3.49$ ($3.367$ at $k=3$)~\cite{GoelB}; the sharp $m+1$ bound for digit sets with few continuations~\cite{GoelG}; the sharp bound $\HH S^j_V(K)\le m+j$ whenever $j\ge m$ or $k\le 2j$ (and in particular the bound $2$ for $S^1_V(K)$ when $m=1$), together with sharpness examples for all $m\ge 1$ and $1\le j<k$~\cite{null}; and in~\cite{GoelV}, sharp high-order bounds from $j=O((\ln m)^2)$ unconditionally and $j=O(\ln m)$ assuming the translated tube maximal estimate of~\cite[Corollary~9.1]{wave}, together with low-plane-dimension zero-length bounds $m+1.3$, $m+1.600$, $m+1.805$, and $m+1.974$ for $k=3,4,5,6$ that all depended on~\cite[Corollary~9.1]{wave}.
 
 \begin{table}[t]
 \centering
@@ -209,7 +210,7 @@ Fix integers $k\ge 2$, $m_0\ge 1$, and a real number $d\ge 0$ with $m_0+d\ge k$.
 Then the same statement holds at every integer codimension $m\ge 1$. The identical implication holds with $S^j_V(K)$ in place of $S_V(K)$ throughout for any fixed real $0<j\le k$, and also when restricted to compact sets satisfying $\HH K\le m+h$, $\dim_{\mathrm P} K\le m+h'$, or both, for fixed $h,h'\ge 0$. Moreover, for fixed $d$ (and fixed $j$ and ambient-dimension caps), proving the bound at one integer $m_0=m_0(k)\ge\max\{1,k-d\}$ along any unbounded sequence of plane dimensions $k$ yields it for all $m\ge 1$ and $k\ge 2$ in range (with $k\ge j$ in the $S^j_V$ version).
 \end{theorem}
 
-Theorem~\ref{thm:red} is proved in Appendix~\ref{app:A2} (Theorem~\ref{A2:aj:reduction}). Notice that at $d=1$, proving Yuming He's $m+1$ conjecture for $k$-planes at the single codimension $m_0=k-1$ (for instance, in $\R^5$ when $k=3$) would settle it for every codimension $m\ge 1$.
+Theorem~\ref{thm:red} is proved in Appendix~\ref{app:A2} (Theorem~\ref{A2:aj:reduction}). Notice that at $d=1$, proving the $m+1$ singleton-section bound for $k$-planes at the single codimension $m_0=k-1$ (for instance, in $\R^5$ when $k=3$) would settle it for every codimension $m\ge 1$.
 
 Our fifth main theorem bounds the joint Hausdorff dimension of all point--direction pairs $(V,x)$ lying on small affine sections, simultaneously accounting for all directions including exceptional ones.
 
@@ -325,10 +326,8 @@ $K\subset\R^{m+3}$, almost every $V\in G(m+3,3)$ satisfies
 \]
 \end{theorem}
 
-Yuming He asked if almost surely the points of $K$ with
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$.
-All such points lie in $S_V^1(K)$. The question remains open
-in general. The estimate of \cite[Appendix~D]{GoelV} gives $m+1$ when
+In particular, $S_V^1(K)$ contains all singleton-section points
+$x\in K$ with $K\cap(x+V)=\{x\}$. The estimate of \cite[Appendix~D]{GoelV} gives $m+1$ when
 $\HH K\le m+2$. For arbitrary $K$, Theorem~\ref{A1:ai:main}
 improves the bound $m+13/10$ in \cite[Appendix~Y, Theorem~Y.1.1]{GoelV}.
 
@@ -1527,10 +1526,9 @@ write
 \]
 Here $\Hm^j$ is Hausdorff measure, $\HH$ denotes Hausdorff
 dimension, and directions carry invariant probability
-on $G(m+k,k)$. Yuming He asked whether for every such $K$,
-almost every $V$ satisfies $\HH S_V(K)\le m+1$.
-The exceptional directions may depend on $K$. For fixed $k$, how many
-ambient dimensions must we consider? Our first result
+on $G(m+k,k)$. For the almost-every-$V$ singleton-section bound
+$\HH S_V(K)\le m+1$ (where the exceptional directions may depend on $K$),
+how many ambient dimensions must we consider for fixed $k$? Our first result
 shows that a single dimension suffices.
 
 \begin{theorem}\label{A2:aj:reduction}
@@ -2893,10 +2891,8 @@ $K\subset\R^{m+3}$, almost every $V\in G(m+3,3)$ satisfies
 \]
 \end{theorem}
 
-Yuming He asked whether for every such $K$, for almost
-every $V$ the points $x$ of $K$ with $K\cap(x+V)=\{x\}$
-have Hausdorff dimension at most $m+1$. These points
-belong to $S_V^1(K)$. The question is open in general.
+The singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 For $m=1$ the bound $m+1$ for $S_V^1(K)$ follows from
 \cite[Theorem~1.2]{null}. At any $m$ the bound
 $\max\{m+1,(m+\dim_{\rm P} K)/2\}$ of
@@ -4123,10 +4119,8 @@ $V\in G(m+k,k)$,
 
 The preceding excesses over $m$ in
 Appendix~\ref{app:A2}, Theorem~A2.1.2 were $3-\sqrt2$, $1.802$ and
-$1.973$. Yuming He asked for the bound $m+1$ on the points
-where $K\cap(x+V)=\{x\}$ for almost every direction.
-These points lie in $S_V^1(K)$. The question remains open
-in general. For $m=1$ the stronger bound $m+1$ follows
+$1.973$. In particular, all singleton-section points $x\in K$
+with $K\cap(x+V)=\{x\}$ lie in $S_V^1(K)$. For $m=1$ the stronger bound $m+1$ follows
 from \cite[Theorem~1.2]{null}.
 
 \subsubsection{The three-plane reduction and starting estimates}
@@ -5208,10 +5202,8 @@ $a_k<1/2-1/(2\sqrt{k-2})$ for $k\ge11$.
 
 All dimension ranges for $M(p)$ are over integers.
 The exceptional directions may depend on $K$.
-Yuming He asked whether for every fixed compact $K$ and
-almost every $V$ the points with $K\cap(x+V)=\{x\}$ have
-dimension at most $m+1$. They lie in $S_V^1(K)$. The
-question remains open in general. At $m=1$ the bound $m+1$
+All singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ lie in $S_V^1(K)$. At $m=1$ the bound $m+1$
 for $S_V^1(K)$ follows from \cite[Theorem~1.2]{null}.
 
 Theorem~\ref{A5:am:small} improves the respective excesses
@@ -6108,10 +6100,8 @@ $\Hm^1(K\cap(x+V))=0$. Here $\Hm^1$ denotes one-dimensional
 Hausdorff measure and $\HH$ denotes Hausdorff dimension.
 The Grassmannian carries invariant probability.
 The exceptional directions may depend on the compact set.
-Yuming He asked whether, for every fixed compact $K$
-and almost every $V$, the points with $K\cap(x+V)=\{x\}$
-have dimension at most $m+1$. They belong to $S_V^1(K)$.
-The question remains open in general.
+All singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 \begin{theorem}\label{A6:an:main}
 Write $b_3$ for the unique root of $3b^3-15b^2+11b-2=0$
@@ -7488,9 +7478,7 @@ $k$-plane $V$, put
 \]
 Here $\Hm^1$ denotes one-dimensional Hausdorff measure and
 $\HH$ denotes Hausdorff dimension. The points with
-$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$. Yuming He asked if,
-for $k\ge2$, these singleton points have dimension at most
-$m+1$ for almost every $V$. The question remains open in general.
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 We use the translated tube maximal estimate $M(p)$ of
 \cite[Corollary~9.1]{wave} as a hypothesis for each required integer $p$. For
@@ -8630,11 +8618,9 @@ $K\subset\R^{m+k}$ and a linear $k$-plane $V$ put
 \]
 Here $\Hm^1$ denotes one-dimensional Hausdorff measure,
 $\HH$ denotes Hausdorff dimension, and $G(m+k,k)$ carries
-invariant probability. Yuming He asked whether, for every
-fixed $K$ and almost every $V$, the set of points $x$ with
-$K\cap(x+V)=\{x\}$ has dimension at most $m+1$.
-These points belong to $S_V^1(K)$. The question remains open
-in general. The direction exception may depend on $K$.
+invariant probability. The singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$, and the exceptional
+set of directions may depend on $K$.
 
 \begin{theorem}\label{A8:ap:main}
 For each integer $m\ge1$ and compact $K\subset\R^{m+3}$,
@@ -10939,11 +10925,8 @@ a linear $k$-plane $V$ put
 \]
 Here $\Hm^1$ is one-dimensional Hausdorff measure, $\HH$ denotes
 Hausdorff dimension, and the direction law on the Grassmannian
-$G(m+k,k)$ is invariant probability. Yuming He asked whether,
-for each fixed $K$ and almost every $V$, the set of points $x\in K$
-with $K\cap(x+V)=\{x\}$ has dimension at most $m+1$ for $k\ge2$.
-These points belong to $S_V^1(K)$. The sharp question stays open
-in general.
+$G(m+k,k)$ is invariant probability. In particular, all singleton-section points $x\in K$
+with $K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 \begin{theorem}\label{A9:aq:main}
 For every integer $m\ge1$ and compact $K\subset\R^{m+3}$,
@@ -12041,11 +12024,8 @@ a linear $k$-plane $V$ put
 \]
 Here $\Hm^1$ is one-dimensional Hausdorff measure, $\HH$ denotes
 Hausdorff dimension, and the direction law on the Grassmannian
-$G(m+k,k)$ is invariant probability. Yuming He asked whether,
-for each fixed $K$ and almost every $V$, the set of points $x\in K$
-with $K\cap(x+V)=\{x\}$ has dimension at most $m+1$ for $k\ge2$.
-These points belong to $S_V^1(K)$. The sharp question stays open
-in general.
+$G(m+k,k)$ is invariant probability. In particular, all singleton-section points $x\in K$
+with $K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 \begin{theorem}\label{A10:ar:main}
 For every integer $m\ge1$ and compact $K\subset\R^{m+3}$,
@@ -13324,11 +13304,8 @@ a linear $k$-plane $V$ put
 \]
 Here $\Hm^1$ is one-dimensional Hausdorff measure, $\HH$ denotes
 Hausdorff dimension, and the direction law on the Grassmannian
-$G(m+k,k)$ is invariant probability. Yuming He asked whether,
-for each fixed $K$ and almost every $V$, the set of points $x\in K$
-with $K\cap(x+V)=\{x\}$ has dimension at most $m+1$ for $k\ge2$.
-These points belong to $S_V^1(K)$. The sharp question stays open
-in general.
+$G(m+k,k)$ is invariant probability. In particular, all singleton-section points $x\in K$
+with $K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 \begin{theorem}\label{A11:as:main}
 For every integer $m\ge1$ and compact $K\subset\R^{m+3}$,
@@ -14909,12 +14886,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The sharp question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2852$ in
 Appendix~\ref{app:A11}, Theorem~A11.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -15613,11 +15586,8 @@ $V$ put
 Here $\Hm^1$ denotes one-dimensional Hausdorff measure, $\HH$
 is Hausdorff dimension and the direction law is invariant
 probability on the Grassmannian $G(m+4,4)$.
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact $K\subset\R^{m+k}$ and almost every $V\in G(m+k,k)$
-the points $x\in K$ with $K\cap(x+V)=\{x\}$ have dimension at
-most $m+1$. When $k=4$ these points belong to $S_V^1(K)$.
-The sharp question remains open in general.
+In particular, all singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 Write $M(p)$ for the translated tube maximal estimate of
 \cite[Corollary~9.1]{wave} in integer dimension $p$.
@@ -16654,12 +16624,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The sharp question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2838$ in
 Appendix~\ref{app:A12}, Theorem~A12.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -17260,12 +17226,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The sharp question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2835$ in
 Appendix~\ref{app:A14}, Theorem~A14.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -17977,12 +17939,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2834$ in
 Appendix~\ref{app:A15}, Theorem~A15.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -18836,11 +18794,8 @@ $V$ put
 Here $\Hm^1$ denotes one-dimensional Hausdorff measure, $\HH$
 is Hausdorff dimension and the direction law is invariant
 probability on the Grassmannian $G(m+4,4)$.
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact $K\subset\R^{m+k}$ and almost every $V\in G(m+k,k)$
-the points $x\in K$ with $K\cap(x+V)=\{x\}$ have dimension at
-most $m+1$. When $k=4$ these points belong to $S_V^1(K)$.
-The $m+1$ question remains open in general.
+In particular, all singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 Write $M(p)$ for the translated tube maximal estimate of
 \cite[Corollary~9.1]{wave} in integer dimension $p$.
@@ -20017,12 +19972,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2784$ in
 Appendix~\ref{app:A16}, Theorem~A16.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -20673,12 +20624,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.276$ in
 Appendix~\ref{app:A18}, Theorem~A18.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -21034,12 +20981,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.27525$ in
 Appendix~\ref{app:A19}, Theorem~A19.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -21424,12 +21367,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.27125$ in
 Appendix~\ref{app:A20}, Theorem~A20.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -21797,12 +21736,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.27$ in
 Appendix~\ref{app:A21}, Theorem~A21.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -22140,11 +22075,8 @@ $V$ put
 Here $\Hm^1$ denotes one-dimensional Hausdorff measure, $\HH$
 is Hausdorff dimension and the direction law is invariant
 probability on the Grassmannian $G(m+4,4)$.
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact $K\subset\R^{m+k}$ and almost every $V\in G(m+k,k)$
-the points $x\in K$ with $K\cap(x+V)=\{x\}$ have dimension at
-most $m+1$. When $k=4$ these points belong to $S_V^1(K)$.
-The $m+1$ question remains open in general.
+In particular, all singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 Write $M(p)$ for the translated tube maximal estimate of
 \cite[Corollary~9.1]{wave} in integer dimension $p$.
@@ -23080,11 +23012,8 @@ $V$ put
 Here $\Hm^1$ denotes one-dimensional Hausdorff measure, $\HH$
 is Hausdorff dimension and the direction law is invariant
 probability on the Grassmannian $G(m+4,4)$.
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact $K\subset\R^{m+k}$ and almost every $V\in G(m+k,k)$
-the points $x\in K$ with $K\cap(x+V)=\{x\}$ have dimension at
-most $m+1$. When $k=4$ these points belong to $S_V^1(K)$.
-The $m+1$ question remains open in general.
+In particular, all singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$.
 
 Write $M(p)$ for the translated tube maximal estimate of
 \cite[Corollary~9.1]{wave} in integer dimension $p$.
@@ -24023,12 +23952,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2695$ in
 Appendix~\ref{app:A22}, Theorem~A22.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -24296,12 +24221,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.26935$ in
 Appendix~\ref{app:A25}, Theorem~A25.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -24553,12 +24474,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2691$ in
 Appendix~\ref{app:A26}, Theorem~A26.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -24961,12 +24878,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2688$ in
 Appendix~\ref{app:A27}, Theorem~A27.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -25513,12 +25426,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2684$ in
 Appendix~\ref{app:A28}, Theorem~A28.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -26152,12 +26061,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.2683$ in
 Appendix~\ref{app:A29}, Theorem~A29.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -26942,10 +26847,7 @@ For every integer $m\ge1$ and every compact $K\subset\R^{m+4}$,
 \]
 \end{theorem}
 
-The exceptional set can depend on $K$. Yuming He asked whether
-for sections consisting of a single point the bound $m+1$
-holds for every $k\ge2$ and almost every direction.
-This remains open in general. For four-planes the packing
+The exceptional set can depend on $K$. For four-planes the packing
 estimate in \cite[Appendix~A, Theorem~A.1.1]{GoelV} gives $m+2$ without
 a restriction on $K$. It can be stronger for smaller packing
 dimension. At $m=1$ the bound two holds by
@@ -27301,10 +27203,7 @@ and every compact $K\subset\R^{m+4}$,
 \]
 \end{theorem}
 
-The exceptional directions may depend on $K$. Yuming He
-asked for the almost-everywhere bound $m+1$ on points
-whose section consists of that point alone, for $k\ge2$.
-This remains open in general. For four-planes the bound
+The exceptional directions may depend on $K$. For four-planes the bound
 in Theorem~\ref{A32:bo:main} was obtained in
 Appendix~\ref{app:A24}, Theorem~A24.1.1 assuming translated tube maximal
 estimates, for example in dimensions four through six.
@@ -28192,9 +28091,6 @@ estimate of Guth, Wang and Zahl
 In particular it needs no four-dimensional Kakeya hypothesis.
 It improves on the general bound $m+1.94$ from a partial
 four-dimensional tube estimate in Appendix~\ref{app:A31}, Theorem~A31.1.1.
-Yuming He asked for the bound $m+1$ on the points whose
-section consists of that point alone, for each $k\ge2$
-and almost every direction. This remains open in general.
 For $m=1$ the bound two for $S_V(K)$ is known by
 \cite[Theorem~1.2]{null}.
 
@@ -28791,11 +28687,9 @@ At $k=9$ we obtain the stronger bound $\HH S^1_V(K)\le m+4$.
 \end{theorem}
 
 The set $S^1_V(K)$ contains the points whose section is
-a singleton. Yuming He asked for the bound $m+1$ for
-these points for every $k\ge2$. This remains open in
-general. The estimate $m+k/2$ for singleton sections is
-due to He, and \cite[Appendix~A, Theorem~A.1.1]{GoelV} gives
-$m+\max\{j,k/2\}$ for $S^j_V(K)$.
+a singleton, and \cite[Appendix~A, Theorem~A.1.1]{GoelV} gives
+$m+\max\{j,k/2\}$ for $S^j_V(K)$ (improving on the general $m+k/2$
+singleton-section bound recalled in Section~\ref{sec:intro}).
 Our first estimate starts from the four-plane result
 of Appendix~\ref{app:A33}, Theorem~A33.1.1. It uses the set estimate
 of Guth, Wang and Zahl \cite[Theorem~1.1 and Remark~1.2]{shading}.
@@ -29467,10 +29361,7 @@ For $k=4$ we have $\HH S_V(K)\le m+1.620$ for almost every $V$.
 \end{theorem}
 
 This improves $m+5.036/3$ in Appendix~\ref{app:A33}, Theorem~A33.1.1
-under the same input \cite[Theorem~1.1 and Remark~1.2]{shading}.
-Yuming He asked for the bound $m+1$ on the points whose
-section is a singleton, for every $k\ge2$ and almost every
-direction. The general question remains open. When $m=1$
+under the same input \cite[Theorem~1.1 and Remark~1.2]{shading}. When $m=1$
 the stronger bound two holds for almost every $V$ at both
 $k=4$ and $k=5$ by
 \cite[Theorem~1.2]{null}.
@@ -30341,10 +30232,6 @@ Appendix~\ref{app:A35}, Theorem~A35.1.1 under the same inputs.
 For $m=1$ the bound two for almost every $V$ is known
 by \cite[Theorem~1.2]{null}.
 The exceptional directions may depend on $K$.
-Yuming He asked whether for every compact set in $\R^{m+k}$
-with integers $m\ge1$ and $k\ge2$ the points on singleton sections have
-dimension at most $m+1$ for almost every $k$-plane
-direction. This remains open in general.
 
 The three-dimensional set estimate enters as in
 Appendix~\ref{app:A3}, Subsubsection~A3.2.1 through
@@ -31005,10 +30892,8 @@ that induction and all the indicated orders with the same
 product bound. Earlier estimates such as
 Appendix~\ref{app:A34}, Theorem~A34.1.1 can be stronger at small $k$.
 The term $m+j$ is sharp by \cite[Appendix~A, Subsection~A.1]{GoelV}.
-Yuming He asked whether, for each fixed compact $K$
-and $k\ge2$, the points of $K$ on singleton sections
-have dimension at most $m+1$ for almost every $V$.
-This remains open in general. These points belong to $S^1_V(K)$.
+In particular, the points of $K$ on singleton sections
+belong to $S^1_V(K)$.
 
 \subsection{An estimate at one frequency}
 
@@ -31426,11 +31311,7 @@ $K\subset\R^{m+k}$,
 \]
 \end{theorem}
 
-The exceptional set may depend on $K$. Yuming He asked
-whether the points of $K$ on singleton sections have
-dimension at most $m+1$ for almost every $V$ for each fixed
-compact $K$ and all $m\ge1$, $k\ge2$. This remains open in
-general. For $m=1$ the stronger bound two for $S_V(K)$
+The exceptional set may depend on $K$. For $m=1$ the stronger bound two for $S_V(K)$
 is known by \cite[Theorem~1.2]{null}.
 
 The estimate in Theorem~\ref{A38:bu:main} was obtained
@@ -32016,9 +31897,6 @@ form of Appendix~\ref{app:A3}, Subsubsection~A3.2.1. We use no translated
 tube maximal estimate. For $j=1$ the displayed bound
 of Theorem~\ref{A39:bv:sharp} is Appendix~\ref{app:A38}, Theorem~A38.1.1.
 It covers the points whose section is a singleton.
-Yuming He asked whether those points have dimension at
-most $m+1$ for each fixed compact set and almost every
-direction when $k\ge2$. This remains open in general.
 
 \subsection{One line after the intermediate projection}\label{A39:bv:prod}
 
@@ -33057,9 +32935,6 @@ in Appendix~\ref{app:A35}, Theorem~A35.1.2 assumes a separate weighted
 exclusion. Neither that hypothesis nor the full Kakeya
 maximal conjecture is required here. For $m=1$ in Theorem~\ref{A40:bw:five} use the
 stronger bound two from \cite[Theorem~1.2]{null}.
-Yuming He asked whether, for each compact set and almost
-every direction, the points whose section is a singleton
-have dimension at most $m+1$ when $k\ge2$. The general question remains open.
 
 \begin{theorem}\label{A40:bw:high}
 For $14\le k\le24$ and $1\le j\le5$ we have
@@ -33619,11 +33494,7 @@ The exceptional set of directions may depend on $K$.
 For $m=1$ the bound two follows from
 \cite[Theorem~1.2]{null}. For $m\ge2$ the theorem improves
 the estimate $m+1.592$ of Appendix~\ref{app:A36}, Theorem~A36.1.1
-with the same directional input. Yuming He asked whether
-for every fixed compact set in $\R^{m+k}$, with $m\ge1$
-and $k\ge2$, the points on singleton sections have dimension
-at most $m+1$ for almost every $k$-plane direction.
-This remains open in general.
+with the same directional input.
 
 Our directional estimate is \cite[Theorem~1.1 and Remark~1.2]{shading}
 as used in Appendix~\ref{app:A3}, Subsubsection~A3.2.1 and in the
@@ -34304,11 +34175,7 @@ including $m=2$. The previous estimate with these
 directional inputs is $m+1.9968$ in Appendix~\ref{app:A40}, Theorem~A40.1.1.
 For $m=1$ use the stronger bound two of \cite[Theorem~1.2]{null}.
 The smaller estimate $m+1.780$ of Appendix~\ref{app:A35}, Theorem~A35.1.2
-uses an additional weighted exclusion. Yuming He asked
-whether the points of a fixed compact subset of $\R^{m+k}$
-whose section is a singleton have dimension at most $m+1$
-for almost every $k$-plane direction, for all $m\ge1$, $k\ge2$.
-The general question remains open.
+uses an additional weighted exclusion.
 
 \paragraph{The general column estimate.}
 Use a bounded chart of $m$ by $k$ matrices with integers
@@ -34991,11 +34858,7 @@ known by \cite[Theorem~1.2]{null}. For $m\ge2$ the estimate
 improves the bound $m+1.9945$ of Appendix~\ref{app:A42}, Theorem~A42.1.1
 with the same directional inputs.
 The smaller bound $m+1.780$ in Appendix~\ref{app:A35} uses an
-additional weighted hypothesis. Yuming He asked whether
-for each fixed compact set in $\R^{m+k}$ the points on
-singleton sections have dimension at most $m+1$ for
-almost every $k$-plane direction, for integers $m\ge1$
-and $k\ge2$. This remains open in general.
+additional weighted hypothesis.
 
 The directional inputs are \cite[Theorem~1.1 and Remark~1.2]{shading}
 as in Appendix~\ref{app:A3}, Subsubsection~A3.2.1, and the norm estimate
@@ -35519,12 +35382,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.268$ in
 Appendix~\ref{app:A30}, Theorem~A30.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -36511,12 +36370,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 The theorem improves the bound $m+1.267$ in
 Appendix~\ref{app:A44}, Theorem~A44.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -37297,12 +37152,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 Theorem~\ref{A46:cc:main} improves the bound $m+1.26675$ of
 Appendix~\ref{app:A45}, Theorem~A45.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -37761,12 +37612,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 Theorem~\ref{A47:cd:main} improves the bound $m+19/15$ of
 Appendix~\ref{app:A46}, Theorem~A46.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -38347,12 +38194,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 Theorem~\ref{A48:ce:main} improves the bound $m+1.2666$ of
 Appendix~\ref{app:A47}, Theorem~A47.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -39407,12 +39250,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 Theorem~\ref{A49:ce:main} improves the bound $m+1.2665$ of
 Appendix~\ref{app:A48}, Theorem~A48.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -40883,12 +40722,8 @@ for almost every $V\in G(m+3,3)$,
 \]
 \end{theorem}
 
-For integers $m\ge1$ and $k\ge2$, Yuming He asked whether for
-each compact set $K$ in dimension $m+k$ the points $x\in K$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$ for almost
-every $V\in G(m+k,k)$. For $k=3$ these points belong
-to $S_V^1(K)$. The $m+1$ question remains open in general.
-The exceptional directions may depend on $K$.
+All singleton-section points $x\in K$ with $K\cap(x+V)=\{x\}$
+belong to $S_V^1(K)$, and the exceptional directions may depend on $K$.
 
 Theorem~\ref{A50:ce:main} improves the bound $m+1.2664$ of
 Appendix~\ref{app:A49}, Theorem~A49.1.1 for $m\ge2$. At $m=1$ the stronger
@@ -42950,11 +42785,8 @@ For every integer $m\ge1$ and every compact $K\subset\R^{m+3}$,
 \]
 \end{theorem}
 
-Yuming He asked whether, for each compact set in $\R^{m+k}$,
-$k\ge2$, the points $x$ satisfying $K\cap(x+V)=\{x\}$
-have Hausdorff dimension at most $m+1$ for almost every
-$k$-plane direction. This remains open in general. For $k=3$
-these points belong to $S_V^1(K)$. For $m=1$ we retain the
+The singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$. For $m=1$ we retain the
 stronger bound two of \cite[Theorem~1.2]{null}. For $m\ge2$
 Theorem~\ref{A51:ch:main} improves $m+1.2662$ in
 Appendix~\ref{app:A50}, Theorem~A50.1.1. The proof here needs no numerical
@@ -43932,12 +43764,8 @@ every $V$,
                    \HH S_V^1(K)\le m+1.24999 .
 \]
 \end{theorem}
-The exceptional directions may depend on $K$. Yuming He
-asked whether, in dimension $m+k$ with $k\ge2$, for almost
-every $k$-plane direction $V$ the points $x$ satisfying
-$K\cap(x+V)=\{x\}$ have dimension at most $m+1$.
-For $k=3$ these points belong to $S_V^1(K)$.
-The general question remains open. At $m=1$ the stronger
+The exceptional directions may depend on $K$. The singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$. At $m=1$ the stronger
 bound two for the union of zero-length sections holds by \cite[Theorem~1.2]{null}.
 
 For $m\ge2$ this improves the bound $m+5/4$ of
@@ -44780,11 +44608,7 @@ For $j\ge1$ use $N_j\subseteq I_j$.
 \paragraph{Unrestricted families.}
 For $X=K$ and all affine $k$-planes, $a=m$. In particular
 if $P\le m+2$, the pairs on sections of zero length have
-dimension at most $mk+m+1$ for $k\ge2$.
-Yuming He asked whether for every compact $K$ the points on
-singleton sections have dimension at most $m+1$ for almost
-every $k$-plane direction, $k\ge2$. This remains open in
-general. The results above concern the dimension in the
+dimension at most $mk+m+1$ for $k\ge2$. The results above concern the dimension in the
 product, with no directions removed. Slicing by the
 direction recovers the almost-everywhere estimates of
 \cite[Appendix~A, Theorem~A.1.1]{GoelV} for null sections and
@@ -45480,12 +45304,8 @@ $K\subset\R^{m+3}$, for almost every $V\in G(m+3,3)$,
                  \HH S_V^1(K)\le m+1.228 .
 \]
 \end{theorem}
-The exceptional directions may depend on $K$. Yuming He
-asked whether, in $\R^{m+k}$ with $k\ge2$, the points
-where $K\cap(x+V)=\{x\}$ have dimension at most $m+1$
-for almost every $k$-plane direction. When $k=3$ those
-points belong to $S_V^1(K)$. The general question remains
-open. For $m=1$ the stronger bound $\HH S_V^1(K)\le2$ for
+The exceptional directions may depend on $K$. The singleton-section points $x\in K$ with
+$K\cap(x+V)=\{x\}$ belong to $S_V^1(K)$. For $m=1$ the stronger bound $\HH S_V^1(K)\le2$ for
 almost every three-plane follows from \cite[Theorem~1.2]{null}.
 For $m\ge2$ our estimate
 improves the bound $m+1.24999$ in Appendix~\ref{app:A52}, Theorem~\ref{A52:ci:main}.
@@ -46556,15 +46376,10 @@ for almost every $V$ with respect to invariant probability
 on $G(m+3,3)$.
 \end{theorem}
 
-Yuming He asked whether in $\R^{m+k}$, for $k\ge2$,
-the union of the singleton parallel sections in almost
-every $k$-plane direction has dimension at most $m+1$.
 The exceptional directions may depend on the compact set.
-The theorem treats a larger set for $k=3$. For $m\ge2$ it lowers
-the bound of Appendix~\ref{app:A54} (Theorem~\ref{A54:cj:main}) from $m+1.228$ to $m+1.225$.
-The sharp question remains open. We thank Yuming He for
-bringing the question to our attention and for the earlier
-estimates and examples.
+The theorem treats $S_V^1(K)$, which contains all singleton-section
+points for $k=3$. For $m\ge2$ it lowers the bound of
+Appendix~\ref{app:A54} (Theorem~\ref{A54:cj:main}) from $m+1.228$ to $m+1.225$.
 
 \subsubsection{Reduction and conventions}
 

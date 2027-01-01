@@ -1,9 +1,9 @@
 # Unions of Zero-Length 3-Plane Sections Typically Have Dimension Below Codimension Plus 5/4
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v3` (2027-01-01)  
+**Version:** `v4` (2027-01-01)  
 **Permanent record:** https://mathpreprints.org/HCRNR.NGLVC  
-**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25862397  
+**Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25881030  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25838393
 
 ## Abstract
@@ -12,8 +12,8 @@ Let m ≥ 1 and k ≥ 2 be integers, and let K ⊂ ℝ^(m+k) be a fixed compact 
 
 ## Contents
 
-- `paper/unconditional_null_affine_sections_v3.pdf`: the paper (v3, 539 pages).
-- `paper/unconditional_null_affine_sections_v3.tex`: its LaTeX source.
+- `paper/unconditional_null_affine_sections_v4.pdf`: the paper (v4, 537 pages).
+- `paper/unconditional_null_affine_sections_v4.tex`: its LaTeX source.
 - `lean/`: placeholder folder (will hold the Lean proof of this paper when available).
 - `SHA256SUMS`: checksums of the files.
 
