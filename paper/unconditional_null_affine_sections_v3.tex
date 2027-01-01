@@ -48,12 +48,13 @@
 \vspace{0.5\baselineskip}
 
 \begin{abstract}
-Let $m\ge 1$ and $k\ge 2$ be integers, and let $K\subset\mathbb{R}^{m+k}$ be a fixed compact set. For a linear $k$-plane $V$ and an integer $1\le j<k$, let $S^j_V(K)$ be the set of points $x\in K$ whose parallel section $K\cap(x+V)$ has zero $j$-dimensional Hausdorff measure; at $j=1$ this includes all singleton section points where $K\cap(x+V)=\{x\}$. We prove unconditional dimension bounds across all plane dimensions $k$, all orders $1\le j<k$, and all codimensions $m\ge 1$, without assuming any translated tube maximal hypothesis. For three-planes ($k=3$), we prove $\dim_{\mathrm H} S^1_V(K)\le m+1.228$ for almost every $V$ via a five-scale comparison and a computer-assisted exact rational linear-inequality recurrence (specified in full in Appendix~A54 so it can be repeated from the text), together with a pure-hand proof reaching $\dim_{\mathrm H} S^1_V(K)\le m+1.24999$ (crossing the quarter threshold $m+5/4$ reached by a companion two-radius hand proof), using the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl as the only higher-dimensional Kakeya input. For higher planes, we obtain unconditional zero-length ($S^1_V(K)$) bounds $m+1.585$ at $k=4$ (using Guth, Wang, and Zahl) and $m+1.987$ at $k=5$ (adding Katz and Zahl's four-dimensional maximal estimate), together with $\dim_{\mathrm H} S^j_V(K)\le m+\max\{j,(k-1)/2\}$ for all $k\ge 5$ with sharper entries for $6\le k\le 14$, and the sharp bound $m+j$ whenever $j\ge 2$ and either $k\le 2j+1$ or $m\le j+1$ (and whenever $j\ge 5$ and either $k\le 2j+2$ or $m\le j+2$). Completely without Kakeya input, successive projections establish $\dim_{\mathrm H} S^j_V(K)\le\max\{m+j,(m+\dim_{\mathrm H} K)/2\}$ when $\min(m,k-j)\le 2^{j-1}$, $\dim_{\mathrm H} S^j_V(K)\le m+\max\{j,0.4k+0.55\}$, the golden-ratio bound $m+\alpha k+2/3$ (where $\alpha=(3-\sqrt{5})/2$) whenever $j\le(1-2\alpha)k+0.96$, and sharp $m+j$ whenever $3j\ge 2m+3$ or $5j\ge 2k+3$. We also prove an unconditional codimension reduction (a bound $m+d$ at a single $m_0\ge k-d$ implies it for every $m\ge 1$), an unconditional joint point--direction Hausdorff dimension bound $mk+(m+\dim_{\mathrm P} K)/2$ for zero-dimensional sections and $mk+\max\{m+j,(m+\dim_{\mathrm P} K)/2\}$ for integer orders $1\le j<k$ covering all pairs including exceptional directions, and, in a separate conditional theorem (together with three-dimensional Kakeya), stronger small-plane zero-length bounds: $m+1.476,m+1.711,m+1.920,m+2.0307$ for $k=4,5,6,7$ assuming OpenAI's translated tube maximal preprint, or $m+1.476$ at $k=4$ and $m+1.780$ at $k=5$ assuming OpenAI's weighted four-dimensional Kakeya preprint. Except for the sharpened three-plane bound $m+1.228$ (whose exact rational linear-program recurrence is specified in full in Appendix~A54 and which improves the pure-hand bound $m+1.24999$), all main theorems are proved completely by hand; earlier intermediate appendices superseded by these proofs also contain finite rational-arithmetic feasibility systems and verification procedures specified in full (independent reproduction requires solving for the rational multipliers). The general $m+1$ singleton-section problem remains open.\footnotemark[2]
+Let $m\ge 1$ and $k\ge 2$ be integers, and let $K\subset\mathbb{R}^{m+k}$ be a fixed compact set. For a linear $k$-plane $V$ and an integer $1\le j<k$, let $S^j_V(K)$ be the set of points $x\in K$ whose parallel section $K\cap(x+V)$ has zero $j$-dimensional Hausdorff measure; at $j=1$ this includes all singleton section points where $K\cap(x+V)=\{x\}$. We prove unconditional dimension bounds across all plane dimensions $k$, all orders $1\le j<k$, and all codimensions $m\ge 1$, without assuming any translated tube maximal hypothesis. For three-planes ($k=3$), we prove $\dim_{\mathrm H} S^1_V(K)\le m+1.225$ for almost every $V$ via a two-count strip estimate at two scales and two computer-assisted exact rational linear-program recurrences (specified in full in Appendix~A55 so they can be repeated from the text, refining the five-scale bound $m+1.228$ of Appendix~A54), together with a pure-hand proof reaching $\dim_{\mathrm H} S^1_V(K)\le m+1.24999$ (crossing the quarter threshold $m+5/4$ reached by a companion two-radius hand proof), using the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl as the only higher-dimensional Kakeya input. For higher planes, we obtain unconditional zero-length ($S^1_V(K)$) bounds $m+1.585$ at $k=4$ (using Guth, Wang, and Zahl) and $m+1.987$ at $k=5$ (adding Katz and Zahl's four-dimensional maximal estimate), together with $\dim_{\mathrm H} S^j_V(K)\le m+\max\{j,(k-1)/2\}$ for all $k\ge 5$ with sharper entries for $6\le k\le 14$, and the sharp bound $m+j$ whenever $j\ge 2$ and either $k\le 2j+1$ or $m\le j+1$ (and whenever $j\ge 5$ and either $k\le 2j+2$ or $m\le j+2$). Completely without Kakeya input, successive projections establish $\dim_{\mathrm H} S^j_V(K)\le\max\{m+j,(m+\dim_{\mathrm H} K)/2\}$ when $\min(m,k-j)\le 2^{j-1}$, $\dim_{\mathrm H} S^j_V(K)\le m+\max\{j,0.4k+0.55\}$, the golden-ratio bound $m+\alpha k+2/3$ (where $\alpha=(3-\sqrt{5})/2$) whenever $j\le(1-2\alpha)k+0.96$, and sharp $m+j$ whenever $3j\ge 2m+3$ or $5j\ge 2k+3$. We also prove an unconditional codimension reduction (a bound $m+d$ at a single $m_0\ge k-d$ implies it for every $m\ge 1$), an unconditional joint point--direction Hausdorff dimension bound $mk+(m+\dim_{\mathrm P} K)/2$ for zero-dimensional sections and $mk+\max\{m+j,(m+\dim_{\mathrm P} K)/2\}$ for integer orders $1\le j<k$ covering all pairs including exceptional directions, and, in a separate conditional theorem (together with three-dimensional Kakeya), stronger small-plane zero-length bounds: $m+1.476,m+1.711,m+1.920,m+2.0307$ for $k=4,5,6,7$ assuming OpenAI's translated tube maximal preprint, or $m+1.476$ at $k=4$ and $m+1.780$ at $k=5$ assuming OpenAI's weighted four-dimensional Kakeya preprint. Except for the sharpened three-plane bound $m+1.225$ (whose two exact rational linear-program recurrences are specified in full in Appendix~A55, extending the $m+1.228$ recurrence of Appendix~A54 and improving the pure-hand bound $m+1.24999$), all main theorems are proved completely by hand; earlier intermediate appendices superseded by these proofs also contain finite rational-arithmetic feasibility systems and verification procedures specified in full (independent reproduction requires solving for the rational multipliers). The general $m+1$ singleton-section problem remains open.\footnotemark[2]
 \end{abstract}
 \footnotetext[1]{\raggedright Public chronology (UTC; \href{https://mathpreprints.org/HCRNR.NGLVC}{mathpreprints.org/HCRNR.NGLVC} and \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/main/timestamps}{timestamp proofs}):
 \begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
 \item \textbf{2026-12-31, 15:40 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25838394}{doi:10.5281/zenodo.25838394} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v1}{GitHub v1}
 \item \textbf{2027-01-01, 06:20 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25859317}{doi:10.5281/zenodo.25859317} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v2}{GitHub v2}
+\item \textbf{2027-01-01, 09:15 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25862397}{doi:10.5281/zenodo.25862397} (latest \href{https://doi.org/10.5281/zenodo.25838393}{25838393}) \textperiodcentered{} \href{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v3}{GitHub v3}
 \end{itemize}}
 \footnotetext[2]{\raggedright {\scriptsize Lean source link (when available):\\[-0.1em]\url{https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/main/lean}}}
 \setcounter{footnote}{2}
@@ -78,7 +79,7 @@ In private correspondence, Yuming He reported that this bound holds for $k=2$ an
 
 \begin{table}[t]
 \centering
-\caption{Summary of prior bounds and the main dimension bounds proved in this paper for a fixed nonempty compact $K\subset\R^{m+k}$ ($m\ge 1$, $k\ge 2$, $1\le j<k$, $H=\HH K$, $P=\dim_{\mathrm P} K$, $\alpha=(3-\sqrt{5})/2\approx 0.38197$). External inputs beyond classical analysis and~\cite{hls}: \emph{None} = Kakeya-free and unconditional; \emph{3D K} =~\cite{shading}; \emph{4D KZ} =~\cite{kz}; \emph{Wave} =~\cite[Cor.~9.1]{wave}; \emph{W4K} =~\cite{four,plank}. All terminating decimals are exact. The $m+1.228$ bound in Theorem~\ref{thm:three} is computer-assisted via exact rational linear inequalities (Appendix~\ref{app:A54}); $m+1.24999$ and the other new bounds here have hand proofs.}\label{tab:overview}
+\caption{Summary of prior bounds and the main dimension bounds proved in this paper for a fixed nonempty compact $K\subset\R^{m+k}$ ($m\ge 1$, $k\ge 2$, $1\le j<k$, $H=\HH K$, $P=\dim_{\mathrm P} K$, $\alpha=(3-\sqrt{5})/2\approx 0.38197$). External inputs beyond classical analysis and~\cite{hls}: \emph{None} = Kakeya-free and unconditional; \emph{3D K} =~\cite{shading}; \emph{4D KZ} =~\cite{kz}; \emph{Wave} =~\cite[Cor.~9.1]{wave}; \emph{W4K} =~\cite{four,plank}. All terminating decimal bounds are exact. The estimates $m+1.228$ (Appendix~\ref{app:A54}) and $m+1.225$ (Appendix~\ref{app:A55}) use computer-assisted exact rational linear programming. The bound $m+1.24999$ and the other new entries in the table have hand proofs.}\label{tab:overview}
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}llll@{}}
@@ -89,7 +90,7 @@ $S^j_V(K)$, $j\ge m$ or $k\le 2j$ ($m=j=1\Rightarrow 2$) & $m+j$ (sharp) & None 
 $S^1_V(K)$, $k=3,4,5,6$ ($m\ge 2$) & $m+\{1.3,\,1.600,\,1.805,\,1.974\}$ & Wave & \cite{GoelV} \\
 $S^j_V(K)$, $3j\ge 2m+3$ / all $1\le j<k$ & $m+j$ / $m+\max\{j,0.4k+0.55\}$ & Wave & \cite{GoelV} \\
 \addlinespace
-$S^1_V(K)$, $k=3$, all $m\ge 1$ & $m+1.228$ ($m+1.24999$ by hand; $2$ at $m=1$) & 3D K & Thm.~\ref{thm:three} \\
+$S^1_V(K)$, $k=3$, all $m\ge 1$ & $m+1.225$ ($m+1.24999$ by hand; $2$ at $m=1$) & 3D K & Thm.~\ref{thm:three} \\
 $S^1_V(K)$, $k=4$, all $m\ge 1$ & $m+1.585$ & 3D K & Thm.~\ref{thm:higher}(1) \\
 $S^1_V(K)$, $k=5$, all $m\ge 1$ & $m+1.987$ & 3D K+4D KZ & Thm.~\ref{thm:higher}(1) \\
 $S^j_V(K)$, $k\ge 5$ (and $6\le k\le 14$) & $m+\max\{j,(k-1)/2\}$ & 3D K & Thm.~\ref{thm:higher}(2) \\
@@ -112,9 +113,9 @@ $S^1_V(K)$, $k=4,5$, all $m\ge 1$ & $m+1.476$ ($k=4$), $m+1.780$ ($k=5$) & 3D K+
 \end{tabular}
 \end{table}
 
-The present paper removes the translated tube maximal hypothesis~\cite[Corollary~9.1]{wave} across the linear-order, $0.4k+0.55$, golden-ratio, low-plane-dimension, and restricted ambient-Hausdorff regimes of~\cite{GoelV}---strictly improving~\cite{GoelV}'s conditional bounds unconditionally for $k=3$ ($1.228<1.24999<1.3$) and $k=4$ ($1.585<1.600$) and opening wider unconditional sharp linear-order ranges---while adding two new structural tools (codimension reduction and joint point--direction dimension estimates). (The logarithmic sharp threshold $j=O(\ln m)$ and the sub-$1.805$ / sub-$1.974$ bounds at $k=5,6$ remain conditional.) Specifically:
+The present paper removes the translated tube maximal hypothesis~\cite[Corollary~9.1]{wave} across the linear-order, $0.4k+0.55$, golden-ratio, low-plane-dimension, and restricted ambient-Hausdorff regimes of~\cite{GoelV}---strictly improving~\cite{GoelV}'s conditional bounds unconditionally for $k=3$ ($1.225<1.228<1.24999<1.3$) and $k=4$ ($1.585<1.600$) and opening wider unconditional sharp linear-order ranges---while adding two new structural tools (codimension reduction and joint point--direction dimension estimates). (The logarithmic sharp threshold $j=O(\ln m)$ and the sub-$1.805$ / sub-$1.974$ bounds at $k=5,6$ remain conditional.) Specifically:
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
-\item For three-planes ($k=3$), we push unconditionally well below the quarter threshold $m+5/4$, proving $\HH S^1_V(K)\le m+1.228$ via a five-scale comparison and an exact computer-assisted rational linear-inequality recurrence (specified in full in Appendix~\ref{app:A54} so it can be independently repeated from the text), while also giving a pure-hand proof reaching $\HH S^1_V(K)\le m+1.24999$ (strictly below the $m+1.3$ conditional bound of~\cite{GoelV} and the companion two-radius pure-hand bound $m+5/4$), using only the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl~\cite{shading} (building on Wang and Zahl~\cite{wz}) and C\'ordoba's planar comparison~\cite{cordoba}, with no translated maximal hypothesis.
+\item For three-planes ($k=3$), we push unconditionally well below the quarter threshold $m+5/4$, proving $\HH S^1_V(K)\le m+1.225$ via a two-count strip estimate at two scales and two exact computer-assisted rational linear-program recurrences (specified in full in Appendix~\ref{app:A55} so they can be independently repeated from the text, sharpening the five-scale bound $m+1.228$ of Appendix~\ref{app:A54}), while also giving a pure-hand proof reaching $\HH S^1_V(K)\le m+1.24999$ (strictly below the $m+1.3$ conditional bound of~\cite{GoelV} and the companion two-radius pure-hand bound $m+5/4$), using only the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl~\cite{shading} (building on Wang and Zahl~\cite{wz}) and C\'ordoba's planar comparison~\cite{cordoba}, with no translated maximal hypothesis.
 \item For higher plane dimensions $k\ge 4$, we establish unconditional zero-length ($S^1_V(K)$) bounds strictly below $m+k/2$ for every $k\ge 4$ ($m+1.585$ at $k=4$, $m+1.987$ at $k=5$ using~\cite{shading} and Katz--Zahl~\cite{kz}, $m+(k-1)/2$ for all $k\ge 5$, and a sharper table for $6\le k\le 14$), while for $k\ge 5$ and general integer orders $1\le j<k$ we obtain $m+\max\{j,(k-1)/2\}$ (and $m+\max\{j,d_k\}$ for $6\le k\le 14$) together with new sharp $m+j$ ranges ($k\le 2j+1$ or $m\le j+1$ for $j\ge 2$; $k\le 2j+2$ or $m\le j+2$ for $j\ge 5$).
 \item Completely without any Kakeya or wave input, successive projections recover unconditionally the linear-in-$k$, golden-ratio (for $j\le(1-2\alpha)k+0.96$ with $\alpha=(3-\sqrt{5})/2$), and $3j\ge 2m+3$ bounds, add the $5j\ge 2k+3$ and $(2k+3)/5$ bounds at $k\ge 11$, and establish the ambient Hausdorff-dimension bound $\max\{m+j,(m+\HH K)/2\}$ in the range $\min(m,k-j)\le 2^{j-1}$ (with explicit intermediate bounds $d_a$ outside it).
 \item We prove an unconditional codimension-reduction theorem showing that any bound $m+d$ at a single codimension $m_0\ge k-d$ implies the same bound for every $m\ge 1$, and an unconditional joint incidence theorem controlling $\HH\{(V,x)\}$ simultaneously across all directions (including exceptional ones).
@@ -124,19 +125,19 @@ This paper builds on the intermediate-projection method of Hong, Liang, and Shen
 
 \subsection{Main theorems}\label{sub:main}
 
-All terminating decimals denote exact rational numbers. Within the appendices, some individual arguments abbreviate $S^1_V(K)$ as $S_V(K)$; notation may vary slightly between appendices and is recalled at the start of each. The sharpened three-plane bound $m+1.228$ in Theorem~\ref{thm:three} is computer-assisted: finitely many rational linear inequalities are checked in exact rational arithmetic across $39$ rounds, and every constraint, direction, and rounding rule is specified in full in Appendix~\ref{app:A54} so that a reader can independently repeat the exclusions from the text by solving the given rational linear programs. The companion bound $m+1.24999$ in Theorem~\ref{thm:three} and all of Theorems~\ref{thm:higher}--\ref{thm:cond} are proved completely by hand without computer assistance; earlier intermediate appendices (Appendices~\ref{app:A44}--\ref{app:A50}, whose three-plane bounds $m+1.267$ down to $m+1.2662$ are superseded by Appendices~\ref{app:A51}, \ref{app:A52}, and~\ref{app:A54}) also include finite rational-arithmetic feasibility systems and verification procedures specified in full inside those appendices (independent reproduction requires solving for the rational multipliers).
+All terminating decimals denote exact rational numbers. Within the appendices, some individual arguments abbreviate $S^1_V(K)$ as $S_V(K)$; notation may vary slightly between appendices and is recalled at the start of each. The sharpened three-plane bound $m+1.225$ in Theorem~\ref{thm:three} is computer-assisted: finitely many rational linear inequalities are checked in exact rational arithmetic in two finite recurrences ($4$ rounds excluding positive loss of the limiting gain, followed by $26$ rounds reaching a contradiction), and every constraint, numerical direction, and rounding rule is specified in full in Appendix~\ref{app:A55} (improving the $39$-round bound $m+1.228$ in Appendix~\ref{app:A54} while using the framework and within-record inequalities of Appendix~\ref{app:A54} without repeating its $39$-round computation) so that a reader can independently repeat the exclusions from the text by solving the given rational linear programs. The companion bound $m+1.24999$ in Theorem~\ref{thm:three} and all of Theorems~\ref{thm:higher}--\ref{thm:cond} are proved completely by hand without computer assistance; earlier intermediate appendices (Appendices~\ref{app:A44}--\ref{app:A50}, whose three-plane bounds $m+1.267$ down to $m+1.2662$ are superseded by Appendices~\ref{app:A51}, \ref{app:A52}, \ref{app:A54}, and~\ref{app:A55}) also include finite rational-arithmetic feasibility systems and verification procedures specified in full inside those appendices (independent reproduction requires solving for the rational multipliers).
 
 Our first main theorem pushes unconditionally well below the $m+5/4$ barrier for parallel three-plane sections of zero length.
 
 \begin{theorem}[Unconditional three-plane bound below $m+5/4$]\label{thm:three}
 For every integer $m\ge 1$ and every compact set $K\subset\R^{m+3}$, for almost every $V\in G(m+3,3)$ the union $S^1_V(K)$ of all parallel sections of $K$ of zero one-dimensional Hausdorff measure satisfies
 \[
- \HH S^1_V(K)\le m+1.228.
+ \HH S^1_V(K)\le m+1.225.
 \]
-The exceptional set of directions may depend on $K$. The bound applies in particular to singleton sections $S_V(K)\subset S^1_V(K)$ and to dimension-one sections of zero length; at $m=1$ the stronger bound $\HH S^1_V(K)\le 2$ holds by~\cite[Theorem~1.2]{null}. The proof of $m+1.228$ uses no translated tube maximal hypothesis, relies on~\cite{shading} for the three-dimensional Kakeya input, and is computer-assisted via exact rational linear inequalities specified in full in Appendix~\ref{app:A54}. A completely hand-checked proof without computer assistance yields $\HH S^1_V(K)\le m+1.24999$.
+The exceptional set of directions may depend on $K$. The bound applies in particular to singleton sections $S_V(K)\subset S^1_V(K)$ and to dimension-one sections of zero length; at $m=1$ the stronger bound $\HH S^1_V(K)\le 2$ holds by~\cite[Theorem~1.2]{null}. The proof of $m+1.225$ uses no translated tube maximal hypothesis, relies on~\cite{shading} for the three-dimensional Kakeya input, and is computer-assisted via two exact rational linear-program recurrences specified in full in Appendix~\ref{app:A55} (using the framework and within-record inequalities of Appendix~\ref{app:A54}). A completely hand-checked proof without computer assistance yields $\HH S^1_V(K)\le m+1.24999$.
 \end{theorem}
 
-In Theorem~\ref{thm:three}, the strongest estimate $\HH S^1_V(K)\le m+1.228$ is proved in Appendix~\ref{app:A54} (Theorem~\ref{A54:cj:main}), extending the pure-hand bound $\HH S^1_V(K)\le m+1.24999$ of Appendix~\ref{app:A52} (Theorem~\ref{A52:ci:main}) and using the two-radius geometric framework of Appendix~\ref{app:A51} (Theorem~\ref{A51:ch:main}, which gives $m+5/4$ by hand).
+In Theorem~\ref{thm:three}, the strongest estimate $\HH S^1_V(K)\le m+1.225$ ($=m+1+9/40$) is proved in Appendix~\ref{app:A55} (Theorem~\ref{A55:ck:main}), refining the five-scale bound $\HH S^1_V(K)\le m+1.228$ of Appendix~\ref{app:A54} (Theorem~\ref{A54:cj:main}), the pure-hand bound $\HH S^1_V(K)\le m+1.24999$ of Appendix~\ref{app:A52} (Theorem~\ref{A52:ci:main}), and the companion two-radius pure-hand bound $m+5/4$ of Appendix~\ref{app:A51} (Theorem~\ref{A51:ch:main}).
 
 Our second main theorem gives unconditional bounds for $k\ge 4$ and general integer orders $1\le j<k$ using the three-dimensional Kakeya set theorem~\cite{shading} (and Katz--Zahl~\cite{kz} in Part~(1) at $k=5$), with no translated tube maximal hypothesis.
 
@@ -260,15 +261,16 @@ In Theorem~\ref{thm:cond}, Part~(1) combines Appendix~\ref{app:A24} (Theorem~\re
 
 \subsection{Organization of the paper}\label{sub:org}
 
-Section~\ref{sec:sketch} explains the architecture of the proofs. Appendices~\ref{app:A1} through~\ref{app:A54} present the complete, self-contained proofs, arranged so that each argument uses only results established earlier:
+Section~\ref{sec:sketch} explains the architecture of the proofs. Appendices~\ref{app:A1} through~\ref{app:A55} present the complete, self-contained proofs, arranged so that each argument uses only results established earlier:
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
 \item \textbf{Appendices~\ref{app:A1}--\ref{app:A30}} establish the unconditional codimension reduction (Theorem~\ref{thm:red}), replace the translated tube estimate at $k=3$ by the three-dimensional Kakeya set theorem~\cite{shading}, develop line concentration in boxes, record-scale widths, slope rectangles, matrix-row and group counts, and bracketed two-scale comparisons, yielding both the conditional small-plane bounds (Theorem~\ref{thm:cond}(1)) and the unconditional three-plane framework down to $m+1.268$.
 \item \textbf{Appendices~\ref{app:A31}--\ref{app:A43}} introduce partial Kakeya estimates~\cite{kz,moreira}, the weighted four-dimensional grid estimate (Theorem~\ref{thm:cond}(2)), output averaging, order-changing in intermediate projections, doubling/successive projections without Kakeya (Theorem~\ref{thm:elem}), retained-coordinate bounds below $m+k/2$, sharp linear-order ranges and the $6\le k\le 14$ table (Theorem~\ref{thm:higher}(2)--(4)), and the unconditional $k=4$ ($m+1.585$) and $k=5$ ($m+1.987$) bounds (Theorem~\ref{thm:higher}(1)).
 \item \textbf{Appendices~\ref{app:A44}--\ref{app:A52}} push the unconditional three-plane bound past $m+5/4$: Appendices~\ref{app:A44}--\ref{app:A50} develop strip-angle geometry and intermediate computer-assisted bounds down to $m+1.2662$, while Appendices~\ref{app:A51}--\ref{app:A52} supersede them with pure hand proofs reaching $m+5/4$ (two spatial radii) and $m+1.24999$ (crossing the quarter threshold, Theorem~\ref{thm:three}).
 \item \textbf{Appendix~\ref{app:A53}} establishes the self-contained joint point--direction Hausdorff dimension theorem (Theorem~\ref{thm:joint}).
-\item \textbf{Appendix~\ref{app:A54}} sharpens the unconditional three-plane bound to $m+1.228$ (Theorem~\ref{thm:three}) by comparing five scales simultaneously with a restricted spatial maximum, signed excess, mass-ratio comparisons under refinement, and an exact $39$-round rational linear-program recurrence specified in full.
+\item \textbf{Appendix~\ref{app:A54}} sharpens the unconditional three-plane bound to $m+1.228$ by comparing five scales simultaneously with a restricted spatial maximum, signed excess, mass-ratio comparisons under refinement, and an exact $39$-round rational linear-program recurrence specified in full.
+\item \textbf{Appendix~\ref{app:A55}} further sharpens the unconditional three-plane bound to $m+1.225$ (Theorem~\ref{thm:three}) using an actual-loss classification, paired spatial and cutoff comparisons, two-count strip estimates at two radii, a right-bracket radius-order distinction, and two exact rational linear-program recurrences ($4$ rounds excluding positive loss, followed by $26$ rounds reaching a contradiction) specified in full.
 \end{itemize}
-Within each Appendix~$\mathrm{A}\nu$ ($\nu\in\{1,\dots,54\}$), subsections are numbered $\mathrm{A}\nu.1,\mathrm{A}\nu.2,\dots$, and theorems, lemmas, propositions, corollaries, remarks, and equations are numbered within each subsection as $\mathrm{A}\nu.a.b$ and $(\mathrm{A}\nu.a.b)$. Intermediate bounds proved along the way are sharpened in later appendices and collected in their strongest forms in Theorems~\ref{thm:three}--\ref{thm:cond}.
+Within each Appendix~$\mathrm{A}\nu$ ($\nu\in\{1,\dots,55\}$), subsections are numbered $\mathrm{A}\nu.1,\mathrm{A}\nu.2,\dots$, and theorems, lemmas, propositions, corollaries, remarks, and equations are numbered within each subsection as $\mathrm{A}\nu.a.b$ and $(\mathrm{A}\nu.a.b)$ (any bare section reference inside an appendix refers to the corresponding subsection of that same appendix). Intermediate bounds proved along the way are sharpened in later appendices and collected in their strongest forms in Theorems~\ref{thm:three}--\ref{thm:cond}.
 
 \section{Idea of the proof}\label{sec:sketch}
 
@@ -283,8 +285,8 @@ For higher plane dimensions $k\ge 4$ and general orders $1\le j<k$, the main obs
 \paragraph{3. Unconditional small-plane bounds for $k=4,5$ and conditional refinements (Appendices~\ref{app:A31}--\ref{app:A36}, \ref{app:A40}--\ref{app:A43}).}
 For $k=4$, comparing two pairs of record scales with two free rows and taking the minimizing entry before passing to limits lowers the unconditional bound to $m+1.585$ using only~\cite{shading} (Appendix~\ref{app:A41}). For $k=5$, coupling the three-dimensional Kakeya input~\cite{shading} with Katz and Zahl's four-dimensional maximal estimate~\cite[Theorem~2(2)]{kz} at a common return scale shared by two linear traces and a quadratic comparison breaks $m+2$ unconditionally, reaching $m+1.987$ (Appendix~\ref{app:A43}). For the conditional bounds, combining the spatial-maximum comparison with~\cite[Corollary~9.1]{wave} and~\cite{shading} gives $m+1.476$ at $k=4$ and $m+1.711,1.920,2.0307$ at $k=5,6,7$ (Appendices~\ref{app:A8}, \ref{app:A24}), while translating the weighted four-dimensional Kakeya exclusion and reduction of~\cite{four,plank} into a finite-grid tube estimate (together with~\cite{shading}) gives $m+1.476$ at $k=4$ and $m+1.780$ at $k=5$ without~\cite{wave} (Appendices~\ref{app:A32}, \ref{app:A35}).
 
-\paragraph{4. Breaking the quarter threshold at $k=3$ and five-scale comparison (Appendices~\ref{app:A44}--\ref{app:A52} and~\ref{app:A54}).}
-For three-planes, earlier record-scale comparisons plateaued near $m+1.266$ even with finite rational feasibility certificates (Appendices~\ref{app:A44}--\ref{app:A50}). Appendix~\ref{app:A51} eliminates all computer-assisted certificates and reaches $\HH S^1_V(K)\le m+5/4$ by hand: introducing a second maximizing spatial radius, shortening slope rectangles along their long axis prior to rotation, and running a tree-potential descent across record scales force strict decrease of the record index whenever the target excess above $m+1$ exceeds $1/4$. At excess $1/4$, both the Appendix~\ref{app:A3} radius-order test used in Appendix~\ref{app:A51} and strict tree contraction degenerate, allowing a record scale to repeat in the limit. Appendix~\ref{app:A52} crosses this quarter threshold to $m+1.24999$ by hand: comparing earlier group slope rectangles simultaneously against a single maximizing spatial-cell and induced two-plane cell pair (with all earlier group labels summed out via the subpower label list at fixed spatial parent and true dyadic induced cell, paying only two free horizontal coordinates for the reverse spatial order) forces a contradiction in a global supremum analysis. To push further to $m+1.228$ (Appendix~\ref{app:A54}), we introduce a technique we call \emph{five-scale comparison}. Rather than requiring the original maximizing spatial radius to lie strictly below the induced maximizing radius, we restrict the original maximization to radii at most the induced maximizer (allowing equality), allow the restricted gain exponent to fall below half the record index, and control exceptional records by comparing column-to-individual mass ratios at the unrestricted parent and under output refinement. Each parent record simultaneously requests two pairs of scales (which may coincide in part): one pair bracketing the spatial width of its line group, and a second pair straddling the last crossing of the induced maximizing radius. Each new bound obtained by maximizing a listed form over the surviving parent cases is imposed on all five records in the next round; iterating this exact rational linear-program recurrence for $39$ rounds yields a finite contradiction at $b=57/250$.
+\paragraph{4. Breaking the quarter threshold at $k=3$, five-scale comparison, and two-count strip estimates (Appendices~\ref{app:A44}--\ref{app:A52}, \ref{app:A54}, and~\ref{app:A55}).}
+For three-planes, earlier record-scale comparisons plateaued near $m+1.266$ even with finite rational feasibility certificates (Appendices~\ref{app:A44}--\ref{app:A50}). Appendix~\ref{app:A51} eliminates all computer-assisted certificates and reaches $\HH S^1_V(K)\le m+5/4$ by hand: introducing a second maximizing spatial radius, shortening slope rectangles along their long axis prior to rotation, and running a tree-potential descent across record scales force strict decrease of the record index whenever the target excess above $m+1$ exceeds $1/4$. At excess $1/4$, both the Appendix~\ref{app:A3} radius-order test used in Appendix~\ref{app:A51} and strict tree contraction degenerate, allowing a record scale to repeat in the limit. Appendix~\ref{app:A52} crosses this quarter threshold to $m+1.24999$ by hand: comparing earlier group slope rectangles simultaneously against a single maximizing spatial-cell and induced two-plane cell pair (with all earlier group labels summed out via the subpower label list at fixed spatial parent and true dyadic induced cell, paying only two free horizontal coordinates for the reverse spatial order) forces a contradiction in a global supremum analysis. To push further to $m+1.228$ (Appendix~\ref{app:A54}), we introduce a technique we call \emph{five-scale comparison}. Rather than requiring the original maximizing spatial radius to lie strictly below the induced maximizing radius, we restrict the original maximization to radii at most the induced maximizer (allowing equality), allow the restricted gain exponent to fall below half the record index, and control exceptional records by comparing column-to-individual mass ratios at the unrestricted parent and under output refinement. Each parent record simultaneously requests two pairs of scales (which may coincide in part): one pair bracketing the spatial width of its line group, and a second pair straddling the last crossing of the induced maximizing radius. Each new bound obtained by maximizing a listed form over the surviving parent cases is imposed on all five records in the next round; iterating this exact rational linear-program recurrence for $39$ rounds yields a finite contradiction at $b=57/250$. Appendix~\ref{app:A55} pushes the bound further to $m+1.225$ ($b=9/40$) by pairing the five-scale framework with a \emph{two-count strip estimate} and an actual-loss classification. Fix a central output cell. On each surrounding annulus, count the directions through each cell and the cells met by each strip. Combining these bounds on the same weighted sum of full cell masses (giving~\eqref{A55:ck:twoaffine}) removes the unknown angular multiplicity (giving~\eqref{A55:ck:cancel}). We use the resulting estimate at two radii. A first four-round exact rational linear-program recurrence excludes strict loss of the limiting gain upon restriction (four extra levels beyond the second stage suffice); a second $26$-round recurrence, using the within-record inequalities of Appendix~\ref{app:A54} (without repeating its $39$-round computation) together with paired spatial and cutoff comparisons and a radius-order distinction at the right bracket, then closes all remaining cases.
 
 \paragraph{5. Joint point--direction incidence dimension (Appendix~\ref{app:A53}).}
 To bound $\HH I_\tau$ and $\HH N_j$ directly in $G(n,k)\times\R^n$ without discarding exceptional directions (Theorem~\ref{thm:joint}), Appendix~\ref{app:A53} adjoins the translation coordinate to the direction matrix, lifts the Frostman test measure restricted to low-dimension fibers before cutting into telescoping dyadic bands, and applies a sheared matrix coordinate change modeled on~\cite[Section~3]{hls} with its own self-contained $L^2$ square estimate.
@@ -46534,6 +46536,2245 @@ the table proves the proposition.
 A violation in dimension five supplies this very configuration
 by Subsection~\ref{A54:cj:tree}. The contradiction and the reduction
 in Subsection~\ref{A54:cj:mainsec} prove Theorem~\ref{A54:cj:main}.
+
+
+\section{Counting strips at two scales for parallel three-plane sections of zero length}\label{app:A55}
+
+\subsection{The question}\label{A55:ck:mainsec}
+
+For a compact $K\subset\R^{m+3}$ and a three-plane direction
+$V$, set
+\[
+ S^1_V(K)=\{x\in K:\Hm^1(K\cap (x+V))=0\}.
+\]
+\begin{theorem}\label{A55:ck:main}
+For every integer $m\ge1$ and every compact $K\subset\R^{m+3}$,
+\[
+                  \HH S^1_V(K)\le m+1+\frac9{40}
+\]
+for almost every $V$ with respect to invariant probability
+on $G(m+3,3)$.
+\end{theorem}
+
+Yuming He asked whether in $\R^{m+k}$, for $k\ge2$,
+the union of the singleton parallel sections in almost
+every $k$-plane direction has dimension at most $m+1$.
+The exceptional directions may depend on the compact set.
+The theorem treats a larger set for $k=3$. For $m\ge2$ it lowers
+the bound of Appendix~\ref{app:A54} (Theorem~\ref{A54:cj:main}) from $m+1.228$ to $m+1.225$.
+The sharp question remains open. We thank Yuming He for
+bringing the question to our attention and for the earlier
+estimates and examples.
+
+\subsubsection{Reduction and conventions}
+
+For $m=1$ the stronger upper bound $2$ follows from
+\cite[Theorem~1.2]{null}. For $m\ge2$ apply Appendix~\ref{app:A2}, Theorem~\ref{A2:aj:reduction}
+at $m_0=2$ with section exponent one, using $2+1.225>3$.
+It suffices to treat dimension five. Suppose the claimed
+bound fails on a positive measure set of directions.
+Take $b=9/40$, $p=1-b$, $A=1/2-b$, $n=1/(2-b)$,
+$K_0=(1+A)/2$, $c=p/b$, $C=A/b$ and
+\[
+       \alpha=\frac p{3-b},\qquad q=\frac{p-\alpha}{b+\alpha}.
+\]
+We use the construction and estimates of
+Appendix~\ref{app:A54}, Subsections~\ref{A54:cj:pre}--\ref{A54:cj:tree}, valid under the corresponding
+failure hypothesis throughout $9/40\le b\le23/100$.
+In particular, the pairing and two traces
+(\cite[Appendix~V, Lemma~V.2.1 and Subsubsection~V.4.1]{GoelV} and
+\cite[Appendix~W, Subsubsection~W.2.2]{GoelV}), the grouping
+(Appendix~\ref{app:A4}, Lemma~\ref{A4:al:thinning} and Subsubsection~A4.3.1),
+the mark (Appendix~\ref{app:A20}, Subsubsection~A20.2.2), and the planar
+grid threshold (in the proof of Appendix~\ref{app:A51}, Lemma~\ref{A51:ch:grid})
+apply with the present value of $b$; the strict radius-order conclusion
+of Appendix~\ref{app:A52}, \eqref{A52:ci:order}, is not an input.
+Their external inputs include the intermediate-projection argument of
+\cite{hls}, the product estimate of
+\cite[Appendix~D, Proposition~D.2.1 and the $m=2$ alternative in Subsubsection~D.2.3]{GoelV}, the two-plane
+estimate of \cite[Appendix~A, Theorem~A.1.1]{GoelV}, the three-dimensional set estimate of
+\cite{shading} (building on \cite{wz}), and the planar estimate of \cite{cordoba},
+as assembled in Appendices~\ref{app:A3}, \ref{app:A52}, and~\ref{app:A54}.
+
+We recall the data to specify the additional tests.
+Write $x=(y,z)\in\R^3\times\R^2$. The fixed law
+$\dd\mathsf A\,\dd\sigma_{\mathsf A}(x)$ on a bounded
+chart is supported on pairs of a graph direction and a point
+of the violating compact set on a zero-length section in that
+direction. It has a uniform individual ball bound of exponent
+$3+b$. For an independent
+uniform $\omega\in S^2$ put $v=\mathsf A\omega$,
+$\mathsf A_0=\mathsf A-v\omega^{\mathsf T}$ and
+\[
+ P_{\mathsf A}x=z-\mathsf A y,\quad
+ Ux=(\omega\cdot y,z-\mathsf A_0y),\quad
+ J=\int\sigma_{\mathsf A_0+v\omega^{\mathsf T}}\dd v .
+\]
+Use nested dyadic cells. At side $T^w$ write $D_w,Y_w$ for
+the two output cells or their inverse images, $G_{T^w}$
+for the spatial cell. The output masses under $\sigma_{\mathsf A}$
+and $J$ are $T^{2w-F_w}$ and $T^{3w-F'_w}$. The spatial masses
+under the marginal, the individual measure and $J$ are
+$T^{5w-\chi_w}$, $T^{(3+b)w+Q_{0,w}}$ and
+$T^{(3+b)w+Q_{0,w}+\phi_w}$. All mass identities allow subpowers.
+Put $\ell=F+\chi+F'$. Use every index minimizing $w-\ell_w$
+on its own tail before taking limits.
+
+In the notation of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre}, $M(L,V)$ is the
+full individual mass in the enlarged spatial and original output
+balls of radii $L,V$ about the sample. The maximal normalized
+mass $M(L,T^w)/L$ over $T^w\le L\le1$ has exponent $2w-g_w$
+at spatial exponent $k_w$. The induced maximum for $J,U$
+has exponent $3w-i'_w$ at $k'_w$. Restricting the original
+maximum to spatial exponents at least $k'_w$ gives exponent
+$2w-l_w$ at $\kappa_w$. Use the largest maximizing side in
+each choice. The mark $m_w$ is determined by the full column
+mass $T^{2w+2\kappa_w-m_w}$ at the marked pair
+$G_{T^{\kappa_w}}\cap Y_w$. It is unrelated to the ambient
+codimension. The label there has slope and scaled intercept
+widths with exponents $H_w,E_w$. We suppress the index and write
+\begin{align*}
+ r&=\kappa+H,& E&=w-\kappa-\gamma,&
+ d_c&=l-w/2,& \theta&=k'-(w-F')/2,\\
+ B&=K_0w-\kappa,& S&=2B+m,& N&=S-d_c,&
+ \mathcal M&=pw-N .
+\end{align*}
+For an earlier record $u\le w$ use
+$s=\max(u,r_w)$, $\Delta=s-r_w$, $P=s-u$,
+$\eta=(s+\gamma_w-w)_+$, $D=E_w-E_u$, $X=D-\Delta$,
+\[
+ bR=m_w+\gamma_w+b(E_w+H_w)+pE_u
+         +(1+b)\kappa_u-u+l_u-ps,\qquad
+ D^*_u=(2-b)u-2\kappa_u-l_u .
+\]
+
+All tests concern finite common selections as in
+Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:tree}. Actual order refers to the dyadic
+lists. Coincident requests use the same data. Different
+requests can have equal limiting exponents. Impose the
+tests at fixed tolerances on the logarithmic lists, restrict
+to common bins on sets of mass $T^{o(1)}$, and pass to limits.
+Each added restriction retains the marginal mass exponents in
+selected probability by summing small fractions. The two
+calculations at the end have finite depths, so we make no
+assumption about selections on an infinite tree.
+
+\subsection{Paired mass, spatial density, and nonangular comparisons}\label{A55:ck:compare}
+
+Work in the setting and common selections of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre}
+for $9/40\le b\le 23/100$, keeping the constants
+\[
+ p=1-b,\qquad A=\tfrac12-b,\qquad C=A/b,\qquad c=p/b,\qquad
+ K_0=(1+A)/2,\qquad n=\frac1{2-b} .
+\]
+All exponents are absolute in base $T\downarrow0$ and subpower factors
+are suppressed. An ordered pair $u\le v$ of requested records means
+that the actual dyadic side at $u$ is at least that at $v$ before
+taking limits, allowing actual identity $u=v$; write $h=v-u$ and
+$\Delta f=f_v-f_u$ for any indexed quantity. Throughout, $g_u$ and
+$k_u$ denote the unrestricted original gain and spatial exponent,
+$l_u=u/2+d_{c,u}$ and $\kappa_u$ the restricted original gain and
+spatial exponent ($\kappa_u\ge k'_u$), and $i'_u,k'_u$ the induced
+maximizing gain and spatial exponent. We write
+\[
+ \mathcal M_u=2\kappa_u+l_u-u-m_u,\qquad
+ \mathcal M'_u=l_u+k'_u-i'_u,\qquad
+ C_u=u+m_u-\kappa_u,\qquad
+ J_u=k'_u+F'_u-i'_u ,
+\]
+so $\mathcal M_u=l_u+\kappa_u-C_u$ and $\mathcal M'_u=l_u+J_u-F'_u$.
+Write $G_{T^u}$ for the sampled spatial cell of side $T^u$, $Q_{0,u}\ge0$
+for its individual mass deficit, and $Q_{0,s}\ge0$ for the
+corresponding spatial deficit at any dyadic side $T^s$ (in
+particular $s=r_u$). Put
+\[
+ D^\sigma_u=5u-\log_T\sigma_{\mathsf A}(G_{T^u})=(2-b)u-Q_{0,u},\qquad
+ D^J_u=5u-\log_T J(G_{T^u})=D^\sigma_u-\phi_u,
+\]
+\[
+ B^J_u=D^J_u-u-m_u,\qquad B'_u=D^J_u-k'_u-i'_u .
+\]
+For any side exponent $K\in[0,u]$ on the dyadic lists let
+$P_u(K)=G_{T^K}\cap Y_u$, and define $G_u(K)$, $A_u(K)$, and $I_u(K)$
+by
+\[
+ M(T^K,T^u)=T^{K+2u-G_u(K)+o(1)},\quad
+ A_u(K)=\max_{K\le D\le u}G_u(D),\qquad
+ J(P_u(K))=T^{3u+K-I_u(K)+o(1)} .
+\]
+In particular, $I_u(\kappa_u)=C_u$, $I_u(k'_u)=i'_u$, $A_u(\kappa_u)=l_u$,
+and $A_u(0)=g_u$.
+
+\subsubsection{Single-record bounds and the actual-loss classification}\label{A55:ck:loss}
+
+We first record the single-record inequalities for the expanded
+coordinates $(i'_u,g_u,Q_{0,u},Q_{0,r_u})$ and replace the signed
+excess indicator of Appendix~\ref{app:A54} by the actual-loss indicator.
+
+\begin{lemma}\label{A55:ck:single}
+At every requested record $u$ on a common selection,
+\begin{equation}\label{A55:ck:single-basic}
+\begin{gathered}
+ (u+F'_u)/2\le i'_u\le k'_u+F'_u,\qquad
+ C_u\le i'_u,\qquad
+ i'_u+k'_u\le\min\{u+m_u,\ D^J_u\},\\
+ (u+F_u)/2\le g_u,\qquad l_u\le g_u,\qquad
+ g_u-F'_u\le\mathcal M'_u\le\mathcal M_u,\\
+ 2\kappa_u+l_u+Q_{0,u}\le(2-b)u,\qquad
+ 3g_u-2F_u+Q_{0,u}\le(2-b)u,\\
+ \ell_u\le\tfrac7{20}u .
+\end{gathered}
+\end{equation}
+For any ordered dyadic sides $s_1\le s_2$ (in particular
+$(r_u,u)$, or $(u,s)$ and $(s,v)$ when $u\le s\le v$),
+\begin{equation}\label{A55:ck:q0-shift}
+ -(3+b)(s_2-s_1)\le Q_{0,s_2}-Q_{0,s_1}\le(2-b)(s_2-s_1) .
+\end{equation}
+Moreover, every coordinate in the seventeen-tuple
+\[
+ (u,\kappa_u,r_u,m_u,d_{c,u},\gamma_u,\ell_u,
+  Q_u,F'_u,\theta_u,F_u,\phi_u,e_u,i'_u,g_u,Q_{0,u},Q_{0,r_u})
+\]
+lies in $[0,u]$, except possibly $d_{c,u}\in[-u,u]$.
+\end{lemma}
+
+\begin{proof}
+The first line of \eqref{A55:ck:single-basic} follows from
+Appendix~\ref{app:A54}, \eqref{A54:cj:input} and~\eqref{A54:cj:mark} together with the induced maximum bound
+\[
+ J(P_u(\kappa_u))=T^{2u+2\kappa_u-m_u}=T^{3u+\kappa_u-C_u}
+ \le T^{3u+\kappa_u-i'_u-o(1)},
+\]
+which gives $C_u\le i'_u$ and hence $\mathcal M'_u\le\mathcal M_u$
+(since $P_u(\kappa_u)\subset P_u(k'_u)$ also gives the direct ratio
+comparison). That $(u+F_u)/2\le g_u$ and $l_u\le g_u$ is immediate
+from Appendix~\ref{app:A54}, \eqref{A54:cj:input} and the definition of $l_u$.
+
+For the third line of \eqref{A55:ck:single-basic}, fix either original
+maximizing pair $(K,L)\in\{(k_u,g_u),(\kappa_u,l_u)\}$. The pair at
+$K,u$ has individual mass $T^{K+2u-L+o(1)}$ and meets at most
+$O(T^{-3(u-K)})$ spatial $u$-cells by the three free horizontal
+coordinates. Summing small fractions inside each pair gives
+$\sigma_{\mathsf A}(G_{T^u})\ge T^{5u-2K-L+o(1)}$, i.e.
+\begin{equation}\label{A55:ck:dsigma-single}
+ D^\sigma_u\ge 2K+L .
+\end{equation}
+Taking $(K,L)=(\kappa_u,l_u)$ gives $2\kappa_u+l_u+Q_{0,u}\le(2-b)u$;
+taking $(K,L)=(k_u,g_u)$ with $k_u\ge g_u-F_u$ gives
+$3g_u-2F_u+Q_{0,u}\le(2-b)u$.
+
+For \eqref{A55:ck:q0-shift}, the lower bound follows from
+$\sigma_{\mathsf A}(G_{T^{s_2}})\le\sigma_{\mathsf A}(G_{T^{s_1}})$
+(nesting of spatial cells), and the upper bound from covering
+$G_{T^{s_1}}$ by $O(T^{-5(s_2-s_1)})$ cells $G_{T^{s_2}}$ and
+discarding small fractions.
+
+For $\ell_u\le\frac7{20}u$, distinguish whether $d_{c,u}\ge F_u/2$ or
+$d_{c,u}<F_u/2$. If $d_{c,u}\ge F_u/2$, then
+Appendix~\ref{app:A54}, \eqref{A54:cj:input}, \eqref{A54:cj:mark}, \eqref{A54:cj:cover}, and~\eqref{A54:cj:groupbound} give $2B_u\ge d_{c,u}\ge F_u/2$,
+$m_u\le S_u-2B_u$, and $S_u\le Au-b r_u\le(A-bn)u$; since
+$\ell_u\le 2p u-2\phi_u+F_u\le 2S_u-2d_{c,u}+F_u\le 2S_u$, this gives
+\begin{equation}\label{A55:ck:ord-bounds}
+ \ell_u\le 2(A-bn)u\le\frac{421}{1420}u<\frac3{10}u,\qquad
+ \theta_u\le m_u\le\frac{A-bn}{1+bn}u\le\frac{421}{3200}u
+\end{equation}
+using $r_u\ge\kappa_u\ge n(u+m_u)$ for the second estimate. If
+$d_{c,u}<F_u/2$, then $l_u<g_u$ so $k_u<k'_u$ in actual order;
+refining the global maximizing pair at $k_u$ to $P_u(k'_u)$ and
+$P_u(\kappa_u)$ as in Appendix~\ref{app:A54}, Subsubsection~A54.2.3 gives
+\[
+ (1+b)u/2+pF_u/2\le g_u+bk_u\le\mathcal M'_u\le l_u+m_u-F'_u
+ \le u/2+S_u\le pu-br_u .
+\]
+With $r_u\ge nu$ this yields $pF_u\le(1-3b-2bn)u$, hence
+$F_u<\frac1{10}u$ on $[9/40,23/100]$. By Appendix~\ref{app:A54}, \eqref{A54:cj:input} and
+$\phi_u\ge\mathcal M_u\ge(1+b)u/2+pF_u/2$, we obtain
+$\ell_u\le 2pu-2\phi_u+F_u\le(1-3b)u+bF_u\le(\frac{13}{40}+\frac{23}{1000})u
+<\frac7{20}u$.
+
+For $g_u-F'_u\le\mathcal M'_u$: if $g_u=l_u$, then
+$g_u-F'_u=l_u-F'_u\le l_u+J_u-F'_u=\mathcal M'_u$ since $J_u\ge0$; if
+$g_u>l_u$, then $k_u<k'_u$ gives $g_u\le(1+b)g_u-bF_u\le g_u+bk_u\le
+\mathcal M'_u$ as $g_u\ge F_u$.
+
+Finally, for the box bounds on the four added entries,
+$0\le i'_u\le u+m_u-k'_u\le u$ since $m_u\le pu-\phi_u\le(1-3b)u/2
+<k'_u$; $0\le g_u\le(2-b)u/3+2F_u/3\le u$ from
+\eqref{A55:ck:single-basic} and $F_u\le\ell_u\le\frac7{20}u$; and
+$0\le Q_{0,u},Q_{0,r_u}\le pu<u$ from $m_u+\phi_u+Q_{0,u}\le pu$ and
+$m_u+\gamma_u+Q_{0,r_u}\le pr_u$.
+\end{proof}
+
+We now classify records by actual loss rather than by the sign of
+$d_{c,u}-F_u/2$. At each record $u$, set
+\[
+ e_u=\begin{cases} 0 & \text{if } g_u=l_u \text{ in limiting units,}\\
+                   u & \text{if } g_u>l_u \text{ in limiting units.}
+     \end{cases}
+\]
+Every exceptional record of Appendix~\ref{app:A54} satisfies $d_{c,u}<F_u/2$,
+hence $l_u<(u+F_u)/2\le g_u$ and $e_u=u$, while records with
+$d_{c,u}\ge F_u/2$ may have either $e_u=0$ or $e_u=u$. In particular,
+the upper row $d_{c,u}-F_u/2\le u-e_u$ of Appendix~\ref{app:A54}, \eqref{A54:cj:indicator} is
+dropped.
+
+\begin{lemma}[Cutoff cap]\label{A55:ck:cap}
+For any requested record $v$ and any dyadic exponent $K\in[0,v]$,
+\begin{equation}\label{A55:ck:cap-eq}
+ G_v(K)\le\min\bigl\{g_v,\ l_v+(k'_v-K)_+\bigr\} .
+\end{equation}
+In particular, whenever $g_v>l_v$ in limiting units, $g_v+k_v\le l_v+k'_v$.
+\end{lemma}
+
+\begin{proof}
+That $G_v(K)\le g_v$ is immediate from global maximality, and
+$G_v(K)\le l_v$ for $K\ge k'_v$ by admissibility in the restricted
+maximum. Assume $K<k'_v$ in actual order. By bounded overlap of fixed
+enlargements, the original pair at $(K,v)$ has individual mass
+$T^{K+2v-G_v(K)+o(1)}$ and meets $O(T^{K-v})$ induced $v$-cells.
+Summing small fractions inside each original pair gives
+$\sigma_{\mathsf A}(P_v(K))\ge T^{3v-G_v(K)+o(1)}$. By the induced
+maximum at competitor $T^K$, $J(P_v(K))\le T^{3v+K-i'_v-o(1)}$.
+Refining the full ratio from $P_v(K)$ to $P_v(k'_v)\subset P_v(K)$ as
+in Appendix~\ref{app:A54}, Subsubsection~A54.3.1, using $J(P_v(k'_v))\ge T^{3v+k'_v-i'_v}$
+and $\sigma_{\mathsf A}(P_v(k'_v))\le T^{3v-l_v-o(1)}$, yields
+\[
+ G_v(K)+K-i'_v\le l_v+k'_v-i'_v ,
+\]
+which cancels $i'_v$ and proves \eqref{A55:ck:cap-eq}. When $g_v>l_v$,
+necessarily $k_v<k'_v$ in actual order, so taking $K=k_v$ gives
+$g_v+k_v\le l_v+k'_v$.
+\end{proof}
+
+\begin{proposition}[Actual-loss inequalities]\label{A55:ck:loss-prop}
+At every record $u$ with the actual-loss indicator $e_u\in\{0,u\}$,
+writing $\nu=1/2-2b$,
+\begin{equation}\label{A55:ck:loss-rows}
+\begin{gathered}
+ 0\le g_u-l_u\le\nu e_u,\qquad
+ F_u/2-d_{c,u}\le\nu e_u,\qquad
+ \theta_u+d_{c,u}\ge be_u/2,\\
+ b e_u/2+pF_u/2+F'_u-\theta_u-d_{c,u}\le u-e_u,\qquad
+ r_u\le Cu-e_u/2,\\
+ (1+b)g_u-bF_u-\mathcal M'_u\le u-e_u,\qquad
+ 2g_u-F_u-l_u-k'_u\le u-e_u .
+\end{gathered}
+\end{equation}
+Furthermore, on both branches $e_u\in\{0,u\}$,
+\begin{equation}\label{A55:ck:loss-chord}
+ g_u-l_u\le\frac{1-4b}{1-3b}\,J_u\le\frac4{13}\,J_u
+ \le\frac25\bigl(J_u+bF_u/2\bigr),
+\end{equation}
+and if $d_{c,u}\ge F_u/2$ then $g_u-l_u\le\frac18 J_u$.
+\end{proposition}
+
+\begin{proof}
+If $e_u=0$, then $g_u=l_u\ge(u+F_u)/2$, so $d_{c,u}\ge F_u/2\ge0$,
+$\theta_u+d_{c,u}\ge0$, $r_u\le Cu$, and \eqref{A55:ck:loss-chord} holds
+by $J_u\ge0$. For the guarded rows at $e_u=0$, use $F'_u\le\ell_u\le u$
+and $pF_u/2\le d_{c,u}$ for the fourth row; for the sixth,
+$(1+b)g_u-bF_u-\mathcal M'_u\le b(g_u-F_u)+(i'_u-k'_u)\le bu+F'_u\le u$
+since $g_u\le u$ and $F'_u\le\frac7{20}u$; for the seventh,
+$2g_u-F_u-l_u-k'_u=l_u-F_u-k'_u\le u$.
+
+Suppose now $e_u=u$, so $g_u>l_u$ and hence $k_u<k'_u$ in actual
+order. As in Appendix~\ref{app:A54}, Subsubsection~A54.2.3, refining the global
+maximizing parent at $k_u$ to $P_u(k'_u)$ and $P_u(\kappa_u)$ gives
+\[
+ (1+b)u/2+pF_u/2\le(1+b)g_u-bF_u\le g_u+bk_u
+ \le\min\{\mathcal M'_u,\ \mathcal M_u\}.
+\]
+This directly yields $(1+b)g_u-bF_u\le\mathcal M'_u$, while
+Lemma~\ref{A55:ck:cap} with $k_u\ge g_u-F_u$ gives
+$2g_u-F_u\le g_u+k_u\le l_u+k'_u$. Using $\mathcal M'_u=l_u+k'_u-i'_u
+\le u/2+d_{c,u}+\theta_u-F'_u$ gives
+$\theta_u+d_{c,u}\ge bu/2+pF_u/2+F'_u$, hence $\theta_u+d_{c,u}\ge bu/2$
+and $S_u\ge m_u+d_{c,u}\ge\theta_u+d_{c,u}\ge bu/2$, which by group
+area $S_u+br_u\le Au$ forces $r_u\le Cu-u/2$. Since
+$k'_u\le\kappa_u\le K_0u-d_{c,u}/2$, the same bound gives
+$d_{c,u}\ge-\nu u+pF_u+F'_u$, whence $F_u/2-d_{c,u}\le\nu u$.
+
+For $g_u-l_u\le\nu u$ and \eqref{A55:ck:loss-chord} on $e_u=u$, the
+inequality $g_u+bk_u\le\mathcal M'_u=l_u+J_u-F'_u$ yields
+\[
+ g_u-l_u\le J_u-F'_u-bk_u .
+\]
+Because $J_u\le\theta_u\le m_u\le pu-\phi_u-Q_{0,u}$ and
+$\phi_u\ge\mathcal M_u\ge(1+b)u/2+pF_u/2$, we have
+\begin{equation}\label{A55:ck:J-upper}
+ J_u\le m_u\le\frac{1-3b}{2}\,u-\frac{p}{2}\,F_u-Q_{0,u}
+ \le\frac{1-3b}{2}(u-F_u).
+\end{equation}
+Using $k_u\ge g_u-F_u\ge(u-F_u)/2$ gives both
+$g_u-l_u\le(\frac{1-3b}{2}-\frac b2)u=\nu u$ and
+\[
+ g_u-l_u\le J_u-\frac b2(u-F_u)
+ \le\left(1-\frac b{1-3b}\right)J_u=\frac{1-4b}{1-3b}\,J_u
+ \le\frac4{13}\,J_u
+\]
+on $[9/40,23/100]$, proving \eqref{A55:ck:loss-rows} and
+\eqref{A55:ck:loss-chord}. If in addition $d_{c,u}\ge F_u/2$, then
+$2B_u\ge F_u/2$, $2B_u+m_u+br_u\le Au$, and $r_u\ge n(u+m_u)$ give
+$(1+bn)m_u\le(A-bn)u-F_u/2$, so
+$J_u\le m_u\le\frac{421}{3200}(u-F_u)$ (as
+$\frac{A-bn}{1+bn}\le\frac{421}{3200}<\frac1{2(1+bn)}$ on
+$[9/40,23/100]$). Inserting $k_u\ge g_u-F_u\ge(u-F_u)/2+(g_u-l_u)$
+into $g_u-l_u\le J_u-bk_u$ gives
+$(1+b)(g_u-l_u)\le J_u-\frac b2(u-F_u)\le(1-\frac{360}{421})J_u
+<\frac{1+b}{8}J_u$.
+\end{proof}
+
+\subsubsection{Gain increments and chains of records}\label{A55:ck:chains}
+
+We now compare restricted, global, and induced gains across an ordered
+pair $u\le v$ and along any finite chain of prescribed records.
+
+\begin{proposition}[Two-sided gain comparisons and chains]\label{A55:ck:chain-prop}
+Let $u\le v$ be ordered records on a common selection, with $h=v-u$.
+\begin{enumerate}
+\item[(a)] For any dyadic cutoff $K\in[0,u]$,
+\begin{align}
+ A_v(K)-A_u(K) &\ge \max\{\Delta F,\ \Delta F'\}, \label{A55:ck:cut-step}\\
+ A_u(K)+\max\{\Delta F,\ \Delta i'\} &\le l_v+(k'_v-K)_+ . \label{A55:ck:cut-term}
+\end{align}
+In particular, taking $K=0$ gives $\Delta g\ge\max\{\Delta F,\Delta F'\}$
+and $g_u-F'_u\le\mathcal M'_v$; taking $K=\kappa_u$ gives
+\begin{equation}\label{A55:ck:gain-down}
+ l_u-l_v+\max\{\Delta F,\ \Delta i'\}\le(k'_v-\kappa_u)_+ .
+\end{equation}
+\item[(b)] For any prescribed finite chain
+$u=u_0\le u_1\le\cdots\le u_r=v$ and any split $0\le s\le r$,
+\begin{equation}\label{A55:ck:chain}
+ l_u-l_v
+ +\sum_{j=1}^{s}\max\{F_{u_j}-F_{u_{j-1}},\ F'_{u_j}-F'_{u_{j-1}}\}
+ +\max\{F_v-F_{u_s},\ i'_v-i'_{u_s}\}
+ \le (k'_v-\kappa_u)_+ .
+\end{equation}
+\item[(c)] In the reverse direction,
+\begin{equation}\label{A55:ck:gain-up}
+ l_v-l_u\le 2h+(k'_u-\kappa_v)_+,\qquad \Delta g\le 2h .
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) For the $\Delta F$ bound in \eqref{A55:ck:cut-step}, let $D\in[K,u]$
+attain $A_u(K)=G_u(D)$. At fixed matrix, the sampled original
+$u$-cell has full mass $T^{2u-F_u+o(1)}$ and each contributing
+original $v$-child has full mass $T^{2v-F_v+o(1)}$, so there are at
+most $T^{-2h+\Delta F-o(1)}$ such children. Restricting the original
+pair at $(D,u)$ to its children over the same spatial parent $G_{T^D}$
+and summing small fractions yields $G_v(D)\ge G_u(D)+\Delta F$,
+whence $A_v(K)\ge A_u(K)+\Delta F$.
+
+For the $\Delta F'$ bound in \eqref{A55:ck:cut-step}, we first note that
+the individual mass of $P_u(K)$ has exponent $3u-A_u(K)$: the upper
+bound follows by the axis shell average of Appendix~\ref{app:A54}, Subsubsection~A54.2.2
+at the prescribed upper side $T^K$, and the lower bound from
+$P_u(D)\subset P_u(K)$ where $D\in[K,u]$ attains $A_u(K)$, using the
+central fraction on the original pair at $D$ and the count of
+$O(T^{D-u})$ induced $u$-cells. At fixed axis and complementary
+columns, the full column bins leave at most $T^{-3h+\Delta F'-o(1)}$
+contributing induced $v$-children inside a given induced $u$-cell;
+this count persists after fixing the matrix and spatial $T^K$-parent.
+Summing small individual fractions over these children inside $P_u(K)$
+shows that the typical child $P_v(K)$ has individual mass at least
+$T^{3v-A_u(K)-\Delta F'+o(1)}$, so comparison with the shell upper
+bound at $(K,v)$ gives $A_v(K)\ge A_u(K)+\Delta F'$.
+
+For \eqref{A55:ck:cut-term}, the $\Delta F$ term follows from
+\eqref{A55:ck:cut-step} and Lemma~\ref{A55:ck:cap} at $D\in[K,u]$ attaining
+$A_u(K)$, since $G_v(D)\le l_v+(k'_v-D)_+\le l_v+(k'_v-K)_+$. For the
+$\Delta i'$ term, put $D=\min(K,k'_v)$. By containment
+$P_u(K)\subset P_u(D)$, the pair $P_u(D)$ has individual mass at least
+$T^{3u-A_u(K)+o(1)}$, and by the induced maximum at $u$ its column
+mass is at most $T^{3u+D-i'_u-o(1)}$. Refining the full ratio from
+$P_u(D)$ to $P_v(k'_v)\subset P_u(D)$ (since $D\le k'_v$ and $u\le v$)
+gives
+\[
+ A_u(K)+D-i'_u\le l_v+k'_v-i'_v,
+\]
+i.e.\ $A_u(K)+\Delta i'\le l_v+(k'_v-K)_+$. All tests are simultaneous
+over the logarithmic choices of $K,D$. Taking $K=0$ gives
+$\Delta g\ge\max\{\Delta F,\Delta F'\}$, whence
+$g_u-F'_u\le g_v-F'_v\le\mathcal M'_v$ by Lemma~\ref{A55:ck:single}.
+
+(b) Iterate \eqref{A55:ck:cut-step} along $u_0\le\cdots\le u_s$ with the
+fixed cutoff $K=\kappa_u$, and apply \eqref{A55:ck:cut-term} from $u_s$ to
+$v$ with the same cutoff $K=\kappa_u$.
+
+(c) For the first inequality in \eqref{A55:ck:gain-up}, if $\kappa_v\le u$
+in actual order, enlarge the later original output cell at spatial
+side $T^{\kappa_v}$ to side $T^u$. By nesting of centered balls,
+\[
+ T^{\kappa_v+2v-l_v+o(1)}\le M(T^{\kappa_v},T^v)
+ \le M(T^{\kappa_v},T^u)=T^{\kappa_v+2u-G_u(\kappa_v)+o(1)},
+\]
+so $l_v\le 2h+G_u(\kappa_v)\le 2h+l_u+(k'_u-\kappa_v)_+$ by
+Lemma~\ref{A55:ck:cap}. If $\kappa_v>u$, the individual ball bound gives
+$l_v\le 2v-(2+b)\kappa_v\le 2(v-u)-bu\le 2h+l_u$. The same argument at
+$k_v$ (using $G_u(k_v)\le g_u$) yields $\Delta g\le 2h$.
+\end{proof}
+
+\begin{remark}\label{A55:ck:ip-lower}
+By Lemma~\ref{A55:ck:single} and Proposition~\ref{A55:ck:spatial-prop} below,
+for any ordered pair $u\le v$ the induced increment $\Delta i'$
+admits the three lower bounds
+\[
+ \Delta i'\ge\Delta F',\qquad
+ \Delta i'\ge\tfrac12(h+\Delta F')-\theta_u,\qquad
+ \Delta i'\ge\tfrac12(h+\Delta F')-m_u+\theta_u ,
+\]
+using $i'_v\ge(v+F'_v)/2$, $i'_u\le k'_u+F'_u$, and
+$i'_u\le u+m_u-k'_u$. These supply the relaxed terminal choices in
+\eqref{A55:ck:chain} when $i'$ is eliminated.
+\end{remark}
+
+\subsubsection{Spatial density increments and marked-parent bounds}\label{A55:ck:spatial-sec}
+
+We next bound changes in the spatial densities $D^J_u$ and
+$D^\sigma_u$, together with the mark comparisons needed on ordered
+pairs.
+
+\begin{proposition}[Spatial density increments]\label{A55:ck:spatial-prop}
+Let $u\le v$ be ordered records on a common selection, with $h=v-u$.
+\begin{enumerate}
+\item[(a)] For the column spatial density and induced gain,
+\begin{equation}\label{A55:ck:dj-inc}
+ \Delta D^J\ge\max\bigl\{\Delta i'+(k'_v-u)_+,\ \Delta\chi\bigr\},\qquad
+ \Delta i'\ge\Delta F' .
+\end{equation}
+\item[(b)] For any dyadic cutoff $K\in[0,u]$,
+\begin{equation}\label{A55:ck:cut-spatial}
+ \Delta D^J\ge I_v(K)-I_u(K),\qquad
+ \Delta D^\sigma\ge A_v(K)-A_u(K)\ge I_v(K)-I_u(K),
+\end{equation}
+and consequently
+\begin{equation}\label{A55:ck:bj-bounds}
+ B^J_u\le B^J_v+2(\kappa_v-\kappa_u)_+,\qquad
+ B^J_u\le B'_v+2(k'_v-\kappa_u)_+ .
+\end{equation}
+\item[(c)] For the individual spatial density, $\Delta D^\sigma\le 5h$,
+and for both $(K,L)=(k_v,g_v)$ and $(K,L)=(\kappa_v,l_v)$,
+\begin{align}
+ \Delta D^\sigma &\ge L-g_u+2(K-u)_+, \label{A55:ck:ds-global}\\
+ \Delta D^\sigma &\ge l_v-l_u-(k'_u-\kappa_v)_++2(\kappa_v-u)_+ .
+                                      \label{A55:ck:ds-local}
+\end{align}
+In particular $\Delta g\le\Delta D^\sigma$.
+\item[(d)] At the marked pairs,
+\begin{align}
+ u+m_u+\Delta F' &\le v+m_v+2(\kappa_u-\kappa_v)_+, \label{A55:ck:mark-fwd}\\
+ m_v-m_u &\le 2h \qquad\text{whenever } \kappa_v\le\kappa_u .
+                                                    \label{A55:ck:mark-rev}
+\end{align}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) For $\Delta D^J\ge\Delta\chi$, a spatial $u$-cell contains at most
+$T^{-5h+\Delta\chi-o(1)}$ spatial $v$-cells in the full spatial
+marginal bins; summing small $J$-fractions over these children at
+fixed axis and complementary columns gives $\Delta D^J\ge\Delta\chi$.
+
+For $\Delta D^J\ge\Delta i'+(k'_v-u)_+$, put $K=k'_v$. If $K\le u$,
+fixing $G_{T^u}$ fixes its spatial $T^K$-ancestor and leaves boundedly
+many induced $u$-cells. At fixed axis and complementary columns, each
+passing $P_u(K)$ has column mass at most $T^{3u+K-i'_u-o(1)}$, while
+each occupied child $P_v(K)$ has column mass $T^{3v+K-i'_v+o(1)}$,
+leaving at most $T^{-3h+\Delta i'-o(1)}$ occupied children $Y_v$.
+Inside $G_{T^u}$ and over each $Y_v$, the two remaining horizontal
+coordinates leave $O(T^{-2h})$ spatial $v$-cells, so summing small
+$J$-fractions gives $\Delta D^J\ge\Delta i'$. If $K>u$, then $P_v(K)$
+meets $O(T^{-2(v-K)})$ spatial $v$-cells, giving
+$J(G_{T^v})\ge T^{5v-K-i'_v+o(1)}$, while $G_{T^u}$ meets boundedly
+many induced $u$-cells so $J(G_{T^u})\le T^{4u-i'_u-o(1)}$ by the
+competitor at scale $u$; thus $\Delta D^J\ge\Delta i'+K-u$.
+
+For $\Delta i'\ge\Delta F'$, fix the earlier induced parent at $k'_u$
+and refine $Y_u$ to its at most $T^{-3h+\Delta F'-o(1)}$ contributing
+induced $v$-children under $J$. Summing small $J$-fractions yields
+\[
+ J(P_v(k'_u))\ge T^{3v+k'_u-i'_u-\Delta F'+o(1)},
+\]
+whence $i'_v\ge i'_u+\Delta F'$.
+
+(b) Counting contributing children $Y_v$ in $Y_u$ over the common
+spatial $T^K$-parent (at most $T^{-3h+I_v(K)-I_u(K)-o(1)}$ under $J$,
+and $T^{-3h+A_v(K)-A_u(K)-o(1)}$ under $\sigma_{\mathsf A}$) together
+with $O(T^{-2h})$ spatial $v$-cells per $Y_v$ inside $G_{T^u}$ proves the
+first two inequalities of \eqref{A55:ck:cut-spatial}; refining the ratio
+from $P_u(K)$ to $P_v(K)$ gives $A_v(K)-A_u(K)\ge I_v(K)-I_u(K)$.
+For any $K_1\le K_2\le v$, nesting $P_v(K_2)\subset P_v(K_1)$ gives
+$I_v(K_2)-I_v(K_1)\le K_2-K_1$, while covering $P_v(K_1)$ by
+$O(T^{-2(K_2-K_1)})$ spatial $T^{K_2}$-cells over $Y_v$ and summing
+small $J$-fractions gives $I_v(K_1)-I_v(K_2)\le K_2-K_1$. Thus
+$|I_v(K_1)-I_v(K_2)|\le|K_2-K_1|$. Setting $K=\kappa_u$ in
+\eqref{A55:ck:cut-spatial} and comparing $I_v(\kappa_u)$ with
+$I_v(\kappa_v)=C_v$ or $I_v(k'_v)=i'_v$ yields
+\[
+ \Delta D^J\ge R-C_u-|J_0-\kappa_u|
+\]
+for $(J_0,R)=(\kappa_v,C_v)$ and $(k'_v,i'_v)$, which rearranges to
+\eqref{A55:ck:bj-bounds} since $B^J_u=D^J_u-\kappa_u-C_u$ and
+$B'_v=D^J_v-k'_v-i'_v$.
+
+(c) Nesting $G_{T^v}\subset G_{T^u}$ gives $\Delta D^\sigma\le 5h$. For
+\eqref{A55:ck:ds-global}, if $K>u$, then $\sigma_{\mathsf A}(G_{T^u})\le
+T^{3u-g_u-o(1)}$ (competitor at $u$) gives $D^\sigma_u\le 2u+g_u$,
+which combined with \eqref{A55:ck:dsigma-single} at $v$ yields
+$\Delta D^\sigma\ge 2K+L-2u-g_u$. If $K\le u$, then $G_{T^u}$ fixes its
+$T^K$-ancestor and meets boundedly many original $u$-cells, each with
+pair mass at most $T^{K+2u-g_u-o(1)}$; disjointness leaves at most
+$T^{-2h+L-g_u-o(1)}$ contributing original $v$-children, each meeting
+$O(T^{-3h})$ spatial $v$-cells inside $G_{T^u}$, so summing small
+individual fractions gives $\Delta D^\sigma\ge L-g_u$.
+
+For \eqref{A55:ck:ds-local}, if $\kappa_v>u$, then
+$D^\sigma_u\le(2-b)u\le 2u+l_u$ and \eqref{A55:ck:dsigma-single} give
+$\Delta D^\sigma\ge l_v-l_u+2(\kappa_v-u)$. If $\kappa_v\le u$, the
+same count with $G_u(\kappa_v)$ in place of $g_u$ gives
+$\Delta D^\sigma\ge l_v-G_u(\kappa_v)$, and Lemma~\ref{A55:ck:cap}
+completes the proof. Taking $(K,L)=(k_v,g_v)$ in \eqref{A55:ck:ds-global}
+gives $\Delta g\le\Delta D^\sigma$.
+
+(d) For \eqref{A55:ck:mark-fwd}, fix the earlier marked pair
+$P_u(\kappa_u)$, refine $Y_u$ to its at most $T^{-3h+\Delta F'-o(1)}$
+contributing children $Y_v$, and subdivide the spatial parent to the
+finer of $T^{\kappa_u},T^{\kappa_v}$ (costing $O(T^{-2(\kappa_v-\kappa_u)_+})$
+spatial cells over $Y_v$); summing small $J$-fractions gives
+$2v+2\kappa_v-m_v\le 2u+2\kappa_u-m_u+3h-\Delta F'+2(\kappa_v-\kappa_u)_+$,
+which simplifies to \eqref{A55:ck:mark-fwd} using
+$2(\kappa_v-\kappa_u)_+-2(\kappa_v-\kappa_u)=2(\kappa_u-\kappa_v)_+$.
+
+For \eqref{A55:ck:mark-rev}, assume $\kappa_v\le\kappa_u$ in actual order.
+Then $P_v(\kappa_v)\subset G_{T^{\kappa_v}}\cap Y_u$, and over $Y_u$
+the larger spatial parent $G_{T^{\kappa_v}}$ is covered by
+$O(T^{-2(\kappa_u-\kappa_v)})$ spatial cells of side $T^{\kappa_u}$.
+Each such cell containing a passing witness has full column mass at
+most $T^{2u+2\kappa_u-m_u-o(1)}$ on $Y_u$. Summing over those cells
+bounds the retained column mass of $P_v(\kappa_v)$ by
+$T^{2u+2\kappa_v-m_u-o(1)}$, while the subpower marginal comparison
+keeps its lower exponent at $2v+2\kappa_v-m_v+o(1)$; hence
+$m_v-m_u\le 2h$.
+\end{proof}
+
+\begin{remark}\label{A55:ck:radius-spatial}
+If a record $w$ has $r_w$ bracketed by ordered records
+$u\le r_w\le v$, then \eqref{A55:ck:q0-shift} bounds $Q_{0,r_w}$ from
+both $Q_{0,u}$ and $Q_{0,v}$. Moreover, covering $G_{T^{r_w}}$ by
+$O(T^{-5(v-r_w)})$ spatial $v$-cells and summing small $J$-fractions
+gives $D^J_{r_w}\le D^J_v$ (even when $r_w$ is not a record). Combined
+with the spatial label inequality
+$m_w+\gamma_w+Q_{0,r_w}+\phi_{r_w}\le pr_w$ (keeping $Q_{0,r_w}$ in
+Appendix~\ref{app:A54}, \eqref{A54:cj:spatial}), this yields
+\[
+ m_w+\gamma_w+\phi_v+Q_{0,v}-(2-b)(v-r_w)\le pr_w .
+\]
+\end{remark}
+
+\subsubsection{Linearized cutoff and penalty reductions}\label{A55:ck:reductions}
+
+When the relative order of $\kappa_u$ and $k'_v$ is not fixed by a
+table branch, we replace positive-part penalties by branch-free linear
+bounds, sharpening both the universal slopes and the zero-loss slopes
+available once $e_u=0$ has been established at $b=9/40$.
+
+Put $d=h-\Delta F'$, so $0\le d\le h$ by monotonicity of record cost
+and of $F$ and $\chi$, and set
+\[
+ V=l_u-l_v+\Delta i',\qquad
+ \lambda=\frac{1-3b/2-n}{1-3b/2-1/2},\qquad
+ \lambda_{\rm ord}=\frac{15491}{29891} .
+\]
+At $b=9/40$, $n=40/71$, $\lambda=563/923$, and
+$\lambda_{\rm ord}\approx .51825$.
+
+\begin{proposition}[Cutoff chords]\label{A55:ck:cutoff}
+For every ordered pair $u\le v$ and every $b\in[9/40,23/100]$,
+\begin{equation}\label{A55:ck:cutoff-univ}
+ (k'_v-\kappa_u)_+\le nh+\lambda\theta_v,\qquad
+ (k'_u-\kappa_v)_+\le\lambda\theta_u .
+\end{equation}
+If in addition $e_v=0$ (resp.\ $e_u=0$), then
+\begin{equation}\label{A55:ck:cutoff-zero}
+ (k'_v-\kappa_u)_+\le nh+\lambda_{\rm ord}\theta_v,\qquad
+ (k'_u-\kappa_v)_+\le\lambda_{\rm ord}\theta_u .
+\end{equation}
+In particular, substituting \eqref{A55:ck:cutoff-univ} or
+\eqref{A55:ck:cutoff-zero} into \eqref{A55:ck:gain-down}, \eqref{A55:ck:gain-up},
+\eqref{A55:ck:bj-bounds}, and \eqref{A55:ck:ds-local} yields branch-free
+linear bounds for all ordered pairs (with $B^J_u-B'_v\le 2nh+2\lambda_{\rm ord}\theta_v$
+at $e_v=0$).
+\end{proposition}
+
+\begin{proof}
+Since $\kappa_u\ge nu=n(v-h)$ and $\kappa_v\ge nv\ge nu$, we have
+$(k'_v-\kappa_u)_+\le(k'_v-nv)_++nh$ and
+$(k'_u-\kappa_v)_+\le(k'_u-nu)_+$. At any record $w$,
+$k'_w\le\kappa_w\le(1-3b/2)w$ (from $l_w\ge 2bw$ and $2\kappa_w+l_w\le(2-b)w$)
+and $k'_w\le w/2+\theta_w$. By convexity of $t\mapsto(t-nw)_+$ on
+$[w/2,(1-3b/2)w]$, we have
+$(k'_w-nw)_+\le\lambda(k'_w-w/2)\le\lambda\theta_w$ whenever
+$k'_w\ge w/2$, and $0\le\lambda\theta_w$ otherwise; this proves
+\eqref{A55:ck:cutoff-univ}.
+
+When $e_w=0$, we have $d_{c,w}\ge F_w/2$, so \eqref{A55:ck:ord-bounds}
+gives $\theta_w\le\frac{421}{3200}w$. On $[9/40,23/100]$,
+$n-1/2=b/(2(2-b))\ge 9/142$, whence
+$(n-1/2)w\ge\frac{9}{142}\cdot\frac{3200}{421}\theta_w
+=\frac{14400}{29891}\theta_w$ and
+\[
+ k'_w-nw\le\theta_w-(n-1/2)w
+ \le\left(1-\frac{14400}{29891}\right)\theta_w=\lambda_{\rm ord}\theta_w .
+\]
+Since $\lambda_{\rm ord}\theta_w\ge0$, taking positive parts gives
+$(k'_w-nw)_+\le\lambda_{\rm ord}\theta_w$, proving
+\eqref{A55:ck:cutoff-zero}.
+\end{proof}
+
+\begin{proposition}[Sharp reductions for $V$ and $l_u-l_v+\Delta F'$]\label{A55:ck:v-prop}
+Let $u\le v$ be ordered records on a common selection and
+$9/40\le b\le 23/100$.
+\begin{enumerate}
+\item[(a)] Universally for all ordered pairs,
+\begin{align}
+ V &\le [\,\theta_v+d/2-F'_u-br_u\,]_+\le[\,\theta_v+d/2-bnu\,]_+,
+                                                      \label{A55:ck:v-raw}\\
+ l_u-l_v+\Delta F' &\le [\,J_v-br_u-F'_u\,]_+
+                    \le\frac{203}{923}\,J_v+bnh,      \label{A55:ck:dfp-all}\\
+ V &\le\left(\frac12+bn\right)d+\frac13\,\theta_v .   \label{A55:ck:v-all}
+\end{align}
+\item[(b)] Whenever $u\ge nv$ (in particular when $u$ is the right
+bracket $t$ of $w$ and $v\in\{w,x,y\}$, or when $(u,v)$ is a
+consecutive pair),
+\begin{equation}\label{A55:ck:v-close}
+ V\le\theta_v+\left(\frac12-\frac{bn^2}{1-n}\right)d .
+\end{equation}
+\item[(c)] Whenever $(u,v)$ is a consecutive pair (so $u-\ell_u=v-\ell_v$),
+\begin{equation}\label{A55:ck:v-consec}
+\begin{gathered}
+ l_u-l_v+\Delta F'\le\frac12\,J_v,\qquad
+ V\le\theta_v+\left(\frac12-\frac{13}{7}\,bn\right)d,\\
+ V\le\theta_v+\left(\frac12-\frac{7}{3}\,bn\right)d+\frac1{20}\,e_v .
+\end{gathered}
+\end{equation}
+\item[(d)] When $e_v=0$, the following sharper linear bounds hold:
+for all ordered pairs,
+\begin{equation}\label{A55:ck:v-zero-all}
+ V\le\frac{1091}{29891}\,\theta_v+\frac12\,d+bnh ;
+\end{equation}
+whenever $u\ge nv$,
+\begin{equation}\label{A55:ck:v-zero-close}
+ V\le\frac12(\theta_v+d) ;
+\end{equation}
+and whenever $(u,v)$ is a consecutive pair,
+\begin{equation}\label{A55:ck:v-zero-consec}
+ V\le\frac13\,\theta_v+\frac12\,d,\qquad
+ V\le\theta_v+\frac15\,d .
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) If $k'_v\le\kappa_u$ in actual order, then \eqref{A55:ck:gain-down}
+gives $V\le0$ and $l_u-l_v+\Delta F'\le V\le0$. Assume now
+$\kappa_u<k'_v$, so refining $P_u(\kappa_u)$ to $P_v(k'_v)$ gives
+$\mathcal M_u\le\mathcal M'_v$ (Appendix~\ref{app:A54}, Lemma~\ref{A54:cj:two}, keeping $i'_v$). Using $\mathcal M_u\ge l_u+br_u$ (group area
+$2\kappa_u-u-m_u\ge br_u$) and $\mathcal M'_v=l_v+J_v-F'_v$ gives
+$l_u-l_v+\Delta F'\le J_v-br_u-F'_u$, proving the first inequality of
+\eqref{A55:ck:dfp-all}. Using also $i'_u\ge(u+F'_u)/2$ and
+$k'_v=(v-F'_v)/2+\theta_v$ gives
+\[
+ V\le k'_v-(\mathcal M_u-l_u)-i'_u\le k'_v-br_u-(u+F'_u)/2
+  =\theta_v+d/2-F'_u-br_u,
+\]
+proving \eqref{A55:ck:v-raw} since $r_u\ge nu$.
+
+Every right-hand side in \eqref{A55:ck:dfp-all}--\eqref{A55:ck:v-zero-consec}
+is nonnegative, so it suffices to check each bound on the positive
+branch. On $[9/40,23/100]$, $bn=b/(2-b)\ge 9/71$ and
+$bn^2\ge 360/5041$. For the second inequality of \eqref{A55:ck:dfp-all},
+write $u=v-h$ and use $J_v\le\frac{13}{80}v$ (from
+\eqref{A55:ck:J-upper}), so $bnv\ge\frac{9}{71}\cdot\frac{80}{13}J_v
+=\frac{720}{923}J_v$, leaving $J_v-bnu\le\frac{203}{923}J_v+bnh$.
+
+For \eqref{A55:ck:v-all}, write $u=v-d-\Delta F'\ge v-d-F'_v$; it suffices
+to verify $bn(v-F'_v)\ge\frac23\theta_v$. If $d_{c,v}\ge F_v/2$, then
+\eqref{A55:ck:ord-bounds} gives $F'_v\le\ell_v<\frac3{10}v$ and
+$\theta_v\le\frac{421}{3200}v<.132v$, so
+$bn(v-F'_v)>\frac{7}{10}\cdot\frac{9}{71}v>.088v=\frac23(.132v)$. If $d_{c,v}<F_v/2$, then $d_{c,v}\ge-\nu v+pF_v+F'_v$ gives
+$F'_v<\nu v-(p-1/2)F_v\le\nu v\le\frac1{20}v$ (as $p>1/2$) and $\theta_v\le\frac{1-3b}{2}v\le.1625v$,
+so $bn(v-F'_v)\ge\frac{19}{20}\cdot\frac{9}{71}v>.120v>\frac23(.1625v)$.
+
+(b) If $u\ge nv$, then $h=v-u\le(1-n)v$, so $u\ge\frac{n}{1-n}h
+\ge\frac{n}{1-n}d$; substituting into \eqref{A55:ck:v-raw} gives
+\eqref{A55:ck:v-close}. Note that $t\ge r_w\ge nw\ge nv$ for
+$v\in\{w,x,y\}$, and on any consecutive pair
+$u=v-\ell_v+\ell_u\ge\frac{13}{20}v>nv$ by $\ell_v\le\frac7{20}v$.
+
+(c) On a consecutive pair, $u\ge\frac{13}{20}v$, so
+$bnu\ge\frac{9}{71}\cdot\frac{13}{20}v=\frac{117}{1420}v
+>\frac{13}{160}v\ge\frac12 J_v$ (as $117\cdot160=18720>18460=13\cdot1420$), giving $l_u-l_v+\Delta F'\le J_v/2$
+from \eqref{A55:ck:dfp-all}. Also $u\ge\frac{13}{7}h\ge\frac{13}{7}d$ gives
+the second bound of \eqref{A55:ck:v-consec} from \eqref{A55:ck:v-raw}. For the
+third, if $e_v=0$, then $\ell_v<\frac3{10}v$ by \eqref{A55:ck:ord-bounds},
+so $u\ge\frac{7}{10}v\ge\frac{7}{3}h\ge\frac{7}{3}d$; if $e_v=v$, then
+$d\le h\le\frac{7}{20}v$ and $bn\le\frac{23}{177}$ give
+$(\frac73-\frac{13}{7})bn\,d\le\frac{10}{21}\cdot\frac{23}{177}\cdot
+\frac{7}{20}v=\frac{23}{1062}v<\frac1{20}e_v$.
+
+(d) Assume $e_v=0$, so \eqref{A55:ck:ord-bounds} gives
+$\theta_v\le\frac{421}{3200}v$ and $\ell_v\le\frac{421}{1420}v$.
+\begin{itemize}
+\item For \eqref{A55:ck:v-zero-all}, write $u=v-h$ in \eqref{A55:ck:v-raw}:
+$bnv\ge\frac{9}{71}\cdot\frac{3200}{421}\theta_v=\frac{28800}{29891}\theta_v$,
+leaving $\theta_v-bnv\le\frac{1091}{29891}\theta_v$.
+\item For \eqref{A55:ck:v-zero-close}, $u\ge nv$ gives
+$bnu\ge bn^2v\ge\frac{360}{5041}\cdot\frac{3200}{421}\theta_v
+=\frac{1152000}{2122261}\theta_v\ge\frac12\theta_v$.
+\item For \eqref{A55:ck:v-zero-consec}, consecutiveness gives
+$u\ge v-\ell_v\ge\frac{999}{1420}v$, so
+\[
+ bnu\ge\frac{9}{71}\cdot\frac{999}{1420}\cdot\frac{3200}{421}\theta_v
+ =\frac{2877120}{4244522}\theta_v\ge\frac23\theta_v ,
+\]
+yielding $V\le\frac13\theta_v+\frac12d$. Likewise,
+$u\ge\frac{999}{421}h\ge\frac{999}{421}d$ gives
+$bnu\ge\frac{9}{71}\cdot\frac{999}{421}d=\frac{8991}{29891}d
+\ge\frac3{10}d$, yielding $V\le\theta_v+\frac15d$. \qedhere
+\end{itemize}
+\end{proof}
+
+\subsection{Common lists and two output widths}\label{A55:ck:lists}
+
+\subsubsection{Lists at a fixed target}
+
+Use the first list of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre} for finitely
+many labels at records $i$. Whenever the data at a target
+determine their spatial parents and induced cells with subpower
+multiplicity, the contributing slopes belong to subpower many
+convex polygons. Indeed, intersect one rectangle from each list.
+Given any two of the labels, say $i,j$, the diameter is
+$O(T^{H_i})$ and the area is $O(T^{H_i+E_j})$. The latter
+follows by slicing in the thin direction of the rectangle at $j$.
+A label specified at the target may itself enter the list.
+All assertions are for the common restrictions, with the
+subpower comparison to full masses at the sampled marginals
+as in Appendix~\ref{app:A54}, Subsections~\ref{A54:cj:pre}--\ref{A54:cj:pair}.
+
+Two types of target suffice here.
+\begin{enumerate}
+\item Take the induced or marked pair at $w$, with spatial
+exponent $J_0=k'_w$ or $\kappa_w$, respectively. Include labels
+$i\le w$ with $\kappa_i\le J_0$. Both data follow by nesting.
+The ratio exponent $\mathcal R$ is $\mathcal M'_w$ or
+$\mathcal M_w$. The individual pair mass at a passing witness is
+at most $T^{3w-l_w-o(1)}$. This includes the induced pair by
+the shell estimate at its spatial side. Integration over the
+polygons gives
+\[
+                     H_i+E_j\le\mathcal R .
+\]
+\item Take a specified fine label at $w$ and spatial cell at
+$r_w\le s\le w$. Include the fine label and arbitrary labels at
+$i\le s$. Each such spatial parent is determined and there are
+boundedly many choices of the earlier induced cells. Write
+$\eta=(s+\gamma_w-w)_+$ and $R_s=ps-m_w-\gamma_w+\eta$.
+The joint column mass is at least
+$T^{4s-m_w-\gamma_w+\eta+o(1)}$ by
+Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pair}. Its individual mass is bounded
+above by the full spatial bin
+$T^{(3+b)s+Q_{0,s}-o(1)}$ at passing slopes. Thus for this
+type use
+\[
+            \mathcal R=R_s-Q_{0,s},\qquad H_i+E_j\le \mathcal R.
+\]
+The same lower bound and the spatial mass ratio give
+$\phi_i\le\mathcal R$ for every $i\le s$.
+\end{enumerate}
+Throughout, conditioning on a label means including it among
+the data of the joint density. A full mass upper bound may
+still be used in place of the restricted contribution.
+
+\subsubsection{A column localized to a cube}
+
+Let $u$ be an earlier record. Use an original maximizing
+parent at $(K,L)=(\kappa_u,l_u)$ or $(k_u,g_u)$, where
+$V=T^u$, $t=T^K$. At the sampled pair $P_u(K)$ its
+individual mass is $T^{3u-L+o(1)}$. Fix a grid of slope
+cubes of side comparable to $T^h$, $0\le h\le u-K$.
+Let $J_I$ denote the column integral restricted to the cube
+$I$ containing the sampled slope. We use the estimate
+\begin{equation}\label{A55:ck:localized}
+ \frac{J_I(P_u(K))}{\sigma_{\mathsf A}(P_u(K))}
+ \le T^{L+b(K+h)-o(1)} .
+\end{equation}
+For the global parent this is the block bound in
+Appendix~\ref{app:A3}, Lemma~\ref{A3:ak:columnlemma}. For the restricted parent, fix
+each candidate upper spatial side before drawing the axis.
+The uniform shell test in Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre} bounds
+the individual induced mass by a subpower times
+$V\max_{V\le t_1\le t} M(t_1,V)/t_1$. At the selected side
+this is $VM(t,V)/t$. The central original pair retains its
+mass up to subpowers. These are the original and induced
+comparisons needed in the block proof. In that proof use
+each candidate $t$ and its full central bins before the final
+selection. The same auxiliary disk at side $tT^h$ and
+horizontal covering give the bound $T^{3u+b(K+h)-o(1)}$
+on the cube column mass, with a logarithmic cost for the
+choices of $t$. The proof uses no larger spatial competitor.
+
+For a refinement of the pair independent of the varying
+column, the bound on the ratio persists at the sampled
+piece. Indeed at fixed matrix the cube is fixed, and the
+sum of individual masses on pieces with ratio exceeding the
+parent ratio by a factor $T^{-\epsilon}$ is at most
+$T^\epsilon$ times the parent individual mass. This test
+needs no union over the cubes. Apply it to a pair target
+as above with $u\le w$ and $K\le J_0$, or to the spatial
+target with $u\le s$. In the spatial case split the cell
+into its boundedly many intersections with earlier induced
+cells. At a contributing cube a passing witness bounds the
+full column of the corresponding piece by the tested ratio
+times its individual mass, bounded in turn by the target
+individual bin. Compare the sum with the target lower bound.
+Using the diameter at $i$ and mesh $h=\min(H_i,u-K)$ gives
+\begin{equation}\label{A55:ck:cube}
+                  \mathcal R\ge L+b\min(K+H_i,u).
+\end{equation}
+
+Here are useful linear forms of this comparison. Group area
+gives $2H_i\le (2-b)r_i-i\le p r_i$. For labels with
+$r_i\le u$ put $h_i=H_i$. At a spatial target with $s>u$
+one may use $h_i=H_i-p(s-u)/2$ for the fine label whenever
+$r_i\le s$. Thus $h_i\le pu/2$ in either use, and $h_i\le H_i$.
+For $K=\kappa_u$ we have
+\begin{align}
+ \min(K+H_i,u)&\ge K+(3b/p)h_i,\notag\\
+ \min(K+H_i,u)&\ge K+\frac{1+2b}{2p}h_i-\frac{1-4b}{4}e_u ,
+                                                        \label{A55:ck:caps}
+\end{align}
+by $u-K\ge3bu/2$ and
+$u-K\ge(1+2b)u/4-(1-4b)e_u/4$. Both multipliers are at most
+one, and a negative $h_i$ is harmless. Use the exact $K+H_i$
+if $r_i\le u$ and $\kappa_i\ge K$.
+
+At the marked target of $u$ or at a spatial target we also have
+\begin{equation}\label{A55:ck:global}
+              (1+b)g_u-bF_u+bh_i\le\mathcal R .
+\end{equation}
+Choose the global parent if $k_u\le\kappa_u$ and the restricted
+parent otherwise. In the latter case $g_u=l_u$. Either way
+$L=g_u$ and $K\ge g_u-F_u$. The cap is harmless since
+$3(g_u-F_u)\le(2-b)u$ and $(2-b)/3+p/2\le1$.
+For the induced target at $u$ this same reasoning applies
+on positive loss, where $k_u\le k'_u$. When using the row
+in both classes with $r_i\le u$, add $u-e_u$ to the right:
+at zero loss $g_u=l_u$, $i'_u-k'_u\le F'_u\le7u/20$
+and $b(g_u-F_u+h_i)\le bu$.
+
+\subsubsection{An earlier disk inside the cube test}
+
+For $K\le v\le u$ a prescribed earlier output, the exponent
+$b(K+h)$ in \eqref{A55:ck:localized} can be replaced by the
+larger of itself and
+\begin{equation}\label{A55:ck:disk}
+                  2\min(v-K,h)-G_v(K).
+\end{equation}
+No trace is needed at $v$. Here and below fix the dyadic
+choices first. We detail the modification of the block proof
+of Appendix~\ref{app:A3}, Subsection~\ref{A3:ak:shading}, since restricting the input to
+a test can change the auxiliary weights.
+
+Write $j=K+h$. At a fixed slope in the cube the relevant
+original outputs in one auxiliary box lie in a disk of radius
+$O(T^j)$ after the usual recentering. For the sum of enlarged
+original $V$-pair masses with passing witnesses in this box
+use the upper bound
+\[
+        B_*=\min(T^{3K+bj},T^{K+2\min(v,j)-G_v(K)})
+\]
+up to subpowers. The first entry follows from horizontal
+covering. For the second use $O(T^{-2(v-j)_+})$ original
+output ancestors of side $T^v$. In each occupied ancestor
+a witness supplies the full enlarged bound
+$T^{K+2v-G_v(K)-o(1)}$. The assigned pairs have bounded
+overlap in the enlargement. Impose the central comparison
+by bounded overlap for each dyadic $K,v$ before selection,
+so the extra fixed enlargement about a passing witness costs
+at most a subpower. Bin this prescribed mass before
+the block argument.
+
+Keep the full auxiliary weight and its integral $q_1$ in the
+counting argument. Mark the induced cells at threshold
+$T^{-\epsilon}(V/t)^3B_*$ for their full cube integrals.
+The enlarged union in parent units has volume at most
+a constant times $T^\epsilon q_1/B_*$. At low levels of
+the maximal graph length use the bound $T^\delta q_1$.
+At higher levels the sum over contributing pairs just
+estimated gives the factor $T^{-o(1)}B_*$ in the level
+estimate of that reference. The resulting bound is at
+most a constant times $T^{-\epsilon/2-o(1)}B_*$ times
+the volume, for $\delta$ sufficiently small in terms of
+$\epsilon$. Thus both terms save a power. Summing the
+actual integrals and applying the same small-fraction test
+proves the asserted threshold bound at the sample. Division
+by the individual mass gives \eqref{A55:ck:disk}.
+
+When $H_i\le E_j\le u-K$, use also a finer mesh of exponent
+$h\in[H_i,E_j]$. The polygon is covered by
+$O(T^{-(h-H_i)})$ cubes by slicing along its narrow strip.
+Choosing $h$ to be $v-K$ clipped to this interval gives
+\begin{equation}\label{A55:ck:two-widths}
+ \mathcal R-L\ge
+ \min\{2(v-K),v-K+H_i,H_i+E_j\}-G_v(K).
+\end{equation}
+Here the three cases correspond to $v-K$ below the interval,
+inside it and above it.
+
+For the marked target at $u$ take $K=\kappa_u$, $L=l_u$ and
+its own two widths. At a record $v\le u$ use the cutoff
+cap of Subsection~\ref{A55:ck:compare} to obtain
+\begin{equation}\label{A55:ck:clipped}
+ \mathcal M_u-H_u-E_u\ge
+ l_u-l_v-(k'_v-\kappa_u)_+-(r_u-v)_+-(u-\gamma_u-v)_+ .
+\end{equation}
+Indeed the minimum in \eqref{A55:ck:two-widths} equals
+$H_u+E_u-(r_u-v)_+-(u-\gamma_u-v)_+$. For $v<\kappa_u$
+the minimum is negative, and the resulting comparison follows
+directly from $\mathcal M_u\ge l_u+br_u$ and $l_v\ge0$.
+Retain also $\mathcal M_u-H_u-E_u\ge0$ from the common polygon.
+For the last crossing $x,y$, both width penalties are at
+most $y-x$ and $k'_x\le\kappa_y$. For a bracket edge
+$v\le w$ with $v\ge r_w$, this gives
+\[
+ m_w+w+r_w+v-(v+\gamma_w-w)_+
+       \le4\kappa_w+l_v+(\kappa_v-\kappa_w)_+ .
+\]
+For $v\le r_w$ replace $r_w+v-(v+\gamma_w-w)_+$ by $2v$.
+
+\subsubsection{An intermediate side without a record}
+
+For the marked target at $u$ or any spatial target with
+$s\ge u$ choose the parent with $L=g_u$ used in
+\eqref{A55:ck:global}, so $K\le\kappa_u$. Put $j=K+E_u$.
+By \eqref{A55:ck:cube} and \eqref{A55:ck:two-widths}, with
+$D_0=\mathcal R-L$,
+\[
+        D_0\ge b(K+H_u),\qquad D_0\ge H_u+E_u-G_j(K).
+\]
+The arbitrary-side original maximum, column and pairing
+bounds of Appendix~\ref{app:A52}, Subsection~\ref{A52:ci:pre} give
+\[
+ (1+b)G_j(K)\le (1+b)g_j\le pj+bF_u-X_0 ,
+ \qquad X_0\le(\chi_j+F'_j+Q_{0,j})/2 .
+\]
+Indeed $g_j-F_j\le k_j$, $g_j+bk_j\le\phi_j$, and
+$2\phi_j+\chi_j+F'_j+Q_{0,j}\le2pj$ precede the trace
+at a record. Use $F_j\le F_u$ and
+$j\le D_0/b+E_u-H_u$. We get
+\begin{equation}\label{A55:ck:middle}
+ (1+b^2)(\mathcal R-L)
+       \ge b(2H_u+2bE_u-bF_u+X_0).
+\end{equation}
+One may always take $X_0=0$, and may weaken $L$ to
+$(u+F_u)/2$ in that version. With the restricted parent
+instead take $L=l_u$ and $j=u-\gamma_u$. The bound on
+$Q_{0,j}$ in Subsection~\ref{A55:ck:compare} permits
+$X_0=(Q_{0,u}-(2-b)\gamma_u)/2$. For any requested
+$v\le j$, one can also take $(\ell_v-F_v)/2$ or its sum
+with this last choice by persistence of $\chi,F'$.
+
+\subsubsection{The fine label with an earlier induced cell}
+
+Write $K=\kappa_w$, $D_1=\kappa_u$, $Z=\max(K,D_1)$,
+$P=(r_w-u)_+$ and $\eta=(u+\gamma_w-w)_+$. At the sampled
+fine label and earlier induced cell of side $T^u$ the
+joint density is at least
+\begin{equation}\label{A55:ck:joint-density}
+       T^{2K+2u+P+(K-u)_+-\gamma_w-m_w+\eta+o(1)} .
+\end{equation}
+When $K\le u$ the label meets at most
+$O(T^{-(u-K)-(u-r_w)_+-\eta})$ such cells. Divide the
+single horizontal coordinate in the induced output at
+mesh $T^u$ and use the two transverse widths enlarged by
+the mesh on each piece. Divide the label density by
+this count at the sample by discarding small fractions.
+When $K>u$ there are boundedly many cells, giving the full
+label exponent $4K+H_w-\gamma_w-m_w$.
+
+The joint sample meets at most $O(T^{-2(D_1-K)_+})$ earlier
+spatial parents over that output. Compare to the full
+marked mass $T^{2u+2D_1-m_u}$ on each parent containing a passing
+witness. Sum the retained mass, using the subpower comparison
+at the sampled joint marginal. For $K\le u$ this gives
+\begin{equation}\label{A55:ck:joint-mark}
+        m_w+\gamma_w-\eta-P\le m_u+2(K-D_1)_+ .
+\end{equation}
+When $K>u$ the left side is at most $u-br_w-\phi_u$
+by the spatial comparison at $r_w$. This is at most
+$(1/2-3b/2)u\le 2(K-D_1)$ by $D_1\le(1-3b/2)u$.
+
+On a right edge $r_w\le u$ include the fine label together
+with labels $i\le u$ whose spatial exponents are at most $Z$,
+including $u$. Refine to exponent $Z$ at the stated parent
+cost. The whole individual contribution per refined parent
+is bounded above by $T^{3u-l_u-o(1)}$ by nesting inside
+the earlier marked pair. Use the common polygon or the
+cube column estimate at that pair, respectively. This yields
+\begin{align*}
+ m_w+\gamma_w-\eta+u+H_i+E_j-l_u&\le 2Z,\\
+ m_w+\gamma_w-\eta+u+b\min(\kappa_u+H_i,u)&\le2Z .
+\end{align*}
+The same caps \eqref{A55:ck:caps} apply, and $H_w\le u-\kappa_u$
+whenever $\kappa_w\ge\kappa_u$.
+
+\subsection{Counting strips at two radii}\label{A55:ck:angular}
+
+We strengthen the comparisons of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:area}.
+The main point is that through a single earlier output cell
+there can be many strips in different directions. On an annulus
+the directions seeing any given point occupy a short angular
+interval. We count both this multiplicity and the number of
+output cells in one strip. The two counts use the same measure.
+Their combination will remove an unknown angular multiplicity
+from the final estimates.
+
+\subsubsection{Notation and the grid estimate}
+
+We use $b=9/40$, $p=1-b$ and absolute exponents in base $T$.
+Write $\lesssim_*$ for an upper bound allowing a factor
+$T^{-o(1)}$. As in Appendix~\ref{app:A54}, Subsections~\ref{A54:cj:pre}--\ref{A54:cj:area}, we impose
+tests with power exceptions over the logarithmic lists of
+candidate sides and bins. On each further selection of
+subpower mass, lower bounds for sampled marginal densities
+persist in probability up to subpowers, by summing the
+fractions that fail. We use the same labels throughout a
+fixed finite family of tests.
+
+At a record $u$ write $V=T^u$. Ordinarily
+$(k,l)=(\kappa_u,l_u)$ in this subsection, with $k$ local
+notation for the restricted spatial exponent. We also
+use a maximizer with a different cutoff, so that $t=T^k$,
+\[
+  M=M(t,V)=tT^{2u-l},\qquad
+  M/t=\max_{V\le L\le t} M(L,V)/L,\qquad \rho=V/t .
+\]
+The full individual masses in the spatial $t$-parent over
+the original and induced $V$-cells are $M,\rho M$ up to
+subpowers. Indeed the central comparison and cell count give
+the lower bounds. The shell upper estimate of
+Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre} holds simultaneously for every
+candidate cutoff before choosing $t$. By horizontal covering,
+\begin{equation}\label{A55:ck:box}
+ D^*=(2-b)u-2k-l\ge0,\qquad
+ \rho^p=T^{(1+b)k-u+l+D^*}.
+\end{equation}
+
+Here is the part of Appendix~\ref{app:A51}, Lemma~\ref{A51:ch:grid} we use. Sort
+the selected individual measures by a discrete index, allowing
+subpower domination after summing the indices. In the
+spatial parent of side $L\in[V,t]$ write the individual
+masses for that index over the two output cells as
+\[
+       (L/t)MT^{\beta_L+o(1)},\qquad
+       \rho MT^{q_L+o(1)},\qquad q_L\le\beta_L .
+\]
+The inequality follows by counting the $O(L/V)$ induced cells
+over an original cell. Let $\rho_L=V/L$ and use a slope
+rectangle of length $\rho_L\le h\le1$ and width $0<\delta\le\rho_L$
+in the orientation specified by the index. Suppose the
+auxiliary weights, in boxes of output sides $Lh,V$ centered
+in the slope chart of the rectangle, are at most $B_L$
+up to subpowers. On a rectangle with a passing witness the
+marking threshold for the column integral over the spatial
+parent and the induced cell, in this index, is
+\begin{equation}\label{A55:ck:threshold}
+        \Lambda_L=\delta\rho_L^2 B_L T^{-2\beta_L+2q_L}.
+\end{equation}
+This is the bound before the last spatial refinement in the
+proof of that lemma. At a fixed spatial cell of side at most
+$V$ the area of slopes contributing to the retained measure
+in the rectangle is at most
+$\Lambda_L/(\rho MT^{q_L})$ up to subpowers.
+The measures in each test stay fixed while marking and
+summing. Restrictions to passing witnesses are used for the
+final upper bounds. The bounded overlap of the enlarged boxes
+and the comparison of the sampled cell with its enlargement
+are as in that proof.
+
+\subsubsection{A third record in a narrow box}\label{A55:ck:third}
+
+Choose an earlier record $v\le u$, with $k_v^*=\kappa_v$.
+We may use $G=0$ or the gain
+\begin{equation}\label{A55:ck:gain}
+ G=\big[u-v+l_v-l-2(k-k_v^*)_+-(k_v^*-k)_+\big]_+ .
+\end{equation}
+In particular $G\le D^*$, since subtracting the raw argument
+from $D^*$ gives
+$(2-b)v-2k_v^*-l_v+p(u-v)+3(k_v^*-k)_+$.
+The record supplying $G$ may be chosen independently of
+the record supplying the grid orientation below. Each use
+of \eqref{A55:ck:gain} takes one such record at a time.
+
+Write $L=T^\nu$ and $Lh=T^j$, so $k\le\nu\le j\le u$.
+Use the central upper bins on every contributing original
+cell before the grid tests. The two available weights are
+\begin{equation}\label{A55:ck:weights}
+ B_L^{(1)}=L^3T^{bj},\qquad
+ B_L^{(2)}=L T^{2k+bj+\beta_L+G}.
+\end{equation}
+Changing from the center slope to the actual slope costs only
+a fixed enlargement in both output coordinates. Horizontal
+covering at $T^j$ gives the first weight. For the second with
+$G=0$, sum the full $t$-parent masses, each at least $M$
+up to subpowers, over distinct contributing original cells.
+They lie in a disk of radius $O(T^j)$ in the output.
+The sum is $\lesssim_* t^3 T^{bj}$. Multiply by
+$(L/t)T^{\beta_L}$ using the central upper bins at $L$.
+Only this estimate of one box uses the larger parent. The
+actual integrals summed in the grid lemma still use their
+own disjoint $L$-parents.
+
+For $j\le v$ instead count occupied original $v$-cells.
+At one passing witness in each take the full enlarged
+$v$-pair of mass $T^{k_v^*+2v-l_v+o(1)}$.
+These pairs have bounded overlap, fit in a spatial ball of
+radius $O(T^{\min(\nu,k_v^*)})$ and project inside a disk
+of radius $O(T^j)$. Horizontal covering bounds their sum by
+$\lesssim_* T^{3\min(\nu,k_v^*)+bj}$. Each such output cell
+meets only $O(T^{-(u-v)})$ original $u$-cells in the strip.
+Multiplication by $L T^{2u-l+\beta_L}$ per cell gives the
+additional exponent
+\[
+             u-v+l_v-l+3\min(\nu,k_v^*)-k_v^*-2k ,
+\]
+at least the raw gain in \eqref{A55:ck:gain}. For $j\ge v$,
+count the $O(T^{-(u-j)})$ original $u$-cells directly.
+The gain $D^*-p(u-j)$ also dominates the raw gain.
+This proves \eqref{A55:ck:weights}, including rotated strips.
+
+For the group at $u$ itself take $k=\kappa_u,l=l_u$ and
+$L=t$. Its output rectangle has length $O(T^{r_u})$ and
+width $O(T^{u-\gamma_u})$. With the whole passing measure
+$\beta_t=0$. Splitting into $O(T^{-\gamma_u})$ strips of
+width $V$ gains $(G-\gamma_u)_+$ over the disk bound.
+Multiply by the slope area $O(T^{H_u+E_u})$ and compare
+with the group density $T^{4k+H_u-\gamma_u-m_u+o(1)}$.
+Thus
+\begin{equation}\label{A55:ck:groupgain}
+              u+m_u+br_u+(G-\gamma_u)_+\le2\kappa_u .
+\end{equation}
+
+\subsubsection{Changing the orientation}
+
+At $(k,l)=(\kappa_u,l_u)$ let $i,v\le u$ have
+$\kappa_i,\kappa_v\le k$ in actual order. Then
+\begin{equation}\label{A55:ck:strip}
+              m_u+E_v+b(k+H_i)+G\le k .
+\end{equation}
+The gain can use any record allowed in \eqref{A55:ck:gain}.
+Sort by the label at $v$. At fixed matrix and axis the
+$t$-parent and original $V$-cell determine the earlier
+parent and original output cell. At fixed axis and
+complementary columns the analogous assertion holds for
+the induced cells. Thus the two lists of
+Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre} cost only subpowers. In particular
+$\beta_t=q_t=0$, by summing small fractions within the
+original pairs and counting induced cells there.
+
+At fixed $t$-parent and induced $V$-cell the two labels
+restrict slopes to a disk of diameter $O(T^{H_i})$ and
+a strip of width $O(T^{E_v})$, with subpower multiplicity.
+If $H_i\le u-k$ take grid length $T^{H_i}$ in the
+orientation at $v$ and width $\min(T^{E_v},\rho)$, up
+to dyadic rounding. The sum of widths in this cover is
+$O(T^{E_v})$. Use \eqref{A55:ck:threshold} with the second
+weight in \eqref{A55:ck:weights}. The upper bound on the
+retained column integral is
+$\lesssim_* T^{2u+k+b(k+H_i)+G+E_v}$.
+Compare with $T^{2u+2k-m_u+o(1)}$ to get \eqref{A55:ck:strip}.
+If $H_i>u-k$, the individual upper bound $T^{3u-l-o(1)}$
+times the area $O(T^{H_i+E_v})$ suffices, since the excess
+in exponent is $D^*-G+p(H_i-u+k)\ge0$.
+For $i=u$ and $G=0$ the condition on $\kappa_v$ is
+unnecessary. If $\kappa_v>k$ then $E_v\le u-k$, so
+\eqref{A55:ck:strip} follows from \eqref{A55:ck:groupgain}.
+
+\subsubsection{The spatial and joint tests}\label{A55:ck:jointpolygon}
+
+For the fine label at $w$ abbreviate
+$K=\kappa_w$, $r=r_w$, $H=H_w$, $E=E_w$,
+$\gamma=\gamma_w$ and $m=m_w$.
+We first allow any $s$ with $\max(u,r)\le s\le w$, using
+$\Delta=s-r$ and $\eta=(s+\gamma-w)_+$.
+At $i=r,s$ put $\eta_i=(i+\gamma-w)_+$ and
+\[
+      U_i=pi-m-\gamma+\eta_i-H-E .
+\]
+Bin the selected individual mass of the label in the
+spatial $T^i$-cell at exponent $(3+b)i+\xi_i$. Then
+\begin{equation}\label{A55:ck:spatialbin}
+    Q_{0,i}\le\xi_i\le U_i,\qquad
+    \xi_i\le pi-m-\gamma+\eta_i-\phi_j\quad(j\le i).
+\end{equation}
+In fact the joint density of label and cell in the column
+is at least $T^{4i-m-\gamma+\eta_i+o(1)}$ by
+Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pair}. Use domination and the area of
+the label's slope rectangle for the first assertion. For the
+second, the column-to-individual ratio of the sorted cell is
+at most the full ratio of the cell times a subpower in
+probability. At fixed matrix, axis and cell, sum the
+individual masses of the labels exceeding the full ratio
+by $T^{-\epsilon}$. This costs at most $T^{\epsilon-o(1)}$
+times the full cell mass since the column integrals sum to
+at most a subpower times its full integral. Use the lower
+bound on the joint density and $\phi_i\ge\phi_j$.
+
+Use an orientation supplied by the label at $v\le u$
+with $\kappa_v\le k$ in actual order. Write $e_0=E_v$ and
+\begin{equation}\label{A55:ck:genericR}
+ bR_0=m+\gamma+p e_0+b(E+H)+(1+b)k-u+l-ps,\qquad
+ X_0=E-e_0-\Delta .
+\end{equation}
+The standard choice $v=u$, $(k,l)=(\kappa_u,l_u)$ gives
+$R_0=R$, $X_0=X$. If $\zeta$ denotes the exponent of the
+sine distance of the two normals, truncated at $2w$, then
+\begin{equation}\label{A55:ck:angularpolygon}
+ bR_0+\xi_s+G+\max\{0,b(e_0-\zeta-H),p(H-e_0)\}\le\eta .
+\end{equation}
+One may also replace the maximum by $b(H_i+E_j-H-E)$
+for any two additional labels at $i,j\le s$ or the fine
+label itself.
+
+Here are details of the area comparison. Sort by the label at
+$v$ as for \eqref{A55:ck:strip}. At $t$ with both losses zero,
+the bound on slope area in a grid rectangle is
+$\lesssim_* \delta h^b T^{(1+b)k-u+l+G}$.
+For a convex polygon of area $O(T^Y)$ and transverse extent
+$O(T^{e_0})$ in that orientation it is therefore at most
+\[
+              T^{p e_0+bY+(1+b)k-u+l+G-o(1)} .
+\]
+Indeed if $Y>u-k+e_0$ direct area suffices by
+\eqref{A55:ck:box} and $G\le D^*$. Otherwise slice into rows
+of width comparable to $T^{2w}$, rounding lengths up to at
+least $\rho$. The added area is $O(T^{2w}+\rho T^{e_0})$
+by bounded perimeter, so H\"older gives the claim.
+All area exponents used here are at most $2w$.
+The first list at the spatial cell costs a subpower. Use the
+intersection of the rectangles with $Y=H+E$ or
+$Y=E+e_0-\zeta$ when $e_0-\zeta>H$. With extra labels,
+a disk and a strip give $Y=H_i+E_j$.
+For the term with $p(H-e_0)$ cover the fine rectangle by
+$O(T^{H-E})$ squares of side $T^E$. For $E\le u-k$ tile
+each in the earlier orientation with length $T^E$ and width
+$\rho$, up to constants. For smaller squares use their area
+directly by \eqref{A55:ck:box}. This gives $H+bE$ in place of
+$p e_0+bY$. Multiply by the individual spatial upper bin and
+compare with the lower density used in \eqref{A55:ck:spatialbin}.
+
+For the joint test use the standard choice and $s=\max(u,r)$.
+Set
+\[
+ J_* = D_u^*-2(K-k)_+-bP-(K-u)_+,\qquad P=s-u .
+\]
+This letter with a star denotes a scalar saving.
+Then \eqref{A55:ck:angularpolygon} also holds with $J_*$
+in place of $\xi_s$. Indeed at the fine label and the
+earlier induced cell the joint column density is at least
+\begin{equation}\label{A55:ck:earlierY}
+          T^{2K+2u+P+(K-u)_+-m-\gamma+\eta+o(1)} .
+\end{equation}
+For $K\le u$ this is \eqref{A55:ck:joint-density}. For $K>u$
+the fine parent meets boundedly many induced $u$-cells,
+so this is the label density itself up to subpowers.
+At most $O(T^{-2(k-K)_+})$ earlier spatial parents occur.
+Per parent keep the earlier label and integrate out the fine
+label before the grid tests. At the fixed earlier induced
+cell sum over the subpower first list. For each rectangle
+use \eqref{A55:ck:threshold} itself, with the second weight,
+before any spatial refinement. Equivalently the
+factor for a polygon is now
+$T^{pE_u+bY+2u+(1+b)k+G}$ up to subpowers. The direct
+small-area test uses $T^{3u-l}$ times the area, valid by
+the central upper bin. The same replacement works for
+squares. Compare the resulting sum with \eqref{A55:ck:earlierY}.
+This gives the asserted replacement, including the angle term.
+
+For the polygon and square alone we use the stronger
+\begin{equation}\label{A55:ck:jointfull}
+ m+\gamma-\eta-P+(1+b)k+b(E+H)
+                  +p\max(E_u,H)+G\le 2\max(k,K).
+\end{equation}
+Only $K>u$ needs a further argument, since this omits
+the subtraction of $(K-u)_+$ in $J_*$. Here $\eta=0$,
+$P=r-u$ and the fine group bound gives
+\[
+ 2K-m-\gamma+P-b(E+H)
+ \ge (2+b)r-u-2bH+p(E-H)\ge(1+b)u+(2-b)H.
+\]
+Moreover $G\le D_u^*\le (A-bn)u<3b^2u\le2b(u-k)$
+by the group bound, $m_u+d_{c,u}\ge0$ and
+$k\le(1-3b/2)u$. The inequality $m_u+d_{c,u}\ge0$
+also holds on loss by the signed excess bound.
+Now use $E_u\le u-k$ to obtain \eqref{A55:ck:jointfull}.
+On a left comparison it is always safe to use
+$D_u^*-2(K-k)_+-(1+b)P$ as a lower bound for $J_*$.
+
+\subsubsection{One angular bin for two tests}\label{A55:ck:tworadii}
+
+Choose the annulus at spatial exponent $i=r$ or $s$,
+requiring $i+\gamma\le w$. Put $d=i-r$. At a fixed matrix
+the label in that spatial cell confines original outputs
+to a strip of width $O(T^{w-\gamma})$. As in
+Appendix~\ref{app:A51}, Subsection~\ref{A51:ch:radii}, choose a dyadic annulus about
+the sampled output at distance $T^{i+a}$, or the innermost
+ball, so the enlarged strip there carries full individual
+mass at least $T^{(3+b)i+\xi_i+o(1)}$ in the cell. Put
+\[
+ 0\le a\le E-H-d,\quad \lambda=\xi_i-ba,\quad
+ l_0=H+d+a,\quad L_0=E-l_0 .
+\]
+The disk bound by horizontal covering gives $\lambda\ge0$.
+Round the fine normal to an unoriented bin $\psi$ of mesh
+comparable to $T^{L_0}$. Given matrix and point, before
+drawing the axis, the test lists at most
+$T^{-\lambda-o(1)}$ bins, since each point of the annulus
+can occur only a bounded number of times. At the innermost
+ball or a limiting zero mesh exponent one can list the
+whole grid of subpower size. The fine label specifies the
+bin up to bounded choices once the mesh is fixed.
+
+Sort by $\psi$ alone, integrating out the other labels.
+Here and in the two strip counts below the mesh and
+annulus exponent have been fixed on the common selection.
+When the list precedes the axis choice we use the full
+measure and test all candidate sides and bins first.
+Write $\beta=\beta_t$, $q_0=q_t$. Both are nonnegative by
+the central upper tests. When $i=s$ put
+$U=\max(\xi_s,J_*)$ in the standard joint setting above,
+and $U=\xi_s$ when only the spatial test is used. Then
+\begin{equation}\label{A55:ck:betacap}
+        \beta\le [X_0-R_0-a-(U+G)/b]_+ .
+\end{equation}
+Indeed at fixed matrix, axis, $t$-parent and original
+$V$-cell there are subpower many orientations from $v$ by
+the second list. By \eqref{A55:ck:angularpolygon} and its joint
+version the fine normals lie within sine distance of exponent
+at least $e_0-H+R_0+(U+G)/b$. Divide the range by the mesh
+and include one bin. Sum small fractions over that list
+in the original pair to get \eqref{A55:ck:betacap}.
+
+We recall how the second radius is chosen. Let $\nu_\psi$ be
+the restriction of the full individual measure to points
+listing $\psi$ before the axis is drawn. The sum of these
+restrictions is dominated by $T^{-\lambda-o(1)}$ times the
+full measure. The selected measure sorted into $\psi$ is
+dominated by $\nu_\psi$ up to subpowers. For the sampled
+bin maximize the enlarged original pair mass under
+$\nu_\psi$ times $t/L$ over
+$V\le L\le t$, obtaining $M T^{\nu_*+o(1)}$ at
+$R_1=tT^z$. Then
+\begin{equation}\label{A55:ck:secondradius}
+ \beta_{R_1}\le\nu_*+\lambda,\qquad
+ q_{R_1}\ge q_0\ge\nu_*-\lambda .
+\end{equation}
+For the first inequality compare the central sorted masses
+to these enlarged masses by summing small fractions at each
+candidate side, then sum the restrictions in $\psi$.
+For the last inequality the shell estimate at a fixed
+candidate upper side $t$ bounds the mean induced mass
+under $\nu_\psi$ by a logarithm times
+$\rho M T^{\nu_*+o(1)}$, using the maximum for that side.
+Markov's inequality over the list costs $\lambda$.
+Containment gives the middle comparison. These are the tests
+of Appendix~\ref{app:A51}, Subsubsection~A51.5.2 with the axis-uniform upper
+side of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:area}. The list at $r$ does
+not have to be determined by the earlier parent. Only the
+spatial target at $s$ needs $s\ge u$.
+
+Write $u_0=u-k-l_0$, $z_0=\min(z,u_0)$ and put
+\begin{equation}\label{A55:ck:Ncost}
+ \mathcal N_0=bR_0+p(E-e_0-d)-\eta-pa+\xi_s,\qquad
+ C_0=pu_0-D^*=\mathcal N_0+U_s-\xi_s .
+\end{equation}
+The fine slope rectangle can be covered by $O(T^{-d-a})$
+pieces of length $T^{l_0}$ and width $T^E$ in orientation
+$\psi$, since the angular error over a piece is $O(T^E)$.
+Direct area gives $\mathcal N_0\le C_0$.
+When $u_0\ge0$ we have
+\begin{equation}\label{A55:ck:costs}
+ \begin{aligned}
+ \mathcal N_0&\le\beta-q_0-G,\\
+ \mathcal N_0&\le q_0+4\lambda-z-bz_0,\\
+ \mathcal N_0&\le 2\lambda+z-bz_0-G,\\
+ \mathcal N_0&\le\beta-2q_0-G-(J_*-\xi_s)
+                  \quad\text{in the joint setting}.
+ \end{aligned}
+\end{equation}
+For the first three use the spatial area test at $L=t,R_1$
+with $h=\max(T^{l_0},\rho_L)$, subdividing transversely at
+$\min(T^E,\rho_L)$. The sum of widths per piece is $O(T^E)$.
+Multiply the area by the spatial bin at $s$. At $t$ use
+the second weight of \eqref{A55:ck:weights}. At $R_1$ use the
+first and then the second, with
+$R_1 h=T^{k+l_0+z_0}$ and
+$\beta_{R_1}-q_{R_1}\le2\lambda$,
+$2\beta_{R_1}-q_{R_1}\le q_0+4\lambda$.
+Relative to the first radius, the mesh squared costs $2z$
+and the spatial weights gain $3z$ and $z$, respectively,
+before the $bz_0$ gain. Summing the pieces and comparing
+to the lower density at $s$ gives the three bounds.
+For the last bound use \eqref{A55:ck:threshold} at $t$ directly.
+Each grid rectangle contributes at most
+\[
+        \delta T^{2u+(1+b)k+bl_0+G-\beta+2q_0-o(1)}
+\]
+to the sorted column integral at the earlier induced cell.
+Sum widths, pieces and earlier parents as above and compare
+to \eqref{A55:ck:earlierY}. This retains both copies of $q_0$.
+We combine complete upper bounds after their respective
+summations. The angular bin and the sorted measures used in
+the grid tests are the same in both arguments.
+
+\subsubsection{Interpolating the first two tests}\label{A55:ck:mixing}
+
+We take $i=s$ and write $\xi=\xi_s$.
+Use $0\le t_0\le1$ for the weight on the joint first-radius
+test, taking $t_0=0$ when only spatial tests apply. In the
+latter setting also set $J_*=0$ and $U=\xi$.
+Put
+\[
+ x_0=\frac{p}{3-b+2t_0},\quad y_0=(1+t_0)x_0,\quad
+ L_1=\frac{2(1+t_0)(3-b)}{3-b+2t_0},\quad
+ C_1=\frac{p-2x_0}{b}-1+t_0x_0 .
+\]
+We have
+\begin{equation}\label{A55:ck:mixed}
+ \begin{aligned}
+ (b+x_0)R_0+(p-x_0)X_0+t_0 x_0 J_*+(1-y_0+x_0/b)G
+       &+\frac{x_0}{b}(U-\xi)-C_1\xi\\
+       &\le(1+x_0/b-p+x_0)\eta .
+ \end{aligned}
+\end{equation}
+For $s+\gamma<w$ we have $\eta=0$. Give weight $x_0$ to
+the mixture of the first and last lines of \eqref{A55:ck:costs}
+with proportions $1-t_0,t_0$, and weight $y_0$ to the second.
+For $z\le u_0$ give the third weight $(1+b)y_0/p$.
+For $z>u_0$ give the third weight $y_0$ and use weight
+$2by_0/p$ on the direct bound. These weights sum to one
+and cancel $q_0$ and the displacement. As $D^*\ge G$ and
+$6y_0\le L_1$, this gives
+\[
+ \mathcal N_0\le x_0\beta+L_1\lambda
+                -t_0x_0(J_*-\xi)-(1-y_0)G .
+\]
+If $u_0<0$ the same follows directly from
+$\mathcal N_0\le-D^*$ since $J_*,G\le D^*$ and $t_0 x_0\le y_0$.
+For a positive raw argument in \eqref{A55:ck:betacap} insert
+that bound and $\lambda=\xi-ba$. The remaining coefficient
+of $a$ on the right is $p-x_0-bL_1\ge0$, since its numerator
+over $3-b+2t_0$ is $2-9b+3b^2+2(1-4b+b^2)t_0$.
+Using $a\le\xi/b$ gives \eqref{A55:ck:mixed}.
+For a nonpositive argument,
+$X_0\le a+R_0+(U+G)/b\le\xi/b$.
+After substituting this last bound in \eqref{A55:ck:mixed},
+the terms other than $(b+x_0)R_0$ are at most
+\[
+ (1-t_0x_0)\xi+t_0x_0 J_*+(x_0/b)U+(1-y_0+x_0/b)G
+ \le (1+x_0/b)(U+G),
+\]
+as required by the polygon bound.
+If $s+\gamma\ge w$, use \eqref{A55:ck:angularpolygon}
+and its joint version with $H-e_0=X_0+\eta$.
+Give the square weight $(p-x_0)/p$ and the polygon weight
+$1+x_0/b-(p-x_0)/p$. The resulting credit
+$(1+x_0/b)(U+G)$ suffices since $1+C_1-t_0x_0=(p-2x_0)/b\ge0$.
+This includes equality.
+
+The positive part $U-\xi$ allows both zero and $J_*-\xi$
+in its place. In either choice use \eqref{A55:ck:spatialbin}
+according to the sign of the resulting coefficient of $\xi$.
+The coefficient $C_1$ vanishes at
+$t_0=(5b-1-2b^2)/(2-3b-b^2)$.
+At $t_0=0$ the spatial conclusion, multiplying by
+$b/(b+\alpha)$ and using $q=(p-\alpha)/(b+\alpha)$, is
+\begin{equation}\label{A55:ck:spatialthird}
+ bR_0+bqX_0+(1-q)Q_{0,s}+\mu G\le(1-bq)\eta,\qquad
+ \mu=1-\frac{b\alpha}{b+\alpha}.
+\end{equation}
+
+\subsubsection{Transferring the mass and orientation separately}\label{A55:ck:transfer}
+
+For $v\le u\le s$ and $\kappa_v\le\kappa_u$, the tests
+\eqref{A55:ck:angularpolygon} and \eqref{A55:ck:spatialthird} can
+use the mass at $u$ and orientation at $v$. In the
+standard spatial polygon and third inequalities this adds
+$p(E_v-E_u)$ and $(p-bq)(E_v-E_u)$ to the respective
+left sides, by \eqref{A55:ck:genericR}. More generally one
+may subtract $p(\kappa_v-\kappa_u)_+$ from both modified
+left sides when $G=0$. Indeed maximize at output $u$ with
+cutoff $\max(\kappa_v,\kappa_u)$. Over the original
+$u$-cell the parent at $\kappa_u$ splits into at most
+$O(T^{-3(\kappa_v-\kappa_u)_+})$ cells at this cutoff.
+The small-fraction comparison and the normalization by
+radius give $l\ge l_u-2(\kappa_v-\kappa_u)_+$, so
+$(1+b)k+l\ge(1+b)\kappa_u+l_u-p(\kappa_v-\kappa_u)_+$.
+On reversed order $l\ge l_v$ by \eqref{A55:ck:cut-step},
+so the mesh is still separated from one by a power.
+
+Here is the transfer in the opposite direction. Use a
+chain from $v$ to $u$ and let $h=u-v$.
+Write $Y$ for the sum of the larger of the two output loss
+increments on each step. Write $I$ for that same sum up to
+any split point $j$, followed by one of
+\[
+ F_u-F_j,\quad F'_u-F'_j,\quad
+ \frac{u-j+F'_u-F'_j}{2}-\theta_j,\quad
+ \frac{u-j+F'_u-F'_j}{2}-m_j+\theta_j .
+\]
+Thus $2I\le h+Y$ by monotonicity of the record cost and
+$0\le\theta_j\le m_j$. With orientation at $u$ one may
+add to the standard spatial polygon and third inequalities
+at $u$, with $G=0$, the same term
+\begin{equation}\label{A55:ck:offset}
+             (1+b)(\kappa_v-\kappa_u)+bh+l_v-l_u+pI .
+\end{equation}
+To see this, maximize at $u$ with cutoff
+$\max(\kappa_v,\kappa_u)$, taking $k=\kappa_u$ when
+$\kappa_u\ge\kappa_v$. Set $z'=k-\kappa_v$ and $e'=l-l_v$.
+Use $G=[h-e'-2z']_+$ in both tests at this maximizer.
+We claim
+\[
+                   (1+b)z'+e'+\mu G\ge bh+pI .
+\]
+When $\kappa_u\ge\kappa_v$, \eqref{A55:ck:chain} and
+Remark~\ref{A55:ck:ip-lower} give $I\le e'+z'$.
+Use $\mu G\ge b(h-e'-2z')$. Otherwise $e'\ge Y$
+by \eqref{A55:ck:cut-step}, and
+$\mu G\ge(1+b)(h-e'-2z')/2$ since $\mu\ge(1+b)/2$.
+The left side is then at least $(1+b)h/2+pe'/2\ge bh+pI$.
+The claim implies \eqref{A55:ck:offset} since the polygon
+retains at least the same gain as the third inequality.
+All spatial deficits are at the unchanged target side $T^s$.
+
+\subsubsection{Two counts on one annulus}\label{A55:ck:twocounts}
+
+Return to the standard choice $k=\kappa_u,l=l_u$,
+$e_0=E_u$ and $s=\max(u,r)$. The following savings in
+\eqref{A55:ck:weights} replace $G$ throughout the two-radius
+test. Put
+\[
+ \delta_j=u-j,\quad Z_j=L_0-\delta_j,\quad
+ C_j'=p\delta_j-D_u^*,\qquad k\le j\le u .
+\]
+At fixed matrix, axis, $t$-parent and original $V$-cell
+use the individual weights of the sampled angular bins
+relative to the full individual mass of the pair.
+Each weight is at most $T^{\beta-o(1)}$ by the central bins,
+and their sum is at most a subpower.
+
+Consider a strip of length $O(T^j)$ and width $O(V)$
+with normal $\psi$, centered at the center of this original
+cell. Within the same $t$-parent sum the full masses of the
+original $V$-cells meeting the strip whose full masses lie
+in the common $M$ bin, allowing the central tolerances.
+This includes every cell needed at passing witnesses.
+On the annulus at distance comparable to $T^{j+e}$,
+$0\le e\le\delta_j$, a cell can be counted by at most
+$O(1+T^{-L_0+\delta_j-e})$ angular bins. Indeed the angular
+interval has length $O(T^{\delta_j-e})$ modulo sign.
+Include the innermost disk at $e=\delta_j$. Horizontal
+covering bounds the full mass in this annulus by
+$O(T^{3k+b(j+e)})$. Thus relative to the disk bound
+$T^{3k+bj}$ the weighted sum over directions gains at least
+\[
+                 be+[\beta-(Z_j+e)_+]_+ .
+\]
+For a second count, each strip meets $O(T^{-\delta_j+e})$
+cells in the annulus, by length over mesh. Multiplying by
+$M$ gives the gain $e-C'_j$ on the same weighted sum.
+Consequently the following additional exponent $G_j$ is
+available at the sampled bin,
+\begin{equation}\label{A55:ck:twoaffine}
+ \beta-G_j=\max\left\{0,\min\left(p\beta+bZ_j,
+                    \frac{p\beta+Z_j+pC'_j}{1+p}\right)\right\}.
+\end{equation}
+Indeed when $Z_j+e\le0$ the first count gains at least
+$\beta$. Otherwise it gains at least both $be$ and
+$\beta-Z_j-pe$. Combine the latter with $be$ and separately
+with $e-C'_j$ to get gains $b(\beta-Z_j)$ and
+$(\beta-Z_j-pC'_j)/(1+p)$. One can always use zero gain
+separately. Sum over annuli and apply Markov's inequality at
+each fixed power tolerance. Multiplying back by the full
+original pair masses and summing disjoint pairs justifies
+the omission of failures in selected probability over all
+the candidate sides.
+
+Impose this test before fixing the measures for the grid
+bounds. In any contributing auxiliary box use one passing
+point to give the center of the enlarged strip containing
+all its contributing original cells. Sum their full masses
+in the earlier $t$-parent by the strip estimate, then multiply
+by $(L/t)T^{\beta_L}$ as in \eqref{A55:ck:weights}.
+Thus at $j=k+l_0$ and $j=k+l_0+z_0$ respectively one can
+use $G_j$ in the second auxiliary weight at $t$ and $R_1$.
+The whole argument uses the original bin loss $\beta$ at
+$t$ for the direction count, even at the second radius.
+
+\subsubsection{Two linear bounds from the first count}\label{A55:ck:onecount}
+
+For each of the following triples
+\[
+ (x_1,A_1,D_1)=
+ (\alpha,p\alpha,p\alpha),\quad
+ \left(\frac1{3+b},\frac{(1-2b)p}{3-2b},\frac{1-2b-b^2}{3+b}\right)
+\]
+we have
+\begin{equation}\label{A55:ck:incidence}
+ \begin{aligned}
+  (b+A_1)R+(p-x_1)X
+   \le (x_1-D_1)\Delta+
+   \left(\frac{p-A_1-D_1}{b}-1\right)U_s
+      +(1+A_1/b-p+x_1)\eta .
+ \end{aligned}
+\end{equation}
+If $s+\gamma\ge w$, give the square weight $(p-x_1)/p$
+and the polygon weight $1+A_1/b-(p-x_1)/p$ in
+\eqref{A55:ck:angularpolygon}. This suffices since $x_1\ge D_1$
+and $p-A_1-D_1>b$ for both triples. Otherwise $\eta=0$.
+The case $X<0$ follows from $R\le0$. Take $i=s$, $\xi=\xi_s$
+and $X\ge0$. Then $Z_{k+l_0}=E-u+k\le D=X+\Delta$.
+Since $D\ge0$, the first affine term in \eqref{A55:ck:twoaffine}
+permits gains $b(\beta-D)$ and $b(\beta-D-z_0)$
+at the respective radii.
+
+For $u_0\ge0$ the three spatial bounds of \eqref{A55:ck:costs}
+now give
+\[
+            \mathcal N_0\le a_1\beta+(x'-a_1)D+2\lambda,
+            \qquad x'\le x_1,\quad D_1\le a_1\le A_1 .
+\]
+For the first triple use only the first-radius gain and the
+weights of \eqref{A55:ck:mixed} at $t_0=0$, giving
+$x'=\alpha$, $a_1=p\alpha$. For the second triple use
+both gains. The three right sides are now
+$p\beta+bD-q_0$, $q_0+4\lambda-z-bz_0$ and
+$2\lambda+z-b\beta+bD$.
+For $z\le u_0$ weight them by $(1,1,1+b)/(3+b)$ to get
+$x'=x_1$, $a_1=D_1$. For $z>u_0$ give each weight
+$x'=p/(3-2b)$ and use $bx'/p$ on $C_0$.
+This gives $a_1=A_1$ and $6x'\le2$ on $\lambda$.
+
+Put $S_0=-R\ge\xi/b$. For positive raw argument in
+\eqref{A55:ck:betacap} with $U=\xi$, $G=0$, substitute it and
+$\lambda=\xi-ba$. The coefficient $p-a_1-2b$ on $a$ is
+nonnegative. Use $a\le\xi/b$ to obtain
+\[
+ (p-x')X\le(b+a_1)(S_0-\xi/b)+(p-a_1)\xi/b+(x'-a_1)\Delta .
+\]
+This implies \eqref{A55:ck:incidence} by the coefficient ranges
+above and $\xi\le U_s$. For nonpositive raw argument use
+$X\le\xi/b$. If $u_0<0$ use the direct cost to get
+$X\le (b/p)(S_0-\xi/b)+\xi/b$. Both suffice.
+
+\subsubsection{Eliminating the angular multiplicity}\label{A55:ck:elimination}
+
+Here $h$ is an integer indexing the first-radius bound.
+For $h=1$ use the first spatial bound in \eqref{A55:ck:costs},
+and for $h=2$ use the joint bound there. In both cases use
+the two spatial bounds at $R_1$. Define
+\[
+ \tau=\frac{p}{2h},\qquad \sigma=(h-1)\tau,\qquad
+ c_h=\frac{p-hb(1+b)}{2h},\qquad
+ W=[E-u+k]_+ .
+\]
+We retain $d=i-r$ from the choice of annulus. The key bound
+for $i+\gamma\le w$ is
+\begin{equation}\label{A55:ck:cancel}
+ \mathcal N_0+\sigma(J_*-\xi_s)
+       \le \tau W+c_h(U_s-\xi_s)+p(3+b)\lambda .
+\end{equation}
+When $h=1$ the term with $J_*$ is absent and no joint
+estimate is required. Write $Z=J_*-\xi_s$ and
+\[
+      A_*=\min\left(p\beta+bW,\
+                      \frac{p\beta+W+pC_0}{1+p}\right) .
+\]
+If $u_0<0$ use $\mathcal N_0\le-D_u^*$ and $Z\le D_u^*$.
+If $u_0\ge0$ but $A_*<0$, then $C_0<0$ and the first
+radius with \eqref{A55:ck:twoaffine} gives
+$\mathcal N_0+(h-1)Z\le-hq_0\le0$.
+Combine with $\mathcal N_0\le C_0<0$ for \eqref{A55:ck:cancel}.
+
+Otherwise the bounds on $\beta-G_j$ are $A_*$ and
+$A_*+bz_0$ respectively. Indeed increasing $W$ by $z_0$
+and decreasing $C_0$ by $pz_0$ adds $bz_0$ to both
+affine terms. Thus $\mathcal N_0$ is bounded above by
+each of
+\[
+     A_*-h q_0-(h-1)Z,\qquad
+     q_0+4\lambda-z-bz_0,\qquad
+     2\lambda+z-\beta+A_* .
+\]
+For $d'=h(1+b)$ or $h$ we have
+\[
+       (1+d')A_*-d'\beta\le W+(1-bd'/p)C_0 .
+\]
+Indeed the two lines meet at $\beta=W+C_0/p$ with
+$A_*=W+C_0$. The slopes of the two terms after combination
+are $1-b(1+d')>0$ and $1-(1+d')/(1+p)<0$.
+This argument works even for negative $C_0$.
+
+For $z\le u_0$ take weights $1,h,h(1+b)$ on the three
+bounds. For $z>u_0$ take $1,h,h$ and use $pu_0\ge C_0$
+on the remaining term $-hbu_0$. This gives, respectively,
+\[
+\begin{aligned}
+ (1+2h+bh)\mathcal N_0+(h-1)Z
+  &\le W+(1-hb(1+b)/p)C_0+2h(3+b)\lambda,\\
+ (1+2h)\mathcal N_0+(h-1)Z
+  &\le W+(1-2hb/p)C_0+6h\lambda .
+\end{aligned}
+\]
+Substitute $C_0=\mathcal N_0+U_s-\xi_s$. Both coefficients
+remaining on $\mathcal N_0$ are $2h/p$. Since
+$U_s-\xi_s\ge0$, the first right side after substitution
+suffices in both cases, proving \eqref{A55:ck:cancel}.
+
+For the annulus at $i=s$ we obtain
+\begin{equation}\label{A55:ck:ats}
+ bR+(p-\tau)X+\sigma J_*
+ \le \tau\Delta+(p/b-1+\sigma)U_s+(1-p+\tau)\eta .
+\end{equation}
+For the annulus at $i=r$ take any upper bound $V_r$ for
+$\xi_r$ from \eqref{A55:ck:spatialbin} and put
+\[
+ B_*=c_h(U_s-Q_{0,s})+(p/b)V_r-(1-\sigma)Q_{0,s}.
+\]
+When $s=r$ one may also take
+$B_*=c_h U_s+(p/b-1+\sigma-c_h)V_r$.
+Then
+\begin{equation}\label{A55:ck:atr}
+ \begin{aligned}
+ bR+(p-\tau)D+\sigma J_* &\le\eta+B_*,\\
+ bR+pD+\sigma J_* &\le\eta+B_*+\frac{p}{2h+1}(E-H).
+ \end{aligned}
+\end{equation}
+
+To verify these substitutions, expand \eqref{A55:ck:cancel}
+using $pa=(p/b)(\xi_i-\lambda)$.
+The coefficient of $\lambda$ on the right is now nonpositive
+since $3+b\le1/b$. The remaining cost is
+\[
+         c_h(U_s-\xi_s)+(p/b)\xi_i-(1-\sigma)\xi_s .
+\]
+For $i=s$ this is at most $(p/b-1+\sigma)U_s$.
+When $s+\gamma<w$ and $X\ge0$, use $W\le X+\Delta$
+to obtain \eqref{A55:ck:ats}. For $X<0$ use the polygon alone.
+When $s+\gamma\ge w$ use the polygon and square with
+respective weights $\tau/p$ and $1-\tau/p$, retaining
+the credit $\sigma J_*$ and using $H-E_u=X+\eta$.
+
+For $i=r$ the cost is at most $B_*$, using the common bin
+first when $s=r$. Thus for $L_*=bR+pD-\eta$ we have
+$L_*+\sigma J_*\le B_*+\tau W$. For $D\ge0$ use $W\le D$.
+For $D<0$ use the polygon with credit
+$(1-\sigma)\xi_s+\sigma J_*$ and
+$B_*\ge-(1-\sigma)\xi_s$. Finally if $W>0$ use
+\[
+             pW=p(E-H)-L_*-D_u^*-U_s .
+\]
+Move $(\tau/p)L_*$ to the left. Since
+$D_u^*\ge\max(0,J_*)$ and $B_*+U_s\ge0$, we can also move
+$(\tau/p)\sigma J_*$ to the left at the expense of
+$(\tau/p)(D_u^*+U_s+B_*)$. Division by $1+\tau/p$ gives
+the second bound in \eqref{A55:ck:atr}. For $W=0$ it follows
+directly. All the linear upper bounds on $\eta$ entering
+these tests weaken the conclusions, since the coefficient
+of $\eta$ on the right, including its occurrence in $U_s$,
+is nonnegative.
+
+\subsection{Two finite calculations}\label{A55:ck:finite}
+
+We give a rational calculation in two parts. The first part
+rules out positive loss at any record with four further levels of
+the construction. The second distinguishes the spatial order at
+the right bracket. Its use of equality of the gains is justified
+by requesting four additional levels at the outset.
+
+\subsubsection{Records and alternatives}
+
+Use the five records of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:tree} in order
+$w,a,t,x,y$. Thus $a,t$ are the last and first records on
+the two sides of $r_w$, with
+\[
+ a\le r_w\le t\le w,\qquad a-\ell_a=t-\ell_t,\qquad Q_w=\ell_t .
+\]
+Here $t$ denotes an index. The last record strictly before $w$
+with $\kappa_x\le k'_w$ is $x$ and its immediate successor is
+$y$, so
+\[
+ x\le y\le w,\qquad x-\ell_x=y-\ell_y,\qquad
+                 \kappa_x\le k'_w\le\kappa_y .
+\]
+These definitions precede taking limits. Use the same bracket
+loss $Q$ at the other indices, including the leaves.
+The existence, comparability and consistent choice at each
+requested finite depth follow from the cited construction.
+In particular repeated indices use identical data, and using
+only the indicated weak inequalities relaxes the necessary
+conditions.
+
+At $u$ store the entries
+\[
+ (u,\kappa_u,r_u,m_u,d_{c,u},\gamma_u,\ell_u,Q_u,
+              F'_u,\theta_u,F_u,\phi_u,e_u,i'_u,g_u,Q_{0,u},Q_{0,r_u}).
+\]
+In the first calculation $e$ is the actual-loss indicator of
+Subsection~\ref{A55:ck:compare}. In the second set $e=0$ in the
+geometric inequalities before reusing that slot for a new
+indicator. Impose the bounds in absolute value by the record
+index on every entry.
+
+For $v=a,t$ use the following three alternatives relative to $w$.
+\[
+ \begin{array}{c|ccc}
+ \text{case}&0&1&2\\ \hline
+ \text{order}&\kappa_v\le k'_w&k'_w\le\kappa_v\le\kappa_w&
+       \kappa_w\le\kappa_v
+ \end{array}
+\]
+Write $L_0,R_0$ for these two case numbers, in order.
+Choose case 1 for $t=w$ in actual indices. Resolve every
+other actual tie consistently at all uses of the record,
+including when setting its tag. Choose the sign
+of $t+\gamma_w-w$. When $R_0=0$ also require $t\le x$ and
+choose signs at $x,y$ in nondecreasing order together with
+the sign at $t$. In this case choose one location:
+\[
+\begin{array}{c|c|c}
+ &\text{actual location}&\text{bracket constraint}\\ \hline
+0&r_y\le a& Q_y\le\ell_a\\
+1&a<r_y\le t&Q_y=\ell_t\\
+2&t<r_y\le x&\ell_t\le Q_y\le\ell_x\\
+3&x<r_y&Q_y=\ell_y .
+\end{array}
+\]
+These follow by consecutiveness. Use weak inequalities after
+choosing the location. In particular an actual tie at $x$
+does not require the last equality. These data give
+$3(2\cdot2+4\cdot4)=60$ geometric alternatives.
+
+\subsubsection{Initial rows}
+
+Here are the instructions for both parts. The second calculation
+uses the extra comparisons indicated below. All row expressions
+are homogeneous. Where a maximum on the left has several
+linear choices, include all those choices. A listed gain with
+a positive part likewise uses zero and the raw expression
+separately. Bounds on a positive part on the right are used
+only with a specified order or a proved linear upper bound.
+The instructions allow redundant rows.
+
+\paragraph{Local data.}
+Use the within-record inequalities of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:finite}
+without its indicator conditions. Replace those conditions
+by \eqref{A55:ck:loss-rows} and the last upper bound on the gap
+in \eqref{A55:ck:loss-chord}. Use $0\le e_u\le u$,
+Lemma~\ref{A55:ck:single}, and \eqref{A55:ck:q0-shift} from
+$r_u$ to $u$. In particular impose $Q_{0,u},Q_{0,r_u}\ge0$
+and retain both full spatial bin comparisons from
+Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:pre}:
+\[
+ m_u+\phi_u+Q_{0,u}\le pu,\qquad
+ 2\phi_u+\ell_u-F_u+Q_{0,u}\le2pu.
+\]
+Also use
+\[
+  g_u-F'_u\le\mathcal M'_u\le\mathcal M_u,\qquad
+  m_u+\gamma_u+Q_{0,r_u}+H_u+E_u\le pr_u,\qquad
+  m_u+\gamma_u+r_u\le D^J_u .
+\]
+The first comparison is the ratio comparison from the whole
+induced cell to the induced and marked pairs: the individual
+mass of the whole cell is at least $T^{3u-g_u+o(1)}$ from the
+global parent. The others follow from the list at $r_u$
+and $D^J_{r_u}\le D^J_u$ by counting spatial children.
+Use \eqref{A55:ck:global} at the marked pair with its own label,
+and \eqref{A55:ck:middle} with $X_0=0$ there, both with $g_u$
+and its trace lower bound.
+
+\paragraph{Order and refinement.}
+Take all pairs in the chains $(a,t,w)$ and $(x,y,w)$,
+also $(a,t,x,y,w)$ when $R_0=0$. Include monotonicity of the
+index, $\ell,F,F',\chi$, cost $u-\ell_u$ and $\phi$.
+Apply the comparisons in Subsubsections~\ref{A55:ck:chains},
+\ref{A55:ck:spatial-sec} and \ref{A55:ck:reductions} as follows.
+Use the gain comparisons including both output increments
+and the induced increment, both spatial density increments
+and $\Delta D^\sigma\le5h$. Use the universal cutoff bound
+\eqref{A55:ck:cutoff-univ} for an unresolved order.
+Include the terminal bounds in \eqref{A55:ck:dfp-all},
+\eqref{A55:ck:v-all}, \eqref{A55:ck:v-close}, \eqref{A55:ck:v-consec}
+as applicable. Use the close comparison from $t$ to any
+of $w,x,y$ in the stated order and the consecutive comparisons
+on $(a,t),(x,y)$. In the second part use also
+\eqref{A55:ck:cutoff-zero} and Proposition~\ref{A55:ck:v-prop}(d),
+and apply the second bound of \eqref{A55:ck:bj-bounds} with the
+linear cutoff even in unknown order. Use the unconditional
+strip row $m_v+E_u+br_v\le\kappa_v$ in this part.
+
+For each of $a,t,x,y$ relative to $w$ use the induced comparison
+of Appendix~\ref{app:A54}, Subsection~\ref{A54:cj:tree}, and its exact form
+\[
+ \mathcal M_v\le\mathcal M'_w+2(\kappa_v-k'_w)_+ .
+\]
+Use the known sign also in the first gain comparison,
+in \eqref{A55:ck:chain} for all subchains ending at $w$ and
+in the second inequality of \eqref{A55:ck:bj-bounds}.
+The starting vertex of each subchain determines its
+radius penalty. For the marked comparison use pairs $(a,w),(t,w),(x,w),(x,y)$.
+When $R_0=0$ add $(t,y)$ and, if $L_0=0$, $(a,y)$.
+If $L_0=0$ and $R_0\ne0$ add $(a,t)$. For these pairs $v,u$
+use the actual order in
+$\mathcal M_v\le\mathcal M_u+2(\kappa_v-\kappa_u)_+$,
+the first row of \eqref{A55:ck:bj-bounds},
+\eqref{A55:ck:ds-local}, \eqref{A55:ck:mark-fwd},
+\eqref{A55:ck:mark-rev} where applicable and
+\eqref{A55:ck:groupgain}. If the marked order leaves the
+induced order open in \eqref{A55:ck:ds-local}, keep the
+linear cutoff bound. The earlier label may supply the gain.
+Use Remark~\ref{A55:ck:radius-spatial} at $r_w$ between $a,t$,
+and for $R_0=0$ at $r_y$ between the indicated endpoints
+in locations 1--3, also between $t,y$ in locations 2 and 3.
+
+\paragraph{Lists and edges.}
+Let $\mathcal I$ consist of $x$ and the members of $a,t$ in
+case 0. Let $\mathcal K$ consist of $w,x$ and those of
+$a,t$ outside case 2. At $\mathcal M'_w$ use the common
+list area and the guarded form of \eqref{A55:ck:global} with
+$\mathcal I$. At $\mathcal M_w$ use $\mathcal K$.
+At $\mathcal M_y$ use $x,y$ together with $\mathcal I$ if
+$R_0=0$, and $x,y$ alone otherwise. For both marked targets
+include all ordered choices for the area, \eqref{A55:ck:cube}
+with \eqref{A55:ck:caps}, and \eqref{A55:ck:global}.
+In the second part include \eqref{A55:ck:strip} there with the
+listed labels, allowing the gain independently from any
+earlier member of the list.
+
+Use \eqref{A55:ck:clipped} from $x$ to $y$ with both width
+penalties bounded by $y-x$, from $a,t$ to $w$ and, if
+$R_0=0$, from $x$ to $w$. The following table specifies
+the spatial tests. An arrow $v\to u$ means a fine label at
+$v$ and earlier test at $u$. The left side uses $s=r_v$
+and the right side $s=u$. The list consists of the displayed
+chain and the fine label.
+\[
+\begin{array}{c|c|c|l}
+\text{arrow}&\text{chain}&\text{side}&\text{condition}\\ \hline
+w\to a&a&\text{left}&\text{all}\\
+w\to t&a,t&\text{right}&\text{all}\\
+w\to x&a,t,x&\text{right}& R_0=0\\
+w\to y&a,t,x,y&\text{right}&R_0=0\\
+y\to a&a&\text{right or left}&R_0=0,\ \text{locations 0 or 1 respectively}\\
+y\to t&a,t&\text{right}&R_0=0,\ \text{locations 0,1}\\
+y\to t&a,t&\text{left}&R_0=0,\ \text{locations 2,3}\\
+y\to x&a,t,x&\text{right}&R_0=0,\ \text{locations 0,1,2}\\
+y\to x&a,t,x&\text{left}&R_0=0,\ \text{location 3}
+\end{array}
+\]
+Use the chosen signs for the right tests at $w$. At an
+unresolved right test from $y$ take each of $\gamma_y,u-r_y$
+as an upper bound on $\eta$. For right tests $y\to t,x$
+use also \eqref{A55:ck:clipped}. At the right tests $w\to t,x$
+include the final two inequalities of Subsection~\ref{A55:ck:lists}.
+Use $\mathcal K$ at $x$, and $w,t$ together with $a$ if
+$L_0\ne2$ at $t$. In this last instruction the formula uses
+$2\max(\kappa_w,\kappa_t)$ also when $R_0=2$.
+
+For each arrow apply the spatial target bounds of
+Subsection~\ref{A55:ck:lists}, using $u$ as the original record
+in the cube test. Use the caps there and the exact width for
+the record itself, also for the fine label on a right edge
+when its spatial exponent is at least $\kappa_u$.
+Include \eqref{A55:ck:middle} with $L=g_u$, $X_0=0$ and
+$\mathcal R=R_s-Q_{0,s}$. In the second part use also the
+choice $L=l_u$ with the individual deficit term in
+\eqref{A55:ck:middle} for each spatial and own marked target.
+Add $(\ell_v-F_v)/2$ with and without that term when $u=w$
+and $v=a$ or a right test with nonpositive sign, and when
+$u=y$ and $v=a$ in location 1 or $v=t$ in locations 2 and 3.
+
+For each arrow include the polygon and square of
+\eqref{A55:ck:angularpolygon} and \eqref{A55:ck:spatialthird}
+at the earlier record, using $Q_{0,s}$ for the lower
+deficit. Include the common polygon row for each pair of
+listed widths. For $w\to y$ allow gains and transferred
+orientations from $\mathcal I$. For $w\to t$ allow them
+from $a$ if $L_0=0$ and $R_0\ne0$. Include the offset
+\eqref{A55:ck:offset} on every suffix of each displayed chain
+of length at least two, with each linear choice at each split.
+Use the same $s$ throughout a comparison.
+
+In the second calculation use \eqref{A55:ck:incidence},
+\eqref{A55:ck:ats} and \eqref{A55:ck:atr} with $h=1$ on each arrow.
+For all arrows other than $w\to y$ and $y\to a$ include
+\eqref{A55:ck:joint-mark}, \eqref{A55:ck:jointfull},
+\eqref{A55:ck:mixed} and the $h=2$ estimates. For
+\eqref{A55:ck:mixed} take
+\[
+          t_0=0,\quad \frac{5b-1-2b^2}{2-3b-b^2},\quad 1 .
+\]
+Use both zero and the argument for the positive part on the
+left. Bound the remaining individual deficit below by $Q_{0,s}$
+or above by $U_s$ according to its coefficient. Use both zero
+and available gains in the joint polygon, square and mixed
+tests. In the two-radius tests requiring a lower bound for
+the joint saving use
+$(2-b)u-2\max(\kappa_v,\kappa_u)-l_u-(1+b)(s-u)$
+on an arrow $v\to u$. For $V_r$ take $U_r$ and also the
+bound from the spatial ratio with any earlier label in the
+chain known to precede $r_v$, including equality.
+
+\subsubsection{Recurrence and verification}
+
+In each calculation distinguish two classes of root. In
+the first these are the two endpoints for $e_w$. The four
+other indicators satisfy only their linear inequalities.
+In the second calculation, use the freed coordinate for a
+tag that is zero for right case 0 and the record index
+otherwise. At the root this is determined by $R_0$, with
+the endpoint convention fixed above. Explicitly take both
+choices of tag at $a$. At the other three children impose
+only the interval from zero to the index. Thus both
+calculations start from $120$ systems. These relaxations
+are valid for all actual choices of records and sides.
+
+Normalize the root index to one. Begin with the initial rows
+and discard infeasible systems. For each direction below take
+its maximum at the root over the surviving systems separately
+in each of the two root classes. Round each maximum upwards
+to a multiple of $10^{-9}$, obtaining $U_0,U_1$. At every
+state of index $u$ and indicator or tag $I$ insert the row
+\[
+                   \text{direction}\ \le U_0(u-I)+U_1I .
+\]
+Stop if both classes are empty. If one is empty, force
+the remaining endpoint at all states in the next round
+and set the missing bound to zero. Keep the old
+rows and repeat. Each round uses only previously established
+bounds. The argument uses homogeneity on genuine endpoint
+states, so a fractional value on a child of a relaxed system
+need not itself correspond to an actual record. In the first
+calculation stop as soon as the positive-loss class is empty.
+Requesting four extra levels beyond each state in the second
+calculation permits the first result to be applied there.
+
+\paragraph{Directions.}
+Suppress the state subscript and write $d=d_c$, $J_1=m-d$,
+\[
+ Z=\big(q(1-K_0)-A\big)u+(2+q)B+m/b+(c-q)\gamma,\qquad
+ Y=Z-(m+d)/b .
+\]
+Expand each expression in the seventeen coordinates, delete
+the coefficients of the index and slot 12 (starting at zero),
+and round each remaining coefficient to the nearest multiple
+of $10^{-9}$, with ties to even. This defines rational
+directions. For both calculations use
+\[
+\begin{gathered}
+ \theta,m,m+\gamma,\ell,Q,N,Z,Y,-d,J_1,m+d,J_1+\ell/2,\\
+ Z+2N,Z-Q,Z-\ell,J_1+Q/2,Y-qE,Z+N,Y+N,m+\gamma-pr .
+\end{gathered}
+\]
+With $L=\ell,Q$ and $\lambda=1/2,1,3/2,2,3,4$ add
+\[
+ Z-\lambda L,\ Y-\lambda L,\ N-\lambda L,\ J_1-\lambda L,\
+ J_1+\ell/2-\lambda L/4,\ Z-\lambda m-2d-L .
+\]
+In the second calculation add
+\[
+\begin{gathered}
+ k'-\kappa,\ell-Q,\pm\phi,\gamma,\pm r,-\ell,-Q,-Z,-Y,d,-N,
+ \ \pm g,\ \pm i',\ Q_0,\ Q_{0,r},\\
+ g-d,\ i'-F'/2,\ \pm F',\ \pm F,\ m+Q_0,\ g-F,\
+ \pm(g-i'),\ g-F',\ i'-F',\\
+ Q_0+\phi,\ Q_0+\phi+\ell-F,\ i'+Q_0+\phi,\ g+Q_0,\ 0 .
+\end{gathered}
+\]
+For $\lambda=1/20,1/10,3/20,1/5,3/10$ also use
+$Q-\lambda r$, $\ell-Q+\lambda r$, $m+\gamma-\lambda r$.
+The following five further directions in the second calculation
+come from separating points from the projections of individual
+classes. Only the coefficients matter. Read each row across
+the two arrays, in the indicated order, with a common factor
+$10^{-9}$. Other coefficients are zero.
+{\small
+\[
+\begin{array}{r|rrrrr}
+ &\kappa&r&m&d&\ell\\ \hline
+1&0&-280219780&0&0&0\\
+2&0&-228568197&0&-361909070&0\\
+3&23914235&-31874419&0&-51017769&-111652494\\
+4&31697035&-31697035&0&-24538943&-109564664\\
+5&51688052&-30958311&-10364870&0&-99237522
+\end{array}
+\]
+\[
+\begin{array}{r|rrrrr}
+ &Q&F'&\theta&i'&g\\ \hline
+1&-280219780&-219780220&0&0&0\\
+2&-228568197&0&0&0&0\\
+3&103367340&11530764&-6491220&336574134&-323577625\\
+4&104258566&2461540&-4923081&346845281&-344013853\\
+5&99237522&-4827163&2765439&342859582&-349598517
+\end{array}
+\]
+}
+
+\paragraph{Results.}
+Upper bounds on the number of remaining positive-loss systems
+after each round in the first calculation are
+$11,5,4,0$. In the second the following are upper bounds on
+all remaining systems.
+\[
+\begin{array}{c|rrrrrrrrrrrrr}
+1\text{--}13&56&56&56&56&54&53&48&46&46&40&32&32&31\\
+14\text{--}26&30&28&28&28&28&25&25&23&19&16&10&4&0
+\end{array}
+\]
+The recurrence uses only rational linear programming. To give
+details of the arithmetic check, write the rows as $P_j\le0$
+with the root index restored. For a proposed row $F_*\le0$
+form the residual $\sum_j c_j P_j-F_*$ with nonnegative
+rational $c_j$. It suffices that the coefficient of the root
+index is at least the sum of absolute values of all other
+coefficients. This follows directly from the box bounds.
+For deletion take $F_*$ to be half the root index. For each
+surviving system verify every support row kept in that round.
+One may discard directions and earlier rows not needed later
+when checking upper bounds on the counts.
+
+With multipliers on the $10^{-12}$ grid and support coefficients
+on the $10^{-9}$ grid, the first check used $3544$ support
+combinations and $92$ deletions, including the four remaining
+positive-loss cases in its last round. The second used
+$62187$ combinations including all $120$ deletions. We
+checked the sums with integers after clearing denominators
+and separately as fractions. The counts above allow the
+rational recurrence to delete cases sooner. Indeed every
+row used in the check has one of the indicated directions
+after deleting the two distinguished coefficients. Its
+bounds at surviving endpoints are multiples of $10^{-9}$, so the rounded
+maxima in the recurrence are at most these bounds by
+induction on the rounds.
+
+The initial failure would supply an actual positive root
+with all these finite requests, which is impossible. This
+proves Theorem~\ref{A55:ck:main}.
 
 
 \section*{Acknowledgments}
