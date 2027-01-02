@@ -1,0 +1,11 @@
+paper_label	status	lean_declaration	file	compared	hypotheses	notes
+Theorem 1.1 (thm:three)	NOT_FORMALIZED	-	-	no	-	Unconditional 3-plane bound m + 1.225 (Appendices A54-A55, Guth-Wang-Zahl 3D Kakeya); not yet formalized.
+Theorem 1.2 (thm:higher)	NOT_FORMALIZED	-	-	no	-	Unconditional higher-plane and sharp linear-order bounds (Guth-Wang-Zahl, Katz-Zahl); not yet formalized.
+Theorem 1.3 (thm:elem)	NOT_FORMALIZED	-	-	no	-	Kakeya-free successive-projection bounds (Appendices A34, A37); not yet formalized.
+Theorem 1.4 (thm:red, singleton)	PROVED	NullAffineSections.theorem_1_4_singleton	NullAffineSections/CodimensionReduction.lean	yes	none	Unconditional codimension reduction (m_0 -> all m >= 1) for singleton sections S_V(K) with optional nonnegative Hausdorff/packing caps h, h'.
+Theorem 1.4 (thm:red, j-null)	PROVED	NullAffineSections.theorem_1_4_null	NullAffineSections/CodimensionReduction.lean	yes	none	Unconditional codimension reduction (m_0 -> all m >= 1) for j-null sections S^j_V(K) (0 < j <= k) with optional nonnegative caps h, h'.
+Theorem 1.4 (thm:red, unbounded k singleton)	PROVED	NullAffineSections.theorem_1_4_unbounded_k_singleton	NullAffineSections/CodimensionReduction.lean	yes	none	Unconditional transfer from an unbounded sequence of plane dimensions k with m_0(k) >= max(1, k - d) to all m >= 1, k >= 2 for S_V(K).
+Theorem 1.4 (thm:red, unbounded k j-null)	PROVED	NullAffineSections.theorem_1_4_unbounded_k_null	NullAffineSections/CodimensionReduction.lean	yes	none	Unconditional transfer from an unbounded sequence of plane dimensions k with m_0(k) >= max(1, k - d) to all m >= 1, k >= 2, j <= k for S^j_V(K).
+Appendix A2 (Borel Frostman)	PROVED	NullAffineSections.borelFrostman	NullAffineSections/Frostman.lean	yes	none	Unconditional proof of Borel Frostman's Lemma in R^n from Lean's three standard axioms via dyadic content, Davies continuity, Suslin/compact reduction, and Prokhorov compactness.
+Theorem 1.5 (thm:joint)	NOT_FORMALIZED	-	-	no	-	Joint point-direction Hausdorff dimension bound; not yet formalized.
+Theorem 1.6 (thm:cond)	NOT_FORMALIZED	-	-	no	-	Conditional small-plane zero-length bounds under translated tube maximal / weighted 4D Kakeya hypotheses; not yet formalized.

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "NullAffineSections.borelFrostman",
+    "NullAffineSections.theorem_1_4_singleton",
+    "NullAffineSections.theorem_1_4_null",
+    "NullAffineSections.theorem_1_4_unbounded_k_singleton",
+    "NullAffineSections.theorem_1_4_unbounded_k_null"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,22 @@
+# Copyright (C) Dave Goel 2026--now. See LICENSE.
+name = "unconditional_null_affine_sections"
+version = "0.1.0"
+defaultTargets = ["NullAffineSections", "RegistrySolution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "NullAffineSections"
+
+[[lean_lib]]
+name = "RegistryChallenge"
+
+[[lean_lib]]
+name = "RegistrySolution"

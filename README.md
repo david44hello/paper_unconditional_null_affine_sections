@@ -14,7 +14,7 @@ Let m ≥ 1 and k ≥ 2 be integers, and let K ⊂ ℝ^(m+k) be a fixed compact 
 
 - `paper/unconditional_null_affine_sections_v4.pdf`: the paper (v4, 537 pages).
 - `paper/unconditional_null_affine_sections_v4.tex`: its LaTeX source.
-- `lean/`: placeholder folder (will hold the Lean proof of this paper when available).
+- `lean/`: Lean 4 proofs and verification instructions (see [lean/README.md](lean/README.md)).
 - `SHA256SUMS`: checksums of the files.
 
 Earlier versions remain available at their tags.
@@ -22,6 +22,7 @@ Earlier versions remain available at their tags.
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. All rights reserved.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
